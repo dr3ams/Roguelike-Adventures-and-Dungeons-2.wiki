@@ -1,1 +1,1 @@
-# New mechanics
+### Difficulty related mechanics
