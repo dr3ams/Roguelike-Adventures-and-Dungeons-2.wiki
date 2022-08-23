@@ -1,6 +1,6 @@
 Need a server to play with friends? Don't know how to setup one? Just rent already configured server - install and update my modpacks(and dozens of others!) in one click! By renting a server for yourself you're supporting the development!
 
-[![logo](https://user-images.githubusercontent.com/7347489/184612789-bb279705-28fb-4709-9409-647c962ad610.png)](https://bisecthosting.com/xdreamz)
+[![logo](https://i.imgur.com/khrqLvp.png)](https://bisecthosting.com/xdreamz)
 
 
 Click on the picture above, select plan(at least 6GB), use my code xdreamz to get 25% off your first month and enjoy playing with your friends!
