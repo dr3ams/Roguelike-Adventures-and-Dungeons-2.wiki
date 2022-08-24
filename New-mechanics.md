@@ -26,5 +26,14 @@ Blood Moons are a lunar event that cranks up the monster spawn cap as well as pr
 ## New nether portals
 Mod: [YUNG's Better Portals](https://www.curseforge.com/minecraft/mc-mods/yungs-better-portals)
 
-Nether portals now come in the form of Dimensional Rifts, which you'll find scattered deep underground. You'll have to find one of these Rifts in order to get to the Nether
-To get back from the Nether, you'll have to search for a Monolith. In order to power it, you'll have to place a gold block on each of its four sides
+Nether portals now come in the form of Dimensional Rifts, which you'll find scattered deep underground. You'll have to find one of these Rifts in order to get to the Nether - but be careful, because it's now a one-way trip!
+![изображение_2022-08-24_081934894](https://user-images.githubusercontent.com/7347489/186334816-88e3554d-ec8f-4a17-8373-44a0da3b5d3a.png)
+To get back from the Nether, you'll have to search for a Monolith. These are new, semi-rare structures that can be easily spotted from far away thanks to the beams they shoot into the sky.
+![изображение_2022-08-24_082043666](https://user-images.githubusercontent.com/7347489/186334984-6524ebf1-a8b8-4a58-81d3-baf6016786d2.png)
+
+The block at the center of each Monolith that shoots this beam is called a Reclaimer, and it's the key to returning to the Overworld. However, the Reclaimer won't do much without a little power. In order to power it, you'll have to place a gold block on each of its four sides - something that shouldn't be too difficult to pull off in the Nether.
+
+Once powered, the Reclaimer has the ability to lift you back into the Overworld.
+You can bucket the Dimensional Plasma from a Dimensional Rift to bring it closer to your base, and you can mine the Reclaimer from a Monolith and place it right by where your Plasma teleports you to in the Nether.
+
+So, it's pretty close to a two-way portal, the only real difference being you'll have to find a Dimensional Rift and a Monolith first."
