@@ -1,5 +1,3 @@
-How to install
-
 If you already have Minecraft launcher installed and working you can either search packs by name (such as Roguelike Adventures and Dungeons) or by using the modpack author's name, such as "**dreams01**" in the search field:
 
 **GD Launcher:**
