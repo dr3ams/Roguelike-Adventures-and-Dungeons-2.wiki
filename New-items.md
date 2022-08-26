@@ -1,46 +1,125 @@
 # Relics, trinkets, curious
 ![изображение_2022-08-24_232526046](https://user-images.githubusercontent.com/7347489/186515946-ca3d2726-3220-450a-b087-63d2b7522a8e.png)
 
-Mod: [Relics](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
+**Mod:** [Relics](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
+
+Wiki: [Relics Wiki](https://github.com/SSKirillSS/relics/wiki/Relics-description)
 
 Relics is a small mod that adds more than 25 relics to the game (unexpectedly, right?) with unique and useful mechanics that can help both in battles against hordes of monsters and in peaceful farmer or miner life. All relics from this mod are generated in the dungeon appropriate for them: some are generated only in the desert pyramid, others only in the abandoned mine shaft, and some can be found only in the house of the village farmer or hunter.
 
-To repair Relic - place it on top of runic anvil and smash it with runic hammer. Make sure you have some exp for it.
+**To repair Relic** - place it on top of runic anvil and smash it with runic hammer. Make sure you have some exp for it.
 ***
 ![artifacts](https://user-images.githubusercontent.com/37985539/118691060-fdaaa400-b808-11eb-97c8-2f45ef277c52.png)
 
-Mod: [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
+**Mod:** [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 
 Artifacts is a mod which aims to make exploration more rewarding by adding various powerful items that cannot be crafted.
 
 The items added by this mod can be found in chests in vanilla structures. All artifacts only have a few chests in which they can be found, so go out and explore! Additionally, a new underground campsite structure has been added. Mimics occasionally spawn in these campsites instead of a chests, which are dangerous enemies that attack players that get too close. Mimics always drop a random artifact when killed.
 ***
-Mod: [Bountiful Baubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+![изображение_2022-08-26_100438168](https://user-images.githubusercontent.com/7347489/186842344-e66f9e1c-474d-4c66-a157-0d8baf9bf667.png)
+
+**Mod:** [Bountiful Baubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 
 BountifulBaubles adds a handful of useful items, mostly baubles, inspired by games such as Terraria. Many of these items can be found in dungeon chests; others can be crafted.
 ***
 ![изображение_2022-08-24_233432065](https://user-images.githubusercontent.com/7347489/186517534-25079844-a9a3-4fb4-ab9d-07fb7dad0541.png)
 
-Mod: [Lost Trinkets](https://www.curseforge.com/minecraft/mc-mods/lost-trinkets)
+**Mod:** [Lost Trinkets](https://www.curseforge.com/minecraft/mc-mods/lost-trinkets)
+
+Lost Trinkets adds more than 70+ unlockable trinkets with different abilities and rarities.
+
+**How do I unlock trinkets?**
+
+Trinkets are randomly unlocked when you doing some activities like fighting enemies and bosses, trading, mining ores, cutting trees, and farming.
+Each activity has a rarity of unlocking trinkets eg: killing bosses has a better chance than normal enemies (See the Config for more info).
+
+**How to open The trinkets GUI?**
+
+You can access the trinket GUI by pressing the R key on your keyboard. 
 # Tools, armours, jewelry
 ![изображение_2022-08-24_233145469](https://user-images.githubusercontent.com/7347489/186516978-beafa9ab-a6c0-40af-8063-f2e097d4a4ad.png)
 
-Mod: [Random Loot Mod](https://www.curseforge.com/minecraft/mc-mods/random-loot-mod)
+**Mod:** [Random Loot Mod](https://www.curseforge.com/minecraft/mc-mods/random-loot-mod)
+
+Wiki: [Random Loot Mod Wiki](https://github.com/TheMarstonConnell/randomlootmod/wiki)
+
 There are 3 tiers of cases: Basic, Golden, and Titan, these cases drop swords, shovels, axes, pickaxes, bows and armor that have random amounts of hit damage and attack speed, as well as random effects. Each tool you receive will have an experience bar and once full your tool will level up and gain better attributes such as attack speed or attack damage!
 
-Repairing tools is now done in vanilla anvils. The catch? You must use Random Clusters to repair your tools.
+**Repairing tools is now done in vanilla anvils.** The catch? You must use Random Clusters to repair your tools.
 
 Clusters are made from 4 chunks which are made from 4 shards which can be obtained through blasting cases away in the blast furnace.
 
 Also naming tools is just the same as vanilla but you will lose your fancy colored name.
 ***
-![изображение_2022-08-24_233235920](https://user-images.githubusercontent.com/7347489/186517132-966dd848-a1a8-4296-890b-ba6bb8c0f17d.png)
+![изображение_2022-08-26_104156648](https://user-images.githubusercontent.com/7347489/186849132-d261accc-1850-4699-9621-97881139def1.png)
 
-Mod: [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)
+**Mod:** [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)
+
+Wiki: [Dungeons Gear Wiki](https://github.com/Thelnfamous1/Dungeons-Gear/wiki)
 
 This mod adds all of the weapons, armors, artifacts and enchantments from Minecraft Dungeons, including DLC content. Everything you need to become a well-armed Minecraft dungeoneer.
 
 You can find these items in survival in all vanilla chests as well as by trading with weaponsmiths, fletchers, armorers, leatherworkers and wandering traders.
 ***
-Mod:[Magical Jewelry](https://www.curseforge.com/minecraft/mc-mods/magical-jewelry)
+![изображение_2022-08-26_104919131](https://user-images.githubusercontent.com/7347489/186850596-e79ffcea-7d51-4c5e-a142-d86c5770fc02.png)
+
+**Mod:** [Upgraded Netherite](https://www.curseforge.com/minecraft/mc-mods/upgraded-netherite)
+
+Adds upgraded versions of netherite armor, horse armor, weapons and tools with unique effects.
+***
+![изображение_2022-08-26_105557804](https://user-images.githubusercontent.com/7347489/186851832-f4c5d3c1-364d-4ec5-a0e5-e851ed74e452.png)
+
+**Mods:** [Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry) & [Spartan Shields](https://www.curseforge.com/minecraft/mc-mods/spartan-shields)
+
+Weapons Galore! A whole new arsenal of weaponry made for Minecraft. Inspired by Balkon's WeaponMod, it adds new versions of weapons from that mod, as well expanding the arsenal with a bunch of original weapons, including a variety of swords, polearms, blunt and ranged weapons.
+
+Most of these weapons can be made from the five vanilla tool materials, and each type of weapon has different properties that help with combat in certain situations, such as extended reach, damage bonuses, etc.
+
+Spartan Shields is a mod for Minecraft that adds a variety of new shields to the game.
+***
+![изображение_2022-08-26_100609382](https://user-images.githubusercontent.com/7347489/186842583-2d6c584e-7404-4c64-aa5f-562d5bfb92a7.png)
+
+**Mod:** [Magical Jewelry](https://www.curseforge.com/minecraft/mc-mods/magical-jewelry)
+
+There are four different rarities: Uncommon, Rare, Epic and Legendary. They have different amount of effects on them. Rare, Epic and Legendary have two effects. However Epic and Legendary also get one random Attribute each. Lastly Legendary gets one Legendary Potion Effect.
+
+To get these Rings, Amulets and Bracelets all you have to do is to explore the world to find chest. Legend says that there is a mysterious ring somewhere in the water, maybe someone will be lucky enough to fish it up someday.
+
+Want to upgrade your old jewels to better rarity? Well now you can! Just use a Smithing Table to upgrade to the next tier. Upgrading a jewel resets it's durability.
+
+* To upgrade Uncommon to Rare, use a Diamond Block
+* To upgrade Rare to Epic, use a Netherite Ingot
+* To upgrade Epic to Legendary, use a Netherite Block
 # Hats
+![изображение_2022-08-26_100629253](https://user-images.githubusercontent.com/7347489/186842632-28300bf5-14e5-4a6c-8840-bbbdcfcb4030.png)
+
+**Mod:** [Useful Hats](https://www.curseforge.com/minecraft/mc-mods/useful-hats)
+
+Hats with special abilities.
+
+**Aquanaut Helmet** - You get Conduit Power effect for 1 minute. But you have a limited view. (with Respiration enchantment up to 4 minutes)
+
+**Bunny Ears** - You get Jump Boost effect and you can eat faster. (with Efficiency enchantment up to 7 times)
+
+**Chopping Hat** - Chopping with an axe is 20% faster. (with Efficiency enchantment up to 150%, stackable with other enchantments and potions)
+
+**Ender Helmet** - Using an Ender Pearl to teleport to a defined position. Interdimensional traveling possible.
+
+**Halo** - No monster except bosses attacks you. But beware of the Nether!
+
+**Lucky Hat** - You get Luck effect while holding an axe, sword or fishing rod.
+
+**Mining Hat** - Mining with a pickaxe is 20% faster. (with Efficiency enchantment up to 150%, stackable with other enchantments and potions) While holding a pickaxe you get Night Vision effect in dark areas.
+
+**Mushroom Hat** - You take automatically a bite out of this hat when you are hungry.
+
+**Postman Hat** - While sprinting you get Speed effect but also Hunger effect. (with Efficiency enchantment up to Speed VI)
+
+**Shulker Helmet** - You get Levitation effect. (with Efficiency enchantment up to Levitation VI)
+
+**Straw Hat** - Mining with a hoe (since MC 1.16) or digging with a shovel is 20% faster. (with Efficiency enchantment up to 150%, stackable with other enchantments and potions)
+
+**Stocking Cap** - A stylish and dyable stocking cap with a christmas design in december..
+
+**Wing Helmet** - While falling you get Slow Falling effect. Sometimes the helmet is afraid of monsters and flies away.
