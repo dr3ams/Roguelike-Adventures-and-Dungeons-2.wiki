@@ -156,3 +156,5 @@ mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-compa
 * Give them food to have them join you
 * Will fight for you and can carry items (don't recommend storing valuables in them as they die easily)
 * Make them follow you or patrol an area
+
+# +++ AND A LOT MORE!
