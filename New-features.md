@@ -1,5 +1,23 @@
 # Quests
 # New Biomes
+![2021-11-24_11 24 24](https://user-images.githubusercontent.com/7347489/193763146-54017403-e448-4b01-a64f-5991ae54f1c6.png)
+![2021-11-24_18 25 06](https://user-images.githubusercontent.com/7347489/193763193-df38a154-86d5-4678-a84b-e223a37f5b37.png)
+![2021-11-24_19 08 32](https://user-images.githubusercontent.com/7347489/193763354-32ced23e-c46d-44d1-af66-1d28896d9f2f.png)
+![2022-08-14_15 58 04](https://user-images.githubusercontent.com/7347489/193763434-6b56eaec-54f4-475d-b762-517b70822b5c.png)
+![2021-11-24_18 48 11](https://user-images.githubusercontent.com/7347489/193763640-27162ff6-7453-405f-b476-92339c12ba99.png)
+![2021-11-24_19 03 21](https://user-images.githubusercontent.com/7347489/193763698-28f751ff-8f90-4ce6-9a5b-4e5e3b6f84bf.png)
+
+mod: [Oh The Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go)
+# Dimensions
+Full list of [New Dimensions](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-Dimensions)
+# Mechanics
+Full list of [New mechanics](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-mechanics)
+# Items
+Full list of [New items](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-items)
+# Enchantments
+mod: [Unique Enchantments](https://www.curseforge.com/minecraft/mc-mods/unique-enchantments)
+
+mod: [Ensorcellation](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
 # Magic
 ![изображение_2022-10-04_101218077](https://user-images.githubusercontent.com/7347489/193756646-59b521d2-d76b-472d-9fb8-cb1077b0f631.png)
 
@@ -9,6 +27,12 @@ Ars Nouveau is a magic mod inspired by Ars Magicka that allows players to craft 
 
 [https://www.arsnouveau.wiki/](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.arsnouveau.wiki%252f)
 
+![изображение_2022-10-04_103610981](https://user-images.githubusercontent.com/7347489/193760926-030561e7-9e9b-421c-a9fe-bf793a9aa6eb.png)
+
+mod: [Eidolon](https://www.curseforge.com/minecraft/mc-mods/eidolon)
+
+mod: [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
+
 # Overhauled underground generation
 ![изображение_2022-10-04_101538426](https://user-images.githubusercontent.com/7347489/193757156-b39396cc-c838-49cf-b623-a1864659edbc.png)
 
@@ -16,7 +40,9 @@ mod: [YUNG's Better Caves](https://www.curseforge.com/minecraft/mc-mods/yungs-be
 
 Overhauled cave generation, underground lakes and rivers, lava oceans, and more!
 
-![](https://media.discordapp.net/attachments/742611760330309773/928876026682040390/unknown.png?width=1274&height=676)
+![2021-11-24_18 58 10](https://user-images.githubusercontent.com/7347489/193763306-3db085c5-39ea-4e5a-bd58-44c641f7218e.png)
+
+![2021-11-24_18 58 34](https://user-images.githubusercontent.com/7347489/193763264-ed6a85f6-4d82-4a27-945b-cd4c3204678f.png)
 
 mod: [Darker Depths](https://www.curseforge.com/minecraft/mc-mods/darker-depths)
 
@@ -32,6 +58,15 @@ A complete redesign of Minecraft's dungeons!
 
 mod: [Better Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
 
+# Dragons!
+![изображение_2022-10-04_104010493](https://user-images.githubusercontent.com/7347489/193761692-954930ba-c9b8-4fd0-bfda-fa1f20ea4398.png)
+![изображение_2022-10-04_104023206](https://user-images.githubusercontent.com/7347489/193761742-551680a0-04fd-46b3-9156-4e4f46f1392d.png)
+![изображение_2022-10-04_104038295](https://user-images.githubusercontent.com/7347489/193761782-7a329ab0-409a-437e-82c4-3ac80729c59c.png)
+
+mod: [Ice and Fire: Dragons](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
+
+Dragons and other Mythical creatures in minecraft.
+
 # Dimensional Dungeons
 mod: [Dimensional Dungeons](https://www.curseforge.com/minecraft/mc-mods/dimensional-dungeons)
 
@@ -40,6 +75,10 @@ Dimensional Dungeons adds limitless procedurally generated dungeons to Minecraft
 The dungeon dimension limits building and block breaking. This allows for a proper adventure mode-like experience on a survival server.
 
 # Crops & food
+![изображение_2022-10-04_103752330](https://user-images.githubusercontent.com/7347489/193761271-1ef5bba7-ecfa-4ca0-8267-d5a2aa54cca9.png)
+![изображение_2022-10-04_103803279](https://user-images.githubusercontent.com/7347489/193761300-618f768a-f3f4-41d9-8aa5-606491c069bb.png)
+
+mod: [Farmer's Delight + addons](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 
 # More Villagers
 mod: [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers)
@@ -96,6 +135,16 @@ mod: [Dungeon Crawl](https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl)
 ![](https://i.postimg.cc/W159fRSP/Whats-App-Image-2021-02-02-at-15-53-24.jpg)
 
 mod: [When Dungeons Arise](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise)
+
+![](https://media.forgecdn.net/attachments/326/585/workshops_at_night.png)
+
+mod: [Workshops of Doom](https://www.curseforge.com/minecraft/mc-mods/workshops-of-doom)
+
+Additional illager-themed structures
+
+![](https://zupimages.net/up/21/20/wxcq.png)
+
+mod: [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures)
 
 # Companions
 mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-companions)
