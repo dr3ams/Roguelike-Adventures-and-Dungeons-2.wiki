@@ -18,9 +18,18 @@ Mod: [Progressive Bosses](https://www.curseforge.com/minecraft/mc-mods/progressi
 
 Makes Wither and Ender Dragon harder each time a new one is fought. Also makes the Elder Guardian's fight harder.
 
-## Blood Moon event
-Mod: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials)
-Blood Moons are a lunar event that cranks up the monster spawn cap as well as preventing the player from sleeping! The mechanics of the blood moon are inspired by the spawn rate increase that occurs in Terraria's Blood Moon.
+## Difficult Raids (MC 1.18.2+)
+Mod: [Difficult Raids](https://www.curseforge.com/minecraft/mc-mods/difficult-raids)
+
+This mod adds 4 new tiers of raid difficulty!
+
+**Hero** - Harder than vanilla Raids, you will find yourself fighting the same Raiders, but with upgraded gear. On later waves, you may catch a glimpse of some new friends joining the fight!
+
+**Legend** - The Illagers know you mean business. And so, they will properly introduce you to their new friends. Be prepared to face an onslaught of new, powerful Raiders!
+
+**Master** - It's you versus them. They're not holding back anymore, and you want the pinnacle challenge. The Illagers attack with the full force of their army. This is the true test!
+
+**Grandmaster** -The ultimate test of strength. The Illagers are equipped with the most powerful gear possible, and their skills have been tuned to their maximum potential. How long will you survive?
 
 # Gameplay related mechanics
 ## New nether portals
@@ -37,3 +46,15 @@ Once powered, the Reclaimer has the ability to lift you back into the Overworld.
 You can bucket the Dimensional Plasma from a Dimensional Rift to bring it closer to your base, and you can mine the Reclaimer from a Monolith and place it right by where your Plasma teleports you to in the Nether.
 
 So, it's pretty close to a two-way portal, the only real difference being you'll have to find a Dimensional Rift and a Monolith first."
+
+## Blood Moon event
+Mod: [Enhanced Celestials](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials)
+
+Blood Moons are a lunar event that cranks up the monster spawn cap as well as preventing the player from sleeping! The mechanics of the blood moon are inspired by the spawn rate increase that occurs in Terraria's Blood Moon.
+
+## Piglin behavior
+Mod: [Sapience](https://www.curseforge.com/minecraft/mc-mods/sapience)
+
+Piglins now have a reputation system that works similarly to Villagers. Doing things like fighting alongside them against Wither mobs, giving them gifts and bartering with them increases your reputation. Doing things like hurting or killing Piglin mobs and engaging in unauthorized mining/chest opening around them decreases your reputation.
+
+You can find full and updated info on mod's page.
