@@ -55,3 +55,4 @@ We tried to balance it that way so casual players can achieve it. You don't need
 
 ![изображение_2022-10-05_144821133](https://user-images.githubusercontent.com/7347489/194052838-50406b6f-1b49-4db6-917c-89dc4c4479c4.png)
 
+[More details here. Or in in-game guide/quests. Or on mod's page.](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Player-Progression(PMMO))
