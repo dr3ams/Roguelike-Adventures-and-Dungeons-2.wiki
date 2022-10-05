@@ -19,3 +19,5 @@
 ![2021-11-18_13 21 42](https://user-images.githubusercontent.com/7347489/194062663-2b92158a-5880-475e-8d88-56323101e6a8.png)
 ![2021-11-18_10 46 05](https://user-images.githubusercontent.com/7347489/194062705-cd14e680-0aad-40d3-a057-984d10e768ff.png)
 ![2021-11-18_13 19 46](https://user-images.githubusercontent.com/7347489/194062726-a038b6ff-ec9d-4691-a4f3-431e28177fb2.png)
+![2022-10-05_16 34 42](https://user-images.githubusercontent.com/7347489/194072890-774c9ad7-dbb9-4d43-ba86-56373291d783.png)
+![2022-10-05_16 25 28](https://user-images.githubusercontent.com/7347489/194072951-5757875f-7e6d-4449-bb81-dc639b382c95.png)
