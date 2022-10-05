@@ -1,3 +1,5 @@
+[List of all skills from official wiki](https://harmonised7.github.io/minecraft/pmmo/Features.html) | [FAQ for mod](https://docs.google.com/document/d/1njMEjYR9aPvwLsTsH2eALV6ci4lNEULEoYlm83n4iOc/edit)
+
 Experience, skills and character progression. 
 
 
@@ -33,4 +35,4 @@ There you can find all needed information like:
 * salvaging items
 * treasure items
 
-[List of all skills from official wiki](https://harmonised7.github.io/minecraft/pmmo/Features.html) | [FAQ for mod](https://docs.google.com/document/d/1njMEjYR9aPvwLsTsH2eALV6ci4lNEULEoYlm83n4iOc/edit)
+
