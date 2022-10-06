@@ -35,4 +35,34 @@ There you can find all needed information like:
 * salvaging items
 * treasure items
 
+For more information check **Glossary** in game (click "P" in-game, select "Glossary" and select desired category)
+![изображение_2022-10-06_111424643](https://user-images.githubusercontent.com/7347489/194258055-c4979b24-ed2d-46fc-a42e-542622c939b0.png)
+![изображение_2022-10-06_111441502](https://user-images.githubusercontent.com/7347489/194258114-5e21e1e4-9f49-4f74-84fc-eb9e72574083.png)
 
+
+# Smithing benefits
+## Anvil use
+* More durability repaired
+* Enchantments above maximum level become obtainable
+* Anvil break chance reduced
+## Salvaging
+![изображение_2022-10-06_111616694](https://user-images.githubusercontent.com/7347489/194258494-0e6a79ea-3c2c-446b-be9a-d369df6d4022.png)
+
+Allow Salvaging items into other items, higher chance with higher level
+
+**Put the item in Off-hand, crouch and right-click the Smithing table**
+## Smelting
+Higher level = higher chance to smelt extra ore
+
+# Excavation benefits
+## Treasure
+![изображение_2022-10-06_111840853](https://user-images.githubusercontent.com/7347489/194259040-9bef58fd-480e-442d-aa5c-7e6db8b65f25.png)
+
+Ability to find treasure while excavating blocks. Higher skill = more chances
+
+# Fishing benefits
+![изображение_2022-10-06_111929192](https://user-images.githubusercontent.com/7347489/194259216-de8b5842-e905-4d7a-b293-5af5657c6160.png)
+
+Higher chances at accessing the Rare Fish pool
+
+Better loot
