@@ -4,6 +4,8 @@ Mod: [Improved Mobs](https://www.curseforge.com/minecraft/mc-mods/improved-mobs)
 
 Increases slowly over time. Affects mob health and gamage. All hostile mobs can now spawn with armor with worse armor being more common. Armors from other mods are included too. The armors can be enchanted. 
 
+Mod: [Harder Farther](https://www.curseforge.com/minecraft/mc-mods/harder-farther)
+
 ## Progressive difficulty
 Mod: [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty)
 
