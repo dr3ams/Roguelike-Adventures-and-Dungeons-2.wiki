@@ -15,6 +15,15 @@ keep Minecraft style.
 - **Expert Mode** starts when the first player enters the Nether. (or enters any dimension from other mods)
 - **Master Mode** starts when you defeat the Ender Dragon.
 
+## Champions
+Mod: [Champions](https://www.curseforge.com/minecraft/mc-mods/champions)
+
+Champions is a mod that adds elite mobs of different rarities, with enhanced stats, extra abilities, and extra loot.
+
+![изображение_2022-10-15_195938771](https://user-images.githubusercontent.com/7347489/195998640-0209a923-75f5-4eca-8346-b0a1eabf0a26.png)
+
+Champion mobs are defined by their ranks. Every time a valid mob is spawned into the world, it's assigned a rank. Most mobs will be common and exhibit no special characteristics. Some mobs will spawn as champions. Players can recognize them by the special colored particles they emit as well as the special health bar that appears on your screen when you look at them. Champions have ranks which are randomly assigned with higher ranks being progressively rarer. With each rank, champions gain stronger stats, more abilities, and more loot to drop.
+
 ## Progressive Bosses
 Mod: [Progressive Bosses](https://www.curseforge.com/minecraft/mc-mods/progressive-bosses)
 
