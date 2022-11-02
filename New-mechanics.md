@@ -15,6 +15,12 @@ keep Minecraft style.
 - **Expert Mode** starts when the first player enters the Nether. (or enters any dimension from other mods)
 - **Master Mode** starts when you defeat the Ender Dragon.
 
+* [Normal Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
+
+* [Expert Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Expert-Mode-changes)
+
+* [Master Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Master-Mode-changes)
+
 ## Champions
 Mod: [Champions](https://www.curseforge.com/minecraft/mc-mods/champions)
 
