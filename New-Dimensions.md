@@ -5,8 +5,6 @@
 
 • [Dimensional Dungeons](https://www.curseforge.com/minecraft/mc-mods/dimensional-dungeons) - limitless procedurally generated dungeons dimension.
 
-• [The Afterlight](https://www.curseforge.com/minecraft/mc-mods/the-afterlight) - a soul-themed dark and luminescent dimension, located on the Dark Arm of the Dimensional Plane (In between the End and the Overworld)
-
 • [The Bumblezone](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge) - an unBEElievable dimension full of bees that become REALLY angry if you take their honey!
 
 • [Tropicraft](https://www.curseforge.com/minecraft/mc-mods/tropicraft) - dimension adding tropical world
