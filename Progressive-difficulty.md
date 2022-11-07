@@ -6,6 +6,8 @@ keep Minecraft style.
 - **Expert Mode** starts when you (or someone on a server) defeat the Wither.
 - **Master Mode** starts when you (or someone on a server) defeat the Ender Dragon.
 
+***
+
 # Normal Mode changes
 + Skeletons may spawn in a group
 
@@ -57,9 +59,13 @@ keep Minecraft style.
 
 * you receive a Angler Treasure Bag for every 20 items you fished
 
+***
+
 _*If there is an asterisk next to the feature, it means that this value is scaled by the Clamped Regional Difficulty!_
 
 (actual values may change from time to time and not get updated on wiki)
+
+***
 
 # Expert Mode changes
 * loot has a 20% chance to be doubled
@@ -127,3 +133,68 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 * you receive a Angler Treasure Bag for every 15 items you fished
 
 	(instead of every 20 items)
+***
+
+_*If there is an asterisk next to the feature, it means that this value is scaled by the Clamped Regional Difficulty!_
+
+(actual values may change from time to time and not get updated on wiki)
+
+***
+
+# Master Mode changes
+* loot has a 40% chance to be doubled (instead of 20% chance)
+
+	(except Nether Star and Totem of Undying)
+
+* experience from all sources is increased by 40% (instead of 20% chance)
+
+* all monsters have their health and damage increased by 30% (instead of 15%)
+
+	(at night the bonus is doubled to 60%)
+	
+	(works on monsters from other mods)
+
+* Phantoms may inflict Levitation
+
+	(up to 50% chance*)
+
+* Endermans may teleport target on hit
+
+	(up to 40% chance*)
+
+* Shulkers may inflict Blindness effect
+
+	(up to 50% chance*)
+
+* Creepers on explosion may spawn more Creeperlings
+
+	(66.6% chance for 1-3 Creeperlings) 
+
+* Undead Army now has 5 waves
+
+	(instead of 4 waves)
+
+* undead spawned during the Undead Army are quadruple as likely to have enchanted items
+
+	(up to 50% chance*)
+
+* undead spawned during the Undead Army are thrice as likely to have armor pieces
+
+	(up to 75% chance*)
+
+* Undead Army gives 200% more experience for completing it (instead of 100%)
+
+* Bleeding III is now always applied instead of Bleeding II
+
+* you receive a Angler Treasure Bag for every 10 items you fished
+
+	(instead of every 15 items)
+
+***
+
+_*If there is an asterisk next to the feature, it means that this value is scaled by the Clamped Regional Difficulty!_
+
+(actual values may change from time to time and not get updated on wiki)
+
+***
+_Values updated: 07.11.2022_
