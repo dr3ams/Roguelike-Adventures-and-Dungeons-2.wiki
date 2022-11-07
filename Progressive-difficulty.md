@@ -7,7 +7,7 @@ keep Minecraft style.
 - **Master Mode** starts when you (or someone on a server) defeat the Ender Dragon.
 
 # Normal Mode changes
-* Skeletons may spawn in a group
++ Skeletons may spawn in a group
 
     (1-3 Skeletons and a leader)
 
@@ -60,3 +60,70 @@ keep Minecraft style.
 _*If there is an asterisk next to the feature, it means that this value is scaled by the Clamped Regional Difficulty!_
 
 (actual values may change from time to time and not get updated on wiki)
+
+# Expert Mode changes
+* loot has a 20% chance to be doubled
+
+	(except Nether Star and Totem of Undying)
+
+* experience from all sources is increased by 20%
+
+* all monsters have their health and damage increased by 15%
+
+	(at night the bonus is doubled to 30%)
+	
+	(works on monsters from other mods)
+
+* [Illusioner](https://minecraft.fandom.com/wiki/Illusioner) spawn naturally during the night
+
+* new Tank spawns naturally during the night
+
+* Piglins may spawn in a group
+
+	(1-3 Piglins and a leader)
+	
+	(up to 25% chance*)
+
+* Creepers on explosion may spawn more Creeperlings
+
+	(66.6% chance for 1-2 Creeperlings)
+
+* Creepers now take only 20% of the damage from explosions
+
+* [Jockey](https://minecraft.fandom.com/wiki/Spider_Jockey) now spawns more often
+
+	(every Spider has up to 12.5% chance* to be a Jockey)
+
+* Spiders have a chance to poison enemies on attack
+
+	(up to 25% chance*)
+
+* Drowned trident attack spawn lightning bolt
+
+* Slimes have a chance to inflict Slowness effect
+
+	(up to 30% chance*)
+
+* Wither Skeletons may spawn with the Wither Sword instead of the Stone Sword (up to 50% chance*)
+
+* Undead Army now has 4 waves
+
+	(instead of 3 waves)
+
+* undead spawned during the Undead Army are twice as likely to have enchanted items
+
+	(up to 25% chance*)
+
+* undead spawned during the Undead Army are twice as likely to have armor pieces
+
+	(up to 50% chance*)
+
+* Undead Army gives 100% more experience for completing it
+
+* Bleeding II is now always applied instead of Bleeding I
+
+* whenever you die from Bleeding or you are killed by a Zombie there spawns a special Zombie with your head
+
+* you receive a Angler Treasure Bag for every 15 items you fished
+
+	(instead of every 20 items)
