@@ -50,4 +50,4 @@ There are two type of rewards:
 
 ![2022-11-07_18 11 12](https://user-images.githubusercontent.com/7347489/200357936-e4b1158a-81b8-44c1-97cc-94d4be290ac3.png)
 
-That's all for today. Leave your suggestion for quests and what rewards would be useful for you on [github](https://github.com/dr3ams/Life-in-the-village-3/issues/new?assignees=&labels=suggestion&template=FEATURE_REQUEST.yaml&title=%5BSuggestion%5D%3A+) or in our [discord server](https://discord.gg/npNApNFn2r)
+That's all for today. Leave your suggestion for quests and what rewards would be useful for you on [github](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues/new?assignees=&labels=suggestion&template=FEATURE_REQUEST.yaml&title=%5BSuggestion%5D%3A+) or in our [discord server](https://discord.gg/sTm7QKNUEN)
