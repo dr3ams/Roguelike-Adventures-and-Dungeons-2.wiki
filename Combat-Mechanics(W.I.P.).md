@@ -1,3 +1,92 @@
 **1.18.2 Work In Progress! Not Yet Implemented**
 
 mod: [Parry This!](https://www.curseforge.com/minecraft/mc-mods/parrying)
+
+The core of the mod is its mechanics, which add new ways to attack and defend. These are intended to supplement the vanilla combat system, and make new playstyles viable. If you aren't sure how to get started, a patchouli guidebook is available, crafted with a book and gold sword.
+
+### Parrying
+
+Parrying is a relatively simple mechanic. When you are hit with a melee attack, if you are swinging a weapon the attack will be deflected. A "weapon" in this case is any item with an attack damage value, eg a sword or pickaxe. To parry, you must be aiming at the attacker. Parrying is easier the higher the attack recharge meter is. A successful parry reduces the defense meter.
+
+### Dual Wielding
+
+Dual Wielding allows you to use a weapon from your offhand. Parry This! uses a unique implementation of dual wield. Instead of using right click to trigger an offhand attack, you will alternate between your main and off hands by attacking normally. Dual wielding grants a small boost in attack speed, as well as a penalty for using weapons with differing speeds. Some weapons are marked as "two handed", and cannot be used for dual wielding.
+
+### Shield Bash
+
+Shield bash is a special attack that can be performed using a shield. While blocking, pressing the attack button (default left click) will cause the shield to bash against anything in front of you. A bash can hit a maximum of 3 targets at once, though the "bashing" enchant can allow you to hit more. Bashing a target will do one of two things; Against players, bashing will briefly remove their ability to parry attacks. Against mobs, it will cause the them to briefly take 150% damage. Upon bashing, your shield will be placed on a cooldown. This cooldown increases with each target hit, and is drastically reduced if you miss your shield bash.
+
+### Backstab
+
+Backstab is a powerful special attack that can be performed by attacking a target from behind. It's hard to hit, but if you get your aim right, you can deal 300% damage to your target. Combined with vanilla stealth mechanics, such as sneaking and invisibility, a rouge or ninja playstyle becomes practical. In pvp, backstabs are practically impossible if your enemy knows you are coming, so use stealth to your advantage. Backstab works with both melee and ranged attacks, making sniping possible as well. Backstab only affects targets with 20 max health or less by default.  
+
+### Dodge
+
+Dodge is a movement ability, similar to sprinting. By holding alt (configurable) and tapping A, S, or D (or whatever keys your movement is bound to) you can leap left, backwards, or right, respectively. This ability has a short, invisible cooldown. Knockback resistance has an adverse effect on dodging, reducing its power. Thus, wearing Netherite armor will make dodging somewhat less effective. Additionally, you must be touching the ground to dodge, so it may not always be effective in pvp due to the large amount of jumping. The distance you dodge can be improved through the jump boost effect. Each level of jump boost adds roughly one block of dodge distance.
+
+### Armor Penetration
+
+Certain weapons have a new attribute called "armor penetration". This attribute specifies a percentage of the weapon's damage that ignores armor. So if your weapon has 35% armor penetration, 35% of the weapon's damage will ignore armor. All bludgeoning weapons possess armor penetration to varying degrees.
+
+### Defense Meter
+
+The defense meter is the little shield under your crosshair that appears whenever you block or parry.  Whenever you parry a blow or block one with a shield, your defense meter is reduced. If it hits zero, you are briefly stunned, and any shield you were using is disabled briefly. It recharges fairly quickly, but higher damage blows will reduce the meter more, so be careful when up against high damage enemies such as vindicators or players with a hammer.
+
+***
+**WEAPONS:**
+
+Parry This! adds several new weapons, with various strengths and weaknesses. These include armor penetrating bludgeons and throwable stabbers.
+
+<details>
+  <summary>Weapons List (click to show)</summary>
+
+**Maces:**
+
+Maces are relatively standard bludgeoning weapons. They deal the same damage as a sword, but are slower. The main advantage of a mace is their armor penetration, which allows them to kill armored targets faster than an equivalent sword.
+
+**Hammers:**
+
+These heavy weapons deal a large amount of damage, and ignore a large portion of the target's armor. The downside is they are very slow, and as such are not very suitable for parrying.
+
+**Flails:**
+
+These unique weapons are very fast, and have a tiny amount of armor penetration. Their main advantage over other weapons is they can bypass a shield, dealing 50% damage to blocking targets. Flails also have a chain sound and unique animation.
+
+**Spears:**
+
+Spears have extended reach, and can be thrown. A thrown spear deals more damage than a melee attack with one. Yes, they can backstab, even at range. Spears cannot be used for dual wielding.
+
+**Daggers:**
+
+Fast and throwable, daggers are versatile weapons. They have the unique ability to reduce the time a target is invulnerable after an attack, making them very useful for rapid attacks. Thrown daggers can indeed backstab, making them a rouge's favorite.
+
+**Scoped Crossbow:**
+
+This crossbow variant can zoom in like a spyglass, and fires zero gravity arrows, allowing for truly long range shots.
+
+</details>
+
+***
+
+**ITEMS:**
+
+ Weapons aren't the only items added by Parry This!, the mod adds a few utility items as well.
+
+<details>
+  <summary>Items List (click to show)</summary>
+**Quivers:**
+
+These items have been teased by Mojang on and off for years, and finally I decided to take matters into my own hands. Quivers work like bundles, with the following differences: they can only hold arrows, have a max item limit of 256, and can be cycled by right clicking. They can also be dyed, and can be obtained through crafting, trading, or looting. They will automatically provide arrows to any bows or crossbows that are based on the vanilla items. This includes the scoped crossbow, of course.
+
+**Scabbards:**
+
+Similar to quivers, but for swords! A scabbard can hold a single sword, which can be drawn with the press of a key. The scabbard can provide a sword from anywhere in the inventory, and any item you were holding will be moved elsewhere in your inventory, or dropped if you don't have enough space. Like the quiver, the scabbard can be dyed. While only minorly useful on its own, the scabbard becomes a deadly damage booster when combined with the Swift Strike enchantment.
+
+</details>
+
+* Pets no longer take damage from their owners.
+* Potion arrows with positive effects no longer deal damage. The exception is instant health against undead mobs.
+* Flaming arrows ignite blocks.
+* Golden equipment is no longer useless, with stats similar to iron, but lower durability.
+* Golden armor has knockback resistance.
+* Piercing crossbows deal armor penetrating damage. The higher the level the greater the penetration percentage.
