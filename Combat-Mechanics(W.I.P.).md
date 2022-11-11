@@ -169,3 +169,32 @@ When an arrow is drawn from a quiver with the providence enchantment, there is a
 An enchantment for scabbards, swift strike is inspired by fictional representations of Japanese Iaido techniques. When a sword is drawn while sneaking, the player will perform a deadly special attack with the benefit of strength 5. This attack can hit up to three mobs at a time, provided they are close together. With a strong enough sword, this attack can easily one-shot many mobs, if you time it right. It also stacks with backstab, for even more damage. It is somewhat hard to time right though, and after performing it the scabbard is put on a very long cooldown, so it should be used sparingly.
 
 </details>
+
+***
+![one_handed_slash-280](https://user-images.githubusercontent.com/7347489/201410566-f5fb1131-e494-461a-bdd5-378c8451cf4a.gif)
+![one_handed_slam-280](https://user-images.githubusercontent.com/7347489/201410479-e2cc2697-44b8-4693-95a7-fc836e0662b5.gif)
+
+mod: [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus)
+
+* Fancy attack animations
+
+    This mod includes several one-handed, two-handed and dual wielded attack animation resources.
+* Accurate weapon collision detection
+
+    No more pixel hunting with your cursor, you can now just swing your weapon and hit whatever is in the way. Enjoy playing in third person view. :)
+* Natural look and feel
+
+    Attacks have an upswing phase before the hit is actually performed, like in real life.
+* Weapon combos
+
+    Some weapons have a sequence of different attacks.
+* Dual wield any combination
+
+    Dual wield any set of one handed weapons! Use the attack hotkey to alternately attack with main-hand and off-hand.
+* Hold to attack
+
+    Hold the attack hotkey to spam attacks on cooldown (configurable).
+* Swing thru grass
+
+    Attack instead of mining zero hardness blocks (configurable).
+
