@@ -74,6 +74,7 @@ This crossbow variant can zoom in like a spyglass, and fires zero gravity arrows
 
 <details>
   <summary>Items List (click to show)</summary>
+
 **Quivers:**
 
 These items have been teased by Mojang on and off for years, and finally I decided to take matters into my own hands. Quivers work like bundles, with the following differences: they can only hold arrows, have a max item limit of 256, and can be cycled by right clicking. They can also be dyed, and can be obtained through crafting, trading, or looting. They will automatically provide arrows to any bows or crossbows that are based on the vanilla items. This includes the scoped crossbow, of course.
@@ -84,9 +85,74 @@ Similar to quivers, but for swords! A scabbard can hold a single sword, which ca
 
 </details>
 
+***
+
+**TWEAKS:**
+
+In addition to new mechanics and items, Parry This! also changes a variety of vanilla mechanics.
+
 * Pets no longer take damage from their owners.
 * Potion arrows with positive effects no longer deal damage. The exception is instant health against undead mobs.
 * Flaming arrows ignite blocks.
 * Golden equipment is no longer useless, with stats similar to iron, but lower durability.
 * Golden armor has knockback resistance.
 * Piercing crossbows deal armor penetrating damage. The higher the level the greater the penetration percentage.
+
+***
+
+**ENCHANTMENTS:**
+
+Parry This! adds multiple new enchantments to modify the new mechanics in various ways, or to add extra effects to a weapon.
+
+<details>
+
+  <summary>Enchantments List (click to show)</summary>
+
+**Deflection:**
+
+This enchantment can only be applied to swords, and allows arrows to be deflected if you are swinging the sword. The arrows will be redirected in the direction you are facing, with an offset relative to the aim of the shooter. The arrows will have their speed reduced upon being deflected, with each level of deflection retaining 20% of the arrow's speed, to a maximum of level 3 (60% speed). This enchantment is mutually exclusive with sweeping edge and riposte.
+
+**Riposte:**
+
+This rare enchantment grants strength 1 to the wielder upon parrying a blow. The effect does not stack. This enchant can be applied to swords or axes. This enchantment is mutually exclusive with sweeping edge and deflection.
+
+**Bashing:**
+
+The bashing enchantment increases the number of targets a shield bash can hit by 1 per level, to a max of 3. At max level, you can bash 6 targets, with a 10 second cooldown.
+
+**Crippling:**
+
+An enchantment for bludgeoning weapons, crippling has a random chance of applying slowness to your target. This is a rather nasty enchantment, particularly in pvp.
+
+**Treachery:**
+
+This powerful enchantment increases damage from backstabs. If you can pull one off, even a lowly iron dagger becomes a deadly weapon. Incompatible with venomous.
+
+**Venomous:**
+
+This enchantment inflicts a poison effect equal to its level on a successful backstab. While not as powerful as treachery, it is still useful if a target manages to survive the initial strike. Incompatible with treachery.
+
+**Fragile:**
+
+The curse of fragility can afflict any weapon, and causes the amount of durability lost from parrying to be tripled.
+
+**Phasing:**
+
+This dastardly curse causes parrying to have a 1 in 3 chance of failing (The deflection enchantment is unaffected). A sound will be played when a parry fails, as the enemy's attack phases through your weapon. 
+Jousting:
+
+This powerful enchantment is exclusive to spears. When riding an entity, the wielder of the spear will find that their spear has a considerable increase to damage. This works with any entity that is ridable. Yes, including vehicles like boats. Minecart jousts, anyone?
+
+**Intrusion:**
+
+A curse for quivers and scabbards that can sometimes be a blessing in disguise. Items enchanted with this curse will take priority over other similar items. This is especially useful when looting, as loot quivers and scabbards can sometimes come with items already inside.
+
+**Providence:**
+
+When an arrow is drawn from a quiver with the providence enchantment, there is a small chance the arrow won't be consumed, effectively duplicating the arrow. This works with any and all arrows, including tipped arrows. The chance is small though, so farming arrows with this is very difficult.
+
+**Swift Strike:**
+
+An enchantment for scabbards, swift strike is inspired by fictional representations of Japanese Iaido techniques. When a sword is drawn while sneaking, the player will perform a deadly special attack with the benefit of strength 5. This attack can hit up to three mobs at a time, provided they are close together. With a strong enough sword, this attack can easily one-shot many mobs, if you time it right. It also stacks with backstab, for even more damage. It is somewhat hard to time right though, and after performing it the scabbard is put on a very long cooldown, so it should be used sparingly.
+
+</details>
