@@ -4,6 +4,8 @@ mod: [Parry This!](https://www.curseforge.com/minecraft/mc-mods/parrying)
 
 The core of the mod is its mechanics, which add new ways to attack and defend. These are intended to supplement the vanilla combat system, and make new playstyles viable. If you aren't sure how to get started, a patchouli guidebook is available, crafted with a book and gold sword.
 
+![image](https://user-images.githubusercontent.com/7347489/201410187-49c29382-55c0-4225-ba9c-6f77da497e42.png)
+
 ### Parrying
 
 Parrying is a relatively simple mechanic. When you are hit with a melee attack, if you are swinging a weapon the attack will be deflected. A "weapon" in this case is any item with an attack damage value, eg a sword or pickaxe. To parry, you must be aiming at the attacker. Parrying is easier the higher the attack recharge meter is. A successful parry reduces the defense meter.
@@ -42,21 +44,32 @@ Parry This! adds several new weapons, with various strengths and weaknesses. The
 
 **Maces:**
 
+![image](https://user-images.githubusercontent.com/7347489/201409977-9df214dd-4047-492e-83f1-7c85de3e54be.png)
+
 Maces are relatively standard bludgeoning weapons. They deal the same damage as a sword, but are slower. The main advantage of a mace is their armor penetration, which allows them to kill armored targets faster than an equivalent sword.
 
 **Hammers:**
+
+![image](https://user-images.githubusercontent.com/7347489/201409944-df611d72-4400-4e1a-992c-e9593fa15589.png)
+
 
 These heavy weapons deal a large amount of damage, and ignore a large portion of the target's armor. The downside is they are very slow, and as such are not very suitable for parrying.
 
 **Flails:**
 
+![image](https://user-images.githubusercontent.com/7347489/201409906-b4f01c11-348e-4ada-8185-2a95a0c5a097.png)
+
 These unique weapons are very fast, and have a tiny amount of armor penetration. Their main advantage over other weapons is they can bypass a shield, dealing 50% damage to blocking targets. Flails also have a chain sound and unique animation.
 
 **Spears:**
 
+![image](https://user-images.githubusercontent.com/7347489/201410023-3c691f3f-ae42-46ac-a728-dcbc99e72738.png)
+
 Spears have extended reach, and can be thrown. A thrown spear deals more damage than a melee attack with one. Yes, they can backstab, even at range. Spears cannot be used for dual wielding.
 
 **Daggers:**
+
+![image](https://user-images.githubusercontent.com/7347489/201410080-e74c4ecd-22b4-4af4-bfef-55f3df26995c.png)
 
 Fast and throwable, daggers are versatile weapons. They have the unique ability to reduce the time a target is invulnerable after an attack, making them very useful for rapid attacks. Thrown daggers can indeed backstab, making them a rouge's favorite.
 
