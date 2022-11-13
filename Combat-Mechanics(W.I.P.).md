@@ -11,6 +11,8 @@ The core of the mod is its mechanics, which add new ways to attack and defend. T
 Parrying is a relatively simple mechanic. When you are hit with a melee attack, if you are swinging a weapon the attack will be deflected. A "weapon" in this case is any item with an attack damage value, eg a sword or pickaxe. To parry, you must be aiming at the attacker. Parrying is easier the higher the attack recharge meter is. A successful parry reduces the defense meter.
 
 ### Dual Wielding
+![image](https://user-images.githubusercontent.com/7347489/201512831-de324350-cea3-497c-a2fa-bf052b5fcf5f.png)
+![image](https://user-images.githubusercontent.com/7347489/201512834-f43fc92d-7e5e-4852-b7e3-b5c48e610c56.png)
 
 Dual Wielding allows you to use a weapon from your offhand. Parry This! uses a unique implementation of dual wield. Instead of using right click to trigger an offhand attack, you will alternate between your main and off hands by attacking normally. Dual wielding grants a small boost in attack speed, as well as a penalty for using weapons with differing speeds. Some weapons are marked as "two handed", and cannot be used for dual wielding.
 
@@ -27,10 +29,12 @@ Backstab is a powerful special attack that can be performed by attacking a targe
 Dodge is a movement ability, similar to sprinting. By holding alt (configurable) and tapping A, S, or D (or whatever keys your movement is bound to) you can leap left, backwards, or right, respectively. This ability has a short, invisible cooldown. Knockback resistance has an adverse effect on dodging, reducing its power. Thus, wearing Netherite armor will make dodging somewhat less effective. Additionally, you must be touching the ground to dodge, so it may not always be effective in pvp due to the large amount of jumping. The distance you dodge can be improved through the jump boost effect. Each level of jump boost adds roughly one block of dodge distance.
 
 ### Armor Penetration
+![image](https://user-images.githubusercontent.com/7347489/201512476-27998ef2-26c4-451a-b0ee-cb6a49c2e9b6.png)
 
 Certain weapons have a new attribute called "armor penetration". This attribute specifies a percentage of the weapon's damage that ignores armor. So if your weapon has 35% armor penetration, 35% of the weapon's damage will ignore armor. All bludgeoning weapons possess armor penetration to varying degrees.
 
 ### Defense Meter
+![image](https://user-images.githubusercontent.com/7347489/201512425-97971ca3-2644-4822-9686-6563cefdd703.png)
 
 The defense meter is the little shield under your crosshair that appears whenever you block or parry.  Whenever you parry a blow or block one with a shield, your defense meter is reduced. If it hits zero, you are briefly stunned, and any shield you were using is disabled briefly. It recharges fairly quickly, but higher damage blows will reduce the meter more, so be careful when up against high damage enemies such as vindicators or players with a hammer.
 
@@ -188,13 +192,11 @@ mod: [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-
 * Weapon combos
 
     Some weapons have a sequence of different attacks.
-* Dual wield any combination
 
-    Dual wield any set of one handed weapons! Use the attack hotkey to alternately attack with main-hand and off-hand.
 * Hold to attack
 
-    Hold the attack hotkey to spam attacks on cooldown (configurable).
+    Hold the attack hotkey to spam attacks on cooldown.
 * Swing thru grass
 
-    Attack instead of mining zero hardness blocks (configurable).
+    Attack instead of mining zero hardness blocks.
 
