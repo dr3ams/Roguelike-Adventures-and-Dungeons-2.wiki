@@ -30,7 +30,37 @@ Ars Nouveau is a magic mod inspired by Ars Magicka that allows players to craft 
 
 mod: [Eidolon](https://www.curseforge.com/minecraft/mc-mods/eidolon)
 
+![image](https://user-images.githubusercontent.com/7347489/201690981-bbbe39e5-2791-444a-bf45-083324015db6.png)
+
 mod: [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
+
+**Enigmatic Legacy** is designed to provide tools that will aid you in exploring seemingly endless reaches of Minecraft's worlds. As well as new resources, powerful gear and ancient relics - to reward you for doing so. Despite revolving around themes of arcane and mystery, Enigmatic Legacy doesn't stray too far away from what vanilla has to offer, instead attempting to expand upon it's mechanics and fill in the holes left open.
+
+That includes, but is not limited to new tools, armor and weapons, dungeon loot, potions, enchantment manipulations, means of inventory management, means of making chunk-sized holes in your world, means of management and new applications to ethereal substance known as experience, 1000th implementation of item magnets, faster and more convenient ways of villager enslavement, and, of course, god-tier gear somewhere around the corners of the endgame.
+
+New advancements will indicate your progress and most significant of your achievements in the mod. Every recipe can be unlocked in recipe book through obtaining one or multiple key ingredients, and most items have Shift-tooltip explaining their purpose, allowing you to learn everything you need to know in-game.
+
+![](https://github.com/skyjay1/img/blob/master/rpggods/rpggods-logo.png?raw=true)
+
+mod: [RPG Gods](https://www.curseforge.com/minecraft/mc-mods/rpg-gods)
+
+Introducing RPG Gods, a powerful, flexible way to add ancient mythology to Minecraft!
+
+This mod is based on the Gods and Favor systems in the [Greek Fantasy](https://www.curseforge.com/minecraft/mc-mods/greek-fantasy) mod, but with much more!
+
+**Features**
+* Customizable statues
+* Random gifts from the gods
+* The ability to tame any (yes any) creature!
+* The ability to scare monsters into becoming passive or even running away
+* Random effects (or extra damage) when you shoot an arrow
+* Potion effects when you begin a fight
+* Various creatures that are summoned by the gods, either to help or hurt you
+* Trade discounts with villagers
+* Bonus offspring from breeding
+* Bonus XP from XP orbs
+* Improved harvests from crops
+* ... and more!
 
 # Overhauled underground generation
 ![изображение_2022-10-04_101538426](https://user-images.githubusercontent.com/7347489/193757156-b39396cc-c838-49cf-b623-a1864659edbc.png)
