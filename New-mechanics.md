@@ -87,3 +87,8 @@ Mod: [Sapience](https://www.curseforge.com/minecraft/mc-mods/sapience)
 Piglins now have a reputation system that works similarly to Villagers. Doing things like fighting alongside them against Wither mobs, giving them gifts and bartering with them increases your reputation. Doing things like hurting or killing Piglin mobs and engaging in unauthorized mining/chest opening around them decreases your reputation.
 
 You can find full and updated info on mod's page.
+
+## Harder Branch Mining
+mod: [Harder Branch Mining](https://www.curseforge.com/minecraft/mc-mods/harder-branch-mining)
+
+Harder Branch Mining makes branch mining more difficult in various ways and to encourage caving.
