@@ -138,6 +138,41 @@ Additional illager-themed structures
 
 mod: [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures)
 
+# Getting around
+![](https://i.imgur.com/7ts8F7D.png)
+
+mod: [ViesCraft Machines](https://www.curseforge.com/minecraft/mc-mods/viescraft-airships)
+
+Current machine types: Flying, Ground, Sea, Hauler
+
+**Flying Machines:** These are machines that have the ability to travel through the air.
+            
+        - Able to travel virtually anywhere.
+        - Slow movement and handling speed.
+        - Being in water greatly slows forward speed.
+            
+**Ground Machines:** These are machines that hover 1 to 2 blocks above the ground when powered on and burning fuel. 
+            
+        - Can hover over solids and liquids.
+        - Moderate movement and handling speed.
+        - Being in water greatly slows forward speed.
+
+**Sea Machines:** These are machines that have the ability to travel over water.
+            
+        - Fast movement and handling speed.
+        - Being on land greatly slows forward speed.
+
+**Hauler Machines:** These machines are 1 seater, slow machines that move like ground machines and have a lot of storage slots with their 'Storage Box' system.
+            
+        - Has a 'Storage Box' system for the inventory. 1 item = 27 slots, max of 4 items (108 items).
+        - Can hover over solids and liquids.
+        - Slow movement and handling speed.
+        - Being in water greatly slows forward speed.
+
+![](https://media.forgecdn.net/attachments/309/15/2020-08-19-23_32_12-000141.png)
+
+mod: [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders)
+
 # Companions
 mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-companions)
 
