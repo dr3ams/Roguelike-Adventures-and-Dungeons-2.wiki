@@ -1,4 +1,3 @@
-# Quests
 # New Biomes
 ![2021-11-24_11 24 24](https://user-images.githubusercontent.com/7347489/193763146-54017403-e448-4b01-a64f-5991ae54f1c6.png)
 ![2021-11-24_18 25 06](https://user-images.githubusercontent.com/7347489/193763193-df38a154-86d5-4678-a84b-e223a37f5b37.png)
