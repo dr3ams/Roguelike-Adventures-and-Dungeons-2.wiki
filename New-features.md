@@ -80,13 +80,6 @@ The dungeon dimension limits building and block breaking. This allows for a prop
 
 mod: [Farmer's Delight + addons](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 
-# More Villagers
-mod: [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers)
-
-![](https://i.imgur.com/rgWbKwC.png)
-
-Ever felt bored of the Minecraft Villagers? Do you wish they sold more useful items? More Villagers aims to fix that by adding multiple new villager jobs, all with unique trades, workstations, and advancements!
-
 # New Lunar events
 mod: [Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials)
 
