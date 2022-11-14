@@ -169,7 +169,7 @@ Current machine types: Flying, Ground, Sea, Hauler
         - Slow movement and handling speed.
         - Being in water greatly slows forward speed.
 
-![](https://media.forgecdn.net/attachments/309/15/2020-08-19-23_32_12-000141.png)
+![image](https://user-images.githubusercontent.com/7347489/201689042-20728ef3-2e02-476a-96fb-bcf39218a8f8.png)
 
 mod: [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders)
 
