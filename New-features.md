@@ -151,10 +151,33 @@ mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-compa
 
 ![](https://raw.githubusercontent.com/justinwon777/HumanCompanions/main/models.png)
 
+This mod adds new human companions that can help you on your journey.
+
 * Knight, archer, and arbalist (crossbow) companions
 * Find them in the wild by their house
 * Give them food to have them join you
 * Will fight for you and can carry items (don't recommend storing valuables in them as they die easily)
 * Make them follow you or patrol an area
+
+Quick Guide
+Companions can have different looks. Some are shown here:
+
+![](https://raw.githubusercontent.com/justinwon777/HumanCompanions/main/models.png)
+
+They live in a wide variety of biomes in houses like these (plus more!):
+
+![](https://raw.githubusercontent.com/justinwon777/HumanCompanions/main/houses.png)
+
+* Give them something edible and they might join you as a companion.
+* Once they join you, you can access their inventory with right click.
+* They have names, but you can rename them with tags.
+* Shift+right click to toggle "sit", making them stay in place and not do anything.
+* Give them armor and weapons and they will automatically equip the best one in their inventory. They can only use the weapon they spawn with. Archers and arbalists do not need arrows.
+* They will follow you around the same way a wolf does. They will attack mobs that hurt you or you hurt, except creepers. They will give a warning if a creeper is nearby and run away.
+* Put food in their inventory and they will eat to heal themselves.
+* Toggle "Hunt" and "Alert" modes in their inventory to control their behavior.
+* Toggle between follow, patrol, and guard states
+* Toggle stationery to keep archers and arbalists standing while shooting
+* You could do "/locate humancompanions:companion_house" to find a house quickly.
 
 # +++ AND A LOT MORE!
