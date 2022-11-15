@@ -102,6 +102,29 @@ https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-
 5. Run LaunchServer.bat or .sh
 6. Enjoy.
 
+<details>
+  <summary>IF YOU HAVE AN ERROR LIKE THIS(click to show)</summary>
+                      
+![](https://user-images.githubusercontent.com/116270504/201903862-4df28171-5e20-4dd9-9854-9bd401124b5b.png)
+
+Looks like you have Java 18 installed.
+You need to specify Java 8 path in .bat file.
+
+1. Download Java 8 here [https://www.java.com/en/download/manual.jsp]( https://www.java.com/en/download/manual.jsp) (Offline or Online instal)
+2. Go to **C:\Program Files\Java** and see what Java version you have. You need the one starting with 1.8.0...
+![image](https://user-images.githubusercontent.com/7347489/201917357-59dddc85-5db7-4bab-aca9-889a77a37818.png)
+
+   Right here I have **jre1.8.0_291** That's the one we need! Probably for you it will be different.
+
+3. Now you need to specify the exact path in .bat:
+   - Open **LaunchServer.bat** with notepad
+   - Instead of **Java** specify your full path to Java
+For me the whole file would look like this:
+`"C:\Program Files\Java\jre1.8.0_291\bin\java.exe" -Xmx4G -jar forge-1.16.5-36.2.33.jar nogui
+pause`
+
+</details>
+
 _You may also need to do a port forwarding:_ 
 
 <https://www.youtube.com/watch?v=X75GbRaGzu8>
