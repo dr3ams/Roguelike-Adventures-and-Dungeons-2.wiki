@@ -4,11 +4,11 @@ Upon a player killing the wither for the first time a message will appear in cha
 
 This message signifies the player meeting the requirements for legendary and ultimate champions to begin spawning (light blue and purple particles)
 
-![image](https://user-images.githubusercontent.com/85318453/212906442-088175cb-5238-4d37-810b-ec225aa2b75b.png)
+![image](https://user-images.githubusercontent.com/85318453/212908032-b13defca-9348-4bd1-b50c-123dd53cc75e.png)
 
 Upon a player killing the enderdragon for the first time a message will appear in chat
 ![image](https://user-images.githubusercontent.com/85318453/212906887-65d91ef8-5560-478f-8e33-b5ac96551945.png)
 
 This message signifies the player meeting the requirements for demonic champions to begin spawning (dark blue particles)
 
-![image](https://user-images.githubusercontent.com/85318453/212906989-8852c679-0cd9-4e58-84b9-309354c7a693.png)
+![image](https://user-images.githubusercontent.com/85318453/212907770-3516a45c-dbc0-40e4-af7c-74cf92e701bf.png)
