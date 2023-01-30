@@ -11,7 +11,6 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 - Open Project MMO's menu (default p) to see the Glossary, you can see highest unlocked items there, or enable "showLevelUpUnlocks" in the GUI Settings for messages in chat
 - If you fall without using your jump, you can jump midair
 - The "List Players" key will show you entity names on Xaero's Minimap/WorldMap
-- Watch your step in the Aether, falling off the edge will bring you back to the overworld.
 * Eat a variety of different food as it can increase your maximum hearts.
 * Complete quests to earn coins. Coins can be used to purchase loot boxes, as well as a variety of useful items like raw materials, weapons and food.
 * Not sure how to proceed? Check your advancements or quests for instructions on what to do next.
