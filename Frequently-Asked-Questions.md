@@ -83,9 +83,9 @@ A: Unlike Curios these use a special menu. They grant passive buffs to the playe
 
 14.
 
-Q: Why can't I complete the snow-queen quest?
+Q: Why can't I damage the Hydra in the Twilight Forest? / Why am I burning even though I killed the Minoshroom?
 
-A: It's a bug with the questing system. 
+A: You need to eat the Meef Stroganoff to gain access to the hydra swamps.
 
 15.
 
