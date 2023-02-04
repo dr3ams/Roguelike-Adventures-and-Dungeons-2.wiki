@@ -166,3 +166,12 @@ A: This can happen for 3 different reasons:
 Answer for 1: you will have to eat a cookie enchanted with Death's odium. Must be a stack of at least 2 cookies to work.
 Answer for 2: it slowly regenerates every minecraft morning. Sleep to get it back faster.
 Answer for 3: you will have to head back to your death spot and retrieve the soul crystal that dropped.
+
+27.
+
+Q: How do i repair XY item?
+
+A:
+![image](https://user-images.githubusercontent.com/85318453/216794079-2ea52c49-d4c8-4d98-81be-bfc7fcd7a8bc.png)
+
+Side Note:Runic anvil will only repair relic artifacts if you have xp points not 
