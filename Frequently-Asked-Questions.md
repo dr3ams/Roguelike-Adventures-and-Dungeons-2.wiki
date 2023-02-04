@@ -79,7 +79,7 @@ A: 200.
 
 Q: What are Trinkets?
 
-A: Unlike Curios these use a special menu. They grant passive buffs to the player, and more slots can be unlocked with xp. Check your keybinds on how to open the menu.
+A: Unlike Curios these use a special menu. They grant passive buffs to the player, and more slots can be unlocked with xp. The menu is opened with R by default but it conflicts with some other binds so you need to change it.
 
 14.
 
@@ -153,3 +153,16 @@ A: They are used to upgrade the paraglider's stamina.
 Q: What is the best armor/weapon in the game?
 
 A: Most say it is dreadsteel, but it is better to use the armor that fits your needs the most. Armor is capped at 30, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a powerful special ability like the dreadsteel scythe rather than just focusing on its attack damage.
+
+26.
+
+Q: Why is my health lower than before after I died?
+
+A: This can happen for 3 different reasons:
+1. You had an item with death's odium.
+2. You are wearing the broken heart/phylactery charm
+3. You are wearing the Ring of the Seven Curses.
+
+Answer for 1: you will have to eat a cookie enchanted with Death's odium. Must be a stack of at least 2 cookies to work.
+Answer for 2: it slowly regenerates every minecraft morning. Sleep to get it back faster.
+Answer for 3: you will have to head back to your death spot and retrieve the soul crystal that dropped.
