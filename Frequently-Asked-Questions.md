@@ -174,4 +174,4 @@ Q: How do i repair XY item?
 A:
 ![image](https://user-images.githubusercontent.com/85318453/216794079-2ea52c49-d4c8-4d98-81be-bfc7fcd7a8bc.png)
 
-Side Note:Runic anvil will only repair relic artifacts if you have xp points not 
+Side Note: Runic anvil will only repair relics if you have xp points (the green part of xp bar)
