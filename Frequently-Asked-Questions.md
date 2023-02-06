@@ -169,9 +169,15 @@ Answer for 3: you will have to head back to your death spot and retrieve the sou
 
 27.
 
-Q: How do i repair XY item?
+Q: How do I repair XY item?
 
 A:
 ![image](https://user-images.githubusercontent.com/85318453/216794079-2ea52c49-d4c8-4d98-81be-bfc7fcd7a8bc.png)
 
 Side Note: Runic anvil will only repair relics if you have xp points (the green part of xp bar)
+
+28. 
+
+Q: Simple Storage remote does not work
+
+A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
