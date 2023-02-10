@@ -8,11 +8,13 @@ Depending on what launcher your using to play the modpack you may have to manual
 
 2. Go to settings 
 
-3. Click autodetect 
 ![image](https://user-images.githubusercontent.com/85318453/218064179-a4315c8f-163d-465e-8e8b-7b6f94cdc921.png)
+3. Click autodetect 
 
+
+![image](https://user-images.githubusercontent.com/85318453/218064946-95c8ae21-7dba-4006-bf5f-e4ff7ac3cc42.png)
 4. Choose java 8 and click ok
-![image](https://user-images.githubusercontent.com/85318453/218064424-210ceb22-786c-466c-9194-e4c7cecd29d4.png)
+
 
 
 # Server setup
