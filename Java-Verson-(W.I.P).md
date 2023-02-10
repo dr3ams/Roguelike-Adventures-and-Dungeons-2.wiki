@@ -11,7 +11,7 @@ https://www.java.com/en/download/manual.jsp
 
 ![image](https://user-images.githubusercontent.com/85318453/213873831-29798d01-1668-4629-89d1-1163bc1b3309.png)
 
-2. Click instance
+2. Click edit instance
 
 3. Go to settings 
 
