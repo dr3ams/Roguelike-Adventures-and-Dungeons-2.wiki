@@ -181,3 +181,10 @@ Side Note: Runic anvil will only repair relics if you have xp points (the green 
 Q: Simple Storage remote does not work
 
 A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
+
+29
+
+Q:Why do spawners look like this?
+![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
+
+A:Spawners have a limit of spawning 250 mobs
