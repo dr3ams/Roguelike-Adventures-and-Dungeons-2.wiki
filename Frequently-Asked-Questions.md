@@ -180,7 +180,7 @@ Side Note: Runic anvil will only repair relics if you have xp points (the green 
 
 Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
 
-A: The Etherium Tools can mine multiple blocks though they need items from the end to craft.
+A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock.
 
 29. 
 
