@@ -176,13 +176,19 @@ A:
 
 Side Note: Runic anvil will only repair relics if you have xp points (the green part of xp bar)
 
-28. 
+28.
+
+Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
+
+A: The Etherium Tools can mine multiple blocks though they need items from the end to craft.
+
+29. 
 
 Q: Simple Storage remote does not work
 
 A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
 
-29
+30.
 
 Q:Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
