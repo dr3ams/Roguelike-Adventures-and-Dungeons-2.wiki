@@ -59,102 +59,108 @@ A: Mine magic crystals and use tattered tomes. Then after level 5 you can start 
 
 10.
 
+Q: Why can't I use boomerang/phantasmal blade / any other melee that throws projectiles despite having the requirements?
+
+A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic.
+
+11.
+
 Q: How do I level dragonslayer?
 
 A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 200 xp, increased when a dragon skull is in your offhand or you are using a dragon bone weapon.
 
-11.
+12.
 
 Q: How to get Dragon Eggs?
 
 A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4 female dragon. They have spots unlike their male counterparts.
 
-12.
+13.
 
 Q: What is the max level for skills?
 
 A: 200.
 
-13.
+14.
 
 Q: What are Trinkets?
 
 A: Unlike Curios these use a special menu. They grant passive buffs to the player, and more slots can be unlocked with xp. The menu is opened with R by default but it conflicts with some other binds so you need to change it.
 
-14.
+15.
 
 Q: Why can't I damage the Hydra in the Twilight Forest? / Why am I burning even though I killed the Minoshroom?
 
 A: You need to eat the Meef Stroganoff to gain access to the hydra swamps.
 
-15.
+16.
 
 Q: I keep auto-jumping and can't turn Auto-jump off!
 
 A: Press H to toggle between auto-jump, auto-step, and none.
 
-16.
+17.
 
 Q: There is an inventory on my screen! How do I get rid of it?
 
 A: Press I to hide it.
 
-17.
+18.
 
 Q: How do I pick up spawners?
 
 A: You can't. Sorry. They also disappear after 250 spawns, so they are temporary anyways.
 
-18.
+19.
 
 Q: Why can't I apply X enchantment to an item?
 
 A: Press U in JEI to see what it can be applied to. The UE menu also shows what enchantments it is incompatible with.
 If it doesn't have any, its probably bugged or disabled so just grindstone it down into xp.
 
-19.
+20.
 
 Q: Why can't I veinmine blocks?
 
 A: Only ores and logs can be veinmined in this pack.
 
-20.
+21.
 
 Q: Why can't I find any Ice and Fire dragons?
 
 A: Dragons only spawn 1000 blocks away from the world center. Even then they are very rare.
 
-21.
+22.
 
 Q: How do I "wear" the dragon skull (or other non-armor item with "wear")?
 
 A: Put it in your offhand.
 
-22.
+23.
 
 Q: How do I loot a dead dragon?
 
 A: Right-click with empty hand.
 
-23.
+24.
 
 Q: Is there any storage bigger than chests?
 
 A: Backpacks can be used as chests since they are placeable.
 
-24.
+25.
 
 Q: What do spirit orbs do?
 
 A: They are used to upgrade the paraglider's stamina. 
 
-25.
+26.
 
 Q: What is the best armor/weapon in the game?
 
 A: Most say it is dreadsteel, but it is better to use the armor that fits your needs the most. Armor is capped at 30, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a powerful special ability like the dreadsteel scythe rather than just focusing on its attack damage.
 
-26.
+27.
 
 Q: Why is my health lower than before after I died?
 
@@ -167,7 +173,7 @@ Answer for 1: you will have to eat a cookie enchanted with Death's odium. Must b
 Answer for 2: it slowly regenerates every minecraft morning. Sleep to get it back faster.
 Answer for 3: you will have to head back to your death spot and retrieve the soul crystal that dropped.
 
-27.
+28.
 
 Q: How do I repair XY item?
 
@@ -176,19 +182,19 @@ A:
 
 Side Note: Runic anvil will only repair relics if you have xp points (the green part of xp bar)
 
-28.
+29.
 
 Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
 
 A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock.
 
-29. 
+30. 
 
 Q: Simple Storage remote does not work
 
 A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
 
-30.
+31.
 
 Q:Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
