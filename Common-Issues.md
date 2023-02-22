@@ -1,0 +1,29 @@
+**Crashes On M1 Mac or Mac in general**
+
+The following mods need to be removed
+
+magnesium extras mc
+oculus
+rubidium
+Memorysettings
+Roadrunner
+
+**Crashes With Optifine Added**
+
+Optifine is in compatible with
+
+magnesium extras mc
+oculus
+rubidium 
+
+these are all performance mods that do exactly what optifine does but having less issues replacing them with optifine is not reccomended.
+
+**Project MMO has failed to load correctly/ Unable to start jvm**
+You have another java version installed that is taking priority over java 8 64 bit guide can be found [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Java-Verson-(W.I.P))
+
+**Clicking On Shop Crashes**
+
+This means the server is running with online-mode=false in the server console this means certain mods will not be able to save data correctly to fix this set online-mode=true.
+
+
+
