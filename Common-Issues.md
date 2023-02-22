@@ -2,7 +2,7 @@
 
 The following mods need to be removed
 
-* magnesium extras mc
+* magnesium extras mc (magnesium / rubidium extras)
 * oculus
 * rubidium
 * Memorysettings
@@ -12,7 +12,7 @@ The following mods need to be removed
 
 Optifine is in compatible with
 
-* magnesium extras mc
+* magnesium extras mc (magnesium / rubidium extras)
 * oculus
 * rubidium 
 
