@@ -2,19 +2,19 @@
 
 The following mods need to be removed
 
-magnesium extras mc
-oculus
-rubidium
-Memorysettings
-Roadrunner
+* magnesium extras mc
+* oculus
+* rubidium
+* Memorysettings
+* Roadrunner
 
 # Crashes With Optifine Added
 
 Optifine is in compatible with
 
-magnesium extras mc
-oculus
-rubidium 
+* magnesium extras mc
+* oculus
+* rubidium 
 
 these are all performance mods that do exactly what optifine does but having less issues replacing them with optifine is not reccomended.
 
