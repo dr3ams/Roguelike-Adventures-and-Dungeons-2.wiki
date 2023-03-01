@@ -107,60 +107,72 @@ A: Press I to hide it.
 
 18.
 
+Q: How do I get rid of the cube next to my crosshair?
+
+A: You enabled rotation lock. Press K to turn it back off. Rotation lock makes all the blocks you place face in the same direction.
+
+19.
+
+Q: I accidentally removed the trashcan slot from my inventory! How do I get it back?
+
+A: Press T while in the inventory to get it back.
+
+20.
+
 Q: How do I pick up spawners?
 
 A: You can't. Sorry. They also disappear after 250 spawns, so they are temporary anyways.
 
-19.
+21.
 
 Q: Why can't I apply X enchantment to an item?
 
 A: Press U in JEI to see what it can be applied to. The UE menu also shows what enchantments it is incompatible with.
 If it doesn't have any, its probably bugged or disabled so just grindstone it down into xp.
 
-20.
+22.
 
 Q: Why can't I veinmine blocks?
 
 A: Only ores and logs can be veinmined in this pack.
 
-21.
+23.
 
 Q: Why can't I find any Ice and Fire dragons?
 
 A: Dragons only spawn 1000 blocks away from the world center. Even then they are very rare.
 
-22.
+24.
 
 Q: How do I "wear" the dragon skull (or other non-armor item with "wear")?
 
 A: Put it in your offhand.
 
-23.
+25.
 
 Q: How do I loot a dead dragon?
 
 A: Right-click with empty hand.
 
-24.
+26.
 
 Q: Is there any storage bigger than chests?
 
 A: Backpacks can be used as chests since they are placeable.
 
-25.
+27.
 
 Q: What do spirit orbs do?
 
-A: They are used to upgrade the paraglider's stamina. 
+A: They are used to upgrade the paraglider's stamina, and also open Gateways.
 
-26.
+28.
 
 Q: What is the best armor/weapon in the game?
 
 A: Most say it is dreadsteel, but it is better to use the armor that fits your needs the most. Armor is capped at 30, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a powerful special ability like the dreadsteel scythe rather than just focusing on its attack damage.
 
-27.
+29.
 
 Q: Why is my health lower than before after I died?
 
@@ -173,7 +185,7 @@ Answer for 1: you will have to eat a cookie enchanted with Death's odium. Must b
 Answer for 2: it slowly regenerates every minecraft morning. Sleep to get it back faster.
 Answer for 3: you will have to head back to your death spot and retrieve the soul crystal that dropped.
 
-28.
+30.
 
 Q: How do I repair XY item?
 
@@ -182,19 +194,19 @@ A:
 
 Side Note: Runic anvil will only repair relics if you have xp points (the green part of xp bar)
 
-29.
+31.
 
 Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
 
 A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock.
 
-30. 
+32. 
 
 Q: Simple Storage remote does not work
 
 A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
 
-31.
+33.
 
 Q:Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
