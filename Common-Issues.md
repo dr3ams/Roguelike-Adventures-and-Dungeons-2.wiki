@@ -20,7 +20,7 @@ these are all performance mods that do exactly what optifine does but having les
 
 # Project MMO has failed to load correctly/ Unable to start jvm
 
-You have another java version installed that is taking priority over java 8 64 bit guide can be found [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Java-Verson-(W.I.P))
+You have another java version installed that is taking priority over java 8 64 bit guide can be found [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Java-Verison-(W.I.P))
 
 # Clicking On Shop Crashes
 
