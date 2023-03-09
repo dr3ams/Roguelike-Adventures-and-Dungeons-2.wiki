@@ -205,6 +205,7 @@ A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple b
 Q: Simple Storage remote does not work
 
 A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
+Requires 2 minecarts
 
 33.
 
