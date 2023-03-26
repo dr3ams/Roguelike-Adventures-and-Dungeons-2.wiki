@@ -17,6 +17,7 @@ Optifine is in compatible with
 * rubidium 
 
 these are all performance mods that do exactly what optifine does but having less issues replacing them with optifine is not reccomended.
+If you have a quadro gpu you will need to remove them for the modpack to work correctly.
 
 # Project MMO has failed to load correctly/ Unable to start jvm
 
