@@ -5,6 +5,7 @@ The following mods need to be removed
 * magnesium extras mc (magnesium / rubidium extras)
 * oculus
 * rubidium
+* Road runner
 
 # Crashes With Optifine Added
 
