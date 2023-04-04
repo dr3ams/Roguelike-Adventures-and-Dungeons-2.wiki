@@ -243,3 +243,10 @@ Weapons: Wooden Planks
 Artifacts: Bottle of enchanting
 
 Bows and Crossbows cannot be repaired through materials. You have to use mending or another bow of the same type. 
+
+35. 
+
+Q: How do I get rid of the annoying bat following me? / How to get rid of constant bat sounds?
+
+A: Take off your Spelunker Armor / Cave Crawler Armor.
+
