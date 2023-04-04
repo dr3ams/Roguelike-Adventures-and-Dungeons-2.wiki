@@ -219,17 +219,27 @@ A:Spawners have a limit of spawning 250 mobs
 Q: How to repair Dungeons Gear Items?
 
 A: By default every armor can be repaired using either string, iron ingots, or bones, or leather, or oak logs
+
 -bone: bones
+
 -cloth/robe: string
+
 -heavy_plate: iron ingot
+
 -hide: bones
+
 -light_plate: iron ingot
+
 -medium_plate: iron ingot
+
 -pelt: leather
+
 -wither_bone: bone (not wither bones)
+
 -wood (beehive): oak log HAS TO BE OAK LOGS, no other wood type
 
 Weapons: Wooden Planks
+
 Artifacts: Bottle of enchanting
 
 Bows and Crossbows cannot be repaired through materials. You have to use mending or another bow of the same type. 
