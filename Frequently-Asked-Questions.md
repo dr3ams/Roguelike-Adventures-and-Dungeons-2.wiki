@@ -248,5 +248,5 @@ Bows and Crossbows cannot be repaired through materials. You have to use mending
 
 Q: How do I get rid of the annoying bat following me? / How to get rid of constant bat sounds?
 
-A: Take off your Spelunker Armor / Cave Crawler Armor.
+A: Take off your Spelunker Armor / Cave Crawler Armor. You will then have to kill the bat with indirect damage like lava. It won't respawn if you don't have the armor worn.
 
