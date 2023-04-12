@@ -250,3 +250,8 @@ Q: How do I get rid of the annoying bat following me? / How to get rid of consta
 
 A: Take off your Spelunker Armor / Cave Crawler Armor. You will then have to kill the bat with indirect damage like lava. It won't respawn if you don't have the armor worn.
 
+36.
+
+Q: Why can't I get enchanted books from librarians?
+
+A: They no longer sell them in this pack to encourage getting them from exploring. Seriously how is breaking and placing a lectern over and over fun smh
