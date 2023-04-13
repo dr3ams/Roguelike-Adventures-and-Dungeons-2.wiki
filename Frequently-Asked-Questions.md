@@ -255,3 +255,13 @@ A: Take off your Spelunker Armor / Cave Crawler Armor. You will then have to kil
 Q: Why can't I get enchanted books from librarians?
 
 A: They no longer sell them in this pack to encourage getting them from exploring. Seriously how is breaking and placing a lectern over and over fun smh
+
+37.
+
+Q: How do I get mending?
+
+A: Go dungeon exploring or go fishing.
+If you find gear with mending use the disenchantment methods above in Question 2 to obtain the enchantment as a book.
+
+Also try looking for other mending alternatives like ender mending, life mending, or warrior's grace.
+
