@@ -1,3 +1,9 @@
+# Crashes On Quadro Gpu
+
+* magnesium extras mc (magnesium / rubidium extras)
+* oculus
+* rubidium
+
 # Crashes On M1 Mac or Mac in general
 
 The following mods need to be removed
