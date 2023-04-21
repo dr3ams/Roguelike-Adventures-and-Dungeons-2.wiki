@@ -200,3 +200,5 @@ mod: [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-
 
     Attack instead of mining zero hardness blocks.
 
+Better Combat also features a "feint" control, which cancels your attack animation early. This can be useful for faking out your enemies or to quickly block an attack with your shield
+
