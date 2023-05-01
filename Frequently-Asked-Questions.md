@@ -265,3 +265,8 @@ If you find gear with mending use the disenchantment methods above in Question 2
 
 Also try looking for other mending alternatives like ender mending, life mending, or warrior's grace.
 
+38.
+
+Q: How do I level Alchemy?
+
+A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
