@@ -270,3 +270,10 @@ Also try looking for other mending alternatives like ender mending, life mending
 Q: How do I level Alchemy?
 
 A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
+
+39.
+
+Q: Why can't I put potions in the brewing stand?
+
+A: You can only place them in one at a time. Unstack them first.
+
