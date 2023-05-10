@@ -89,6 +89,11 @@ TBA
 https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator
 
 # Server
+Minecraft 1.16.5 server requires JAVA 8 64-Bit. If you don't have it you can download it here: 
+
+https://www.java.com/en/download/manual.jsp
+
+![image](https://user-images.githubusercontent.com/85318453/213873831-29798d01-1668-4629-89d1-1163bc1b3309.png)
 
 1. Download latest Serverpack for modpack:
 
@@ -109,6 +114,8 @@ https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-
 
 Looks like you have Java 18 installed.
 You need to specify Java 8 path in .bat file.
+
+It may also appears as projectmmo has failed to load
 
 1. Download Java 8 here [https://www.java.com/en/download/manual.jsp]( https://www.java.com/en/download/manual.jsp) (Offline or Online instal)
 2. Go to **C:\Program Files\Java** and see what Java version you have. You need the one starting with 1.8.0...
