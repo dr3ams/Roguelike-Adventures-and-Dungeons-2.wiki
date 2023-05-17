@@ -277,3 +277,8 @@ Q: Why can't I put potions in the brewing stand?
 
 A: You can only place them in one at a time. Unstack them first.
 
+40.
+
+Q: How do you tame the Pegasus?
+
+A: With a golden bridle. Looks like a lead but golden colored.
