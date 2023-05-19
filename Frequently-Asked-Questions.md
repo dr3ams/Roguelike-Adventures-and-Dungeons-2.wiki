@@ -212,7 +212,7 @@ Requires 2 minecarts
 Q:Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
 
-A:Spawners have a limit of spawning 250 mobs
+A:Spawners have a limit of spawning 50 mobs
 
 34.
 
