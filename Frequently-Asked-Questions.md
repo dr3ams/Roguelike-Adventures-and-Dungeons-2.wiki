@@ -282,3 +282,9 @@ A: You can only place them in one at a time. Unstack them first.
 Q: How do you tame the Pegasus?
 
 A: With a golden bridle. Looks like a lead but golden colored.
+
+41.
+
+Q: Can I change my specialization?
+
+A: **NO.**
