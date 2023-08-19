@@ -135,3 +135,70 @@ pause`
 _You may also need to do a port forwarding:_ 
 
 <https://www.youtube.com/watch?v=X75GbRaGzu8>
+
+# Java Arguments
+**Java Arguments for Systems with good CPU, but lacking RAM:**
+
+These can improve your Performance regardless of your setup (unless it's super low end, aka. Potato), 
+but generally only intended and suggested for those that lack in RAM, but not CPU Power.
+
+`-d64 -XX:+UseCompressedOops -XX:NewSize=84m  -XX:+UseAdaptiveGCBoundary -XX:NewRatio=3 -XX:+UseParNewGC -XX:+UseConcMarkSweepGC -XX:MaxGCPauseMillis=10 -XX:GCPauseIntervalMillis=50 -XX:MaxGCMinorPauseMillis=7 -XX:+ExplicitGCInvokesConcurrent -XX:+BindGCTaskThreadsToCPUs`
+
+**Arguments for good Systems in Heavy Packs:**
+
+The goal of these Arguments is to reduce the Garbage already at runtime, which it does pretty well.
+
+However the Garbage Collector in use, is not shipped by default and is only distributed in specific Versions and in earlier Versions by specific Vendors.
+
+Java 8 (Minecraft 1.7.10-1.16.5): https://adoptium.net/marketplace/?version=8
+
+Java 17 (Minecraft 1.18+): https://adoptium.net/marketplace/?version=17
+
+When downloading for Java 8, make sure it's from the Vendor "Red Hat" 
+![image](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/7347489/2bcc1065-0d28-4685-b171-8f26d5188b18)
+
+For **Windows Users**, there are now 2 choices ".msi" and ".zip".
+Either is fine, and it doesnt matter which one you take, merily your further handling of these will be different.
+If you want simplicity and ease of use, please take the .msi.
+
+* MSI: simply run the executable and select your desired Path where it should be installed.
+* ZIP: Relocate the zip to your folder of your liking and unzip it, the Path will be needed later.
+
+If you have **Linux**, you should already be aware of what to do in the first place, sry.
+
+**Next you want to go into your Modpack Manager Program.**
+
+In this case PrismMC has been used.
+
+Since it's a fork of MultiMC(MMC) it will be the same process for MMC and PolyMC, another fork.
+
+You want to open the targeted Modpack Instance, aka. "Edit".
+
+There you then navigate to the Settings Tab.
+
+![image](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/7347489/afb7c1ca-a6bd-4dd3-a1eb-989485d63421)
+
+You will now see 3 sections
+* "Java Installation"
+* "Memory"
+* "Java Arguments"
+
+This now also where your decision of .msi or .zip matters.
+* MSI: Checkmark "Java Installation" and now click on "Auto-detect". 
+A new Window should pop up and you should see something like in the Image attached. 
+You simply choose either of those, which one doesn't matter.
+* ZIP: Checkmark "Java Installation" and now click on "Browse".
+A new Window should pop up, where you now have to navigate to the location of the unzipped file.
+And navigate all the way to the "bin" folder where you find the "java.exe", which you have to select.
+
+![image](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/7347489/00cb4986-4d8b-4479-a459-89ce461d3343)
+
+Next up is the **Memory Allocation.**
+Checkmark "memory", unlike with other Garbage Collectors, for this use case you want your "Minimum memory allocation" and "Maximum memory allocation" to be of EQUAL size.
+I'd suggest 6656MiB. If you are playing a bit heavier Packs or would like to play with Shaders, instead use 8192MiB.
+
+![image](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/7347489/c2f1a280-d9f9-41fd-8fae-5c5c93f447b0)
+
+Lastly, you checkmark "Java Arguments" and insert this text into it:
+
+`-XX:+UseShenandoahGC -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+UseNUMA -XX:+DisableExplicitGC -XX:-UseBiasedLocking -XX:ShenandoahGCMode=satb -XX:ShenandoahGCHeuristics=compact -XX:ConcGCThreads=3 -XX:ShenandoahAllocationThreshold=65 -XX:+ShenandoahPacing -XX:ShenandoahPacingMaxDelay=15 -XX:ParallelGCThreads=6 -XX:MaxGCPauseMillis=50 -XX:MaxTenuringThreshold=1 -XX:+UseStringDeduplication -XX:+OptimizeStringConcat -XX:SurvivorRatio=24 -XX:+ParallelRefProcEnabled -XX:+PerfDisableSharedMem`
