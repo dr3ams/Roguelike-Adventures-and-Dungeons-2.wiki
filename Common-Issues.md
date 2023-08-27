@@ -33,7 +33,7 @@ You have another java version installed that is taking priority over java 8 64 b
 
 # Clicking On Shop Crashes
 
-This means the server is running with online-mode=false in the server console this means certain mods will not be able to save data correctly to fix this set online-mode=true.
+This means the server is running with online-mode=false in the server properties (may be called something else) this means certain mods will not be able to save data correctly to fix this set online-mode=true.
 
 # Quest book crashes on server
 
