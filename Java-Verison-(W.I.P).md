@@ -5,7 +5,7 @@ Depending on what launcher your using to play the modpack you may have to manual
 # Multimc (and any of its forks require you to assign the java version it uses for modpacks)
 
 
-1. Minecraft 1.16.5 requires JAVA 8 64-Bit. If you don't have it you can download it here: 
+1. Minecraft 1.12.2 requires JAVA 8 64-Bit. If you don't have it you can download it here: 
 
 https://www.java.com/en/download/manual.jsp
 
