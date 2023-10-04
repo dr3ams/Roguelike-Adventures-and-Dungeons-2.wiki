@@ -38,21 +38,7 @@ Each activity has a rarity of unlocking trinkets eg: killing bosses has a better
 
 You can access the trinket GUI by pressing the R key on your keyboard. 
 # Tools, armours, jewelry
-![изображение_2022-08-24_233145469](https://user-images.githubusercontent.com/7347489/186516978-beafa9ab-a6c0-40af-8063-f2e097d4a4ad.png)
 
-**Mod:** [Random Loot Mod](https://www.curseforge.com/minecraft/mc-mods/random-loot-mod)
-
-Wiki: [Random Loot Mod Wiki](https://github.com/TheMarstonConnell/randomlootmod/wiki)
-
-There are 3 tiers of cases: Basic, Golden, and Titan, these cases drop swords, shovels, axes, pickaxes, bows and armor that have random amounts of hit damage and attack speed, as well as random effects. Each tool you receive will have an experience bar and once full your tool will level up and gain better attributes such as attack speed or attack damage!
-
-**Repairing tools is now done in vanilla anvils.** The catch? You must use Random Clusters to repair your tools.
-
-Clusters are made from 4 chunks which are made from 4 shards which can be obtained through blasting cases away in the blast furnace.
-
-Also naming tools is just the same as vanilla but you will lose your fancy colored name.
-***
-![изображение_2022-08-26_104156648](https://user-images.githubusercontent.com/7347489/186849132-d261accc-1850-4699-9621-97881139def1.png)
 
 **Mod:** [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)
 
