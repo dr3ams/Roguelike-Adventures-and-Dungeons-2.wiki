@@ -200,21 +200,14 @@ Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in R
 
 A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock.
 
-32. 
-
-Q: Simple Storage remote does not work
-
-A: The chunk has to be loaded for now use the portal method with an undergarden portal https://youtu.be/B8z7q_pwjL4
-Requires 2 minecarts
-
-33.
+32.
 
 Q:Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
 
 A:Spawners have a limit of spawning 50 mobs
 
-34.
+33.
 
 Q: How to repair Dungeons Gear Items?
 
@@ -244,19 +237,19 @@ Artifacts: Bottle of enchanting
 
 Bows and Crossbows cannot be repaired through materials. You have to use mending or another bow of the same type. 
 
-35. 
+34. 
 
 Q: How do I get rid of the annoying bat following me? / How to get rid of constant bat sounds?
 
 A: Take off your Spelunker Armor / Cave Crawler Armor. You will then have to kill the bat with indirect damage like lava. It won't respawn if you don't have the armor worn.
 
-36.
+35.
 
 Q: Why can't I get enchanted books from librarians?
 
 A: They no longer sell them in this pack to encourage getting them from exploring. Seriously how is breaking and placing a lectern over and over fun smh
 
-37.
+36.
 
 Q: How do I get mending?
 
@@ -265,25 +258,25 @@ If you find gear with mending use the disenchantment methods above in Question 2
 
 Also try looking for other mending alternatives like ender mending, life mending, or warrior's grace.
 
-38.
+37.
 
 Q: How do I level Alchemy?
 
 A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
 
-39.
+38.
 
 Q: Why can't I put potions in the brewing stand?
 
 A: You can only place them in one at a time. Unstack them first.
 
-40.
+39.
 
 Q: How do you tame the Pegasus?
 
 A: With a golden bridle. Looks like a lead but golden colored.
 
-41.
+40.
 
 Q: Can I change my specialization?
 
