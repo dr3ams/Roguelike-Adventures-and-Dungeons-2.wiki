@@ -49,7 +49,7 @@ dread, dragons, the wither, and bandits from atum, Twilight Forest bosses, and t
 
 Q: How do I level shadow?
 
-A: Killing villagers, pixies, the goblin trader and crafting straw effigies levels up shadow.
+A: Killing villager guards, pixies, the goblin trader and crafting straw effigies levels up shadow.
 
 9.
 
@@ -67,13 +67,13 @@ A: Pmmo considers any projectile to be Magic or Archery even if it came from a m
 
 Q: How do I level dragonslayer?
 
-A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 200 xp, increased when a dragon skull is in your offhand or you are using a dragon bone weapon.
+A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 200 xp, increased when a dragon skull is in your offhand or you are using a dragon bone weapon.(Komodo dragon gives about 0.01 dragonslayer as a joke)
 
 12.
 
 Q: How to get Dragon Eggs?
 
-A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4/5 female dragon. They have spots unlike their male counterparts.
+A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4/5 female dragon. They have no spots and more curvy horns unlike their male counterparts.
 
 13.
 
@@ -202,7 +202,7 @@ Side Note: Runic anvil will only repair relics if you have xp points (the green 
 
 Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
 
-A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock.
+A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock, you can also make an ars spell with the Break glyph and AOE glyph to mine a bigger area, the Astral Breaker can also mine a 3x3 area.
 
 32.
 
