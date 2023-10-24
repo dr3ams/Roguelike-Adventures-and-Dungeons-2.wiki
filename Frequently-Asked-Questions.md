@@ -49,7 +49,7 @@ dread, dragons, the wither, and bandits from atum, Twilight Forest bosses, and t
 
 Q: How do I level shadow?
 
-A: Killing villagers, pixies, and the goblin trader levels up shadow.
+A: Killing villagers, pixies, the goblin trader and crafting straw effigies levels up shadow.
 
 9.
 
@@ -73,7 +73,7 @@ A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 200 xp,
 
 Q: How to get Dragon Eggs?
 
-A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4 female dragon. They have spots unlike their male counterparts.
+A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4/5 female dragon. They have spots unlike their male counterparts.
 
 13.
 
@@ -121,7 +121,7 @@ A: Press T while in the inventory to get it back.
 
 Q: How do I pick up spawners?
 
-A: You can't. Sorry. They also disappear after 250 spawns, so they are temporary anyways.
+A: You can't. Sorry. They also disappear after 50 spawns, so they are temporary anyways.
 
 21.
 
@@ -170,7 +170,7 @@ A: They are used to upgrade the paraglider's stamina, and also open Gateways.
 
 Q: What is the best armor/weapon in the game?
 
-A: Most say it is dreadsteel, but it is better to use the armor that fits your needs the most. Armor is capped at 30, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a powerful special ability like the dreadsteel scythe rather than just focusing on its attack damage.
+A: Most say it is dreadsteel, but it is better to use the armor that fits your needs the most. Armor is capped at 60, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a powerful special ability like the dreadsteel scythe rather than just focusing on its attack damage.
 
 29.
 
@@ -180,10 +180,14 @@ A: This can happen for 3 different reasons:
 1. You had an item with death's odium.
 2. You are wearing the broken heart/phylactery charm
 3. You are wearing the Ring of the Seven Curses.
+4. You have the berserker enchant on your chestplate while having 200+ exp levels.
+5. You have the reckless enchant on your chestplate.
 
-Answer for 1: you will have to eat a cookie enchanted with Death's odium. Must be a stack of at least 2 cookies to work.
-Answer for 2: it slowly regenerates every minecraft morning. Sleep to get it back faster.
-Answer for 3: you will have to head back to your death spot and retrieve the soul crystal that dropped.
+Answer for 1: You will have to eat a cookie enchanted with Death's odium. Must be a stack of at least 2 cookies to work.
+Answer for 2: It slowly regenerates every minecraft morning. Sleep to get it back faster.
+Answer for 3: You will have to head back to your death spot and retrieve the soul crystal that dropped.
+Answer for 4: Simply store the exp until you are back down below level 200.
+Answer for 5: Remove the enchant from your chestplate/inventory.
 
 30.
 
@@ -281,3 +285,9 @@ A: With a golden bridle. Looks like a lead but golden colored.
 Q: Can I change my specialization?
 
 A: **NO.**
+
+41.
+
+Q: Why wont a beacon increase the range of my storage remote?
+
+A: Tom's Storage does not have the beacon extender feature in 1.16, its a 1.18+ feature.
