@@ -2,21 +2,7 @@
 ## Scaling mob difficulty
 Mod: [Improved Mobs](https://www.curseforge.com/minecraft/mc-mods/improved-mobs)
 
-Increases slowly over time. Affects mob health and gamage. All hostile mobs can now spawn with armor with worse armor being more common. Armors from other mods are included too. The armors can be enchanted. 
-
-Mod: [Harder Farther](https://www.curseforge.com/minecraft/mc-mods/harder-farther)
-
-Mobs are boosted in power starting at 1000 meters and increasing to maximum at 30,000 meters.  About 3.3% per 1000 meters.  On multiplayer servers, increase this by about 3000 meters per active player.
-
-At 30,000 meters they have 200% more hit points, do 100% more damage, are 50% faster, and resist 70% of knockback distance.  They drop 100% more experience points.
-
-Rare items only start to drop at 27,000 meters and drop about every several hundred kills.
-
-An uncommon item drop about 1 in 50 kills
-
-A common items drop about one in 10 kills.
-
-Experience Bottles drop rarely at spawn and increase to 33% at max range.
+Increases slowly over time. Affects mob health and damage. All hostile mobs can now spawn with armor with worse armor being more common. Armors from other mods are included too. The armors can be enchanted. 
 
 ## Progressive difficulty
 Mod: [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty)
