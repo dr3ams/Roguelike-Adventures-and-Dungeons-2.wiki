@@ -291,3 +291,13 @@ A: **NO.**
 Q: Why wont a beacon increase the range of my storage remote?
 
 A: Tom's Storage does not have the beacon extender feature in 1.16, its a 1.18+ feature.
+
+42.
+
+Q: Where is the dragon head & elytra located in the new end ship?
+
+A: Dragon Head is at the top of the ship, near the gray glass roof.
+![dragonhead](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/4bbefa10-2dfc-44e9-98d0-4a958a6c3dcf)
+
+Elytra is located at the bottom section of the ship.
+![elytra](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/94d86f7e-bd1a-41bd-92e7-b84376c07c5c)
