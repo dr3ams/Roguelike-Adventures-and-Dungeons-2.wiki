@@ -301,3 +301,21 @@ A: Dragon Head is at the top of the ship, near the gray glass roof.
 
 Elytra is located at the bottom section of the ship.
 ![elytra](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/94d86f7e-bd1a-41bd-92e7-b84376c07c5c)
+
+43.
+
+Q: The modpack page says there are 12 new dimensions, what are they?
+
+A: The new dimensions are:
+-atum (atum2 return to the sands)
+-everbright (blue skies)
+-everdawn (blue skies)
+-dungeon dimension (dimensional dungeons)
+-fae realm (feywild)
+-dream dimension (good nights sleep)
+-nightmare dimension (good nights sleep)
+-mining dimension (mining dimension)
+-the bumblezone (the bumblezone)
+-tropics (tropicraft)
+-twilight forest (twilight forest)
+-undergarden (undergarden)
