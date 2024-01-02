@@ -4,11 +4,10 @@ These items are custom made for the RAD2 modpack. You won't find them anywhere e
 
 Big Stick: A Large Two-Handed Wooden Stick with a great reach distance. Its damage increases the more times you deal critical damage with it. It can be bought from the shop for 75 coins.
 
-Enchanter's Hammer: A heavier version of the enchanter's sword. Bigger Damage, Less Attack Speed and can still be inscribed
-It can be crafted by looking up the Enchanter's Sword in JEI. The Enchanter's Hammer will also be shown there.
+Enchanter's Hammer: A heavier version of the enchanter's sword. Bigger Damage, Less Attack Speed and can still be inscribed with spells.
+It can be crafted in the Enchanting Apparatus by looking up the Enchanter's Sword in JEI. The Enchanter's Hammer will also be shown there.
 
 ![2024-01-02_15 40 52](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/f510c4e8-2aa1-48a4-b007-d2c01ef852c0)
- with spells.
 
 # Relics, trinkets, curious
 ![изображение_2022-08-24_232526046](https://user-images.githubusercontent.com/7347489/186515946-ca3d2726-3220-450a-b087-63d2b7522a8e.png)
