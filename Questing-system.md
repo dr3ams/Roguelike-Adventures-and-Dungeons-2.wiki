@@ -1,6 +1,6 @@
 This guide(screenshots) was made in my other modpack [Life in the village 3](https://www.curseforge.com/minecraft/modpacks/life-in-the-village-3). Check it out!
 ## Quest window
-You can access quest window either by using special quest book item or clicking on a button in the upper left corner of inventory screen
+You can access quest window either by using special quest book item, clicking on a button in the upper left corner of inventory screen, or through a keybind.
 
 ![image](https://user-images.githubusercontent.com/7347489/200350156-e33c09fd-04d4-4e5a-8294-23170cd5400e.png)
 
