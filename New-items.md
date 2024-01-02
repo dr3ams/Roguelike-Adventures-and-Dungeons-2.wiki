@@ -1,4 +1,4 @@
-**RAD2 Exclusive Items**
+# RAD2 Exclusive Items
 
 These items are custom made for the RAD2 modpack. You won't find them anywhere else!
 
