@@ -1,4 +1,6 @@
 1.16.5 RAD2:
+Holding shift on a piece of equipment shows all its attributes. Most just have the basic armor and attack damage, but some can boost your luck, magic damage, speed, lifesteal and more! They can also have random attributes from the modifiers mod.
+
 mod: [Modifiers](https://www.curseforge.com/minecraft/mc-mods/modifiers)
 
 The Modifiers Mod adds extra attributes to your tools and curios.
