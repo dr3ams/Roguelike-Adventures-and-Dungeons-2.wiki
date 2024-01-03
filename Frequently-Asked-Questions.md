@@ -176,7 +176,7 @@ A: Most say it is dreadsteel, but it is better to use the armor that fits your n
 
 Q: Why is my health lower than before after I died?
 
-A: This can happen for 3 different reasons:
+A: This can happen for 5 different reasons:
 1. You had an item with death's odium.
 2. You are wearing the broken heart/phylactery charm
 3. You are wearing the Ring of the Seven Curses.
