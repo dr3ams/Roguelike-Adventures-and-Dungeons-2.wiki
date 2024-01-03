@@ -93,6 +93,8 @@ Q: Why can't I damage the Hydra in the Twilight Forest? / Why am I burning even 
 
 A: You need to eat the Meef Stroganoff to gain access to the hydra swamps.
 
+There is also a known bug where multipart mobs (naga & hydra) sometimes can't be damaged by melee attacks. Shooting arrows will still hurt them however.
+
 16.
 
 Q: I keep auto-jumping and can't turn Auto-jump off!
