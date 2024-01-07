@@ -11,7 +11,7 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 - Open Project MMO's menu (default p) to see the Glossary, you can see highest unlocked items there, or enable "showLevelUpUnlocks" in the GUI Settings for messages in chat
 - If you fall without using your jump, you can jump midair
 - The "List Players" key will show you entity names on Xaero's Minimap/WorldMap
-* Eat a variety of different food as it can increase your maximum hearts.
+* Eat a variety of different food as it can grant a special nutritional bonus.
 * Complete quests to earn coins. Coins can be used to purchase loot boxes, as well as a variety of useful items like raw materials, weapons and food.
 * Not sure how to proceed? Check your advancements or quests for instructions on what to do next.
 * When planning to travel long distances, take advantage of waystones out in the world or purchased in the store for instant travel.
@@ -23,6 +23,15 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 * Looking for a particular biome? Use a nature's compass.
 * The Twilight Forest keeps track of your progress. If you can't advance in a certain biome, you may have unfinished business in another.
 * Do not update any mods in this modpack, every mod version has been hand picked for a reason.
+* The Elenai Dodge Key (default left alt) can be very versatile when mastered. It can be used to close the distance between you and a ranged mob, to quickly dodge attacks while you are eating, or leap over long gaps by jumping right as you press the dodge key.
+* Mobs in boats will be unable to turn once they get stuck in it. This is useful for weapons with the ability to backstab, which is a powerful damage multiplier for hitting enemies in the back.
+* Gate Pearls are a great alternative to mob farming, allowing you to quickly multiply your mob resources once you have a few.
+* Do you need to place many blocks in the same direction? Tired of placing upside-down stairs? Try enabling Rotation Lock! (default k)
+* All spears increase your attack reach distance.
+* Sleeping Frostmaws leave their crystal in the open. Perhaps if you could go find a way to go unseen you could grab it...
+* Tired of your pets dying all the time? Give them some of your armor! Sneak-click to equip it to them or swap it out with a different one.
+* The Cutting Board is a cheap way to quickly obtain bark, which can be turned into paper without having to find sugarcanes.
+* The Ferrous Wroughtnaut tends to get his axe stuck in the ground when attacking. This is the perfect opportunity to strike his back, daggers and axes are most effective!
 
 
 
