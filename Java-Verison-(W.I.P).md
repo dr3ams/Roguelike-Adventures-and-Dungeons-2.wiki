@@ -48,7 +48,7 @@ https://www.java.com/en/download/manual.jsp
 
 6. Run launchserver.bat
 
-6.1. Project MMO has failed to load correctly/ server pack does start at all (If your not running a server for 1.17 or above/ using those javas for anything else you can also uninstall them)
+6.1. Project MMO has failed to load correctly/ server pack does not start at all (If your not running a server for 1.17 or above/ using those javas for anything else you can also uninstall them)
 https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues/58#issuecomment-1328237062
 
 
