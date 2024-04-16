@@ -20,6 +20,7 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 * If you happen to die, your items will be stored in a gravestone at the sight of your death.
 * If you think death worms are the cutest creatures to ever exist, well you're in luck! Kill them for a chance to get an egg and raise one as a pet!
 * Like how something looks? Equip it in a cosmetic armor slot! To access these slots, click the armor icon found on your character display in your inventory.
+* Guard villagers can be seen patrolling around villages. If you can become the Hero of the Village, you can change their gear and they will help fight for you!
 * Barakoa tribes are normally hostile, but maybe you could trade with them if you had a disguise...
 * There's so much sand in the Tropics... pass some through a sifter and you might find something interesting.
 * Looking for a particular biome? Use a nature's compass.
