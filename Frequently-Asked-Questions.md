@@ -321,3 +321,9 @@ A: The new dimensions are:
 -tropics (tropicraft) 
 -twilight forest (twilight forest) 
 -undergarden (undergarden) 
+
+44.
+
+Q: I noticed you can apply Protection on every item, what does that do?
+
+A: Protection on any item makes it take longer to despawn. This is part of the vanilla changes made by Unique Enchantments.
