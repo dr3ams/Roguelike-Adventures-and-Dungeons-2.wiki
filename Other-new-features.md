@@ -42,26 +42,6 @@ New advancements will indicate your progress and most significant of your achiev
 
 ![](https://github.com/skyjay1/img/blob/master/rpggods/rpggods-logo.png?raw=true)
 
-mod: [RPG Gods](https://www.curseforge.com/minecraft/mc-mods/rpg-gods)
-
-Introducing RPG Gods, a powerful, flexible way to add ancient mythology to Minecraft!
-
-This mod is based on the Gods and Favor systems in the [Greek Fantasy](https://www.curseforge.com/minecraft/mc-mods/greek-fantasy) mod, but with much more!
-
-**Features**
-* Customizable statues
-* Random gifts from the gods
-* The ability to tame any (yes any) creature!
-* The ability to scare monsters into becoming passive or even running away
-* Random effects (or extra damage) when you shoot an arrow
-* Potion effects when you begin a fight
-* Various creatures that are summoned by the gods, either to help or hurt you
-* Trade discounts with villagers
-* Bonus offspring from breeding
-* Bonus XP from XP orbs
-* Improved harvests from crops
-* ... and more!
-
 # Overhauled underground generation
 ![изображение_2022-10-04_101538426](https://user-images.githubusercontent.com/7347489/193757156-b39396cc-c838-49cf-b623-a1864659edbc.png)
 
@@ -126,12 +106,6 @@ mod: [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 ![](https://camo.githubusercontent.com/31aaf908a81d84b71cfa3766b03c48d53956c6f0bb47ee2e28f473722c3198b4/68747470733a2f2f692e696d6775722e636f6d2f5365306452424a2e706e67)
 
 Alex's Mobs is a Forge mod that adds 84 new mobs to Minecraft. All of these mobs fall into either two categories: most of them are real world creatures, like Grizzly Bears, Roadrunners, Orcas, etc; but some of them are purely fictional, like the Endergade and Bone Serpent. All of these creatures fulfill a necessary purpose, and either have unique drops, mechanics or functions, as there are no purely aesthetic creatures. That said, they also help make some environments in the game feel more alive. The models, textures, animations and AI are all stylistically compatible with the vanilla game's latest additions.
-# Technology (1.18.2)
-mod: [Create](https://www.curseforge.com/minecraft/mc-mods/create)
-
-mod wiki: [Create wiki](https://github.com/Creators-of-Create/Create/wiki)
-
-https://www.youtube.com/watch?v=rR8W-f9YhYA
 
 # Decorations
 ![изображение_2022-10-04_102339286](https://user-images.githubusercontent.com/7347489/193758525-a5a57f02-cbff-465c-81f3-e37b09c15674.png)
@@ -170,36 +144,6 @@ mod: [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhels
 
 # Getting around
 ![](https://i.imgur.com/7ts8F7D.png)
-
-mod: [ViesCraft Machines](https://www.curseforge.com/minecraft/mc-mods/viescraft-airships)
-
-Current machine types: Flying, Ground, Sea, Hauler
-
-**Flying Machines:** These are machines that have the ability to travel through the air.
-            
-        - Able to travel virtually anywhere.
-        - Slow movement and handling speed.
-        - Being in water greatly slows forward speed.
-            
-**Ground Machines:** These are machines that hover 1 to 2 blocks above the ground when powered on and burning fuel. 
-            
-        - Can hover over solids and liquids.
-        - Moderate movement and handling speed.
-        - Being in water greatly slows forward speed.
-
-**Sea Machines:** These are machines that have the ability to travel over water.
-            
-        - Fast movement and handling speed.
-        - Being on land greatly slows forward speed.
-
-**Hauler Machines:** These machines are 1 seater, slow machines that move like ground machines and have a lot of storage slots with their 'Storage Box' system.
-            
-        - Has a 'Storage Box' system for the inventory. 1 item = 27 slots, max of 4 items (108 items).
-        - Can hover over solids and liquids.
-        - Slow movement and handling speed.
-        - Being in water greatly slows forward speed.
-
-![image](https://user-images.githubusercontent.com/7347489/201689042-20728ef3-2e02-476a-96fb-bcf39218a8f8.png)
 
 mod: [Paragliders](https://www.curseforge.com/minecraft/mc-mods/paragliders)
 
