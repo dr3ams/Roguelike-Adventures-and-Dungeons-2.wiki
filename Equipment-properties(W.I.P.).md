@@ -8,9 +8,3 @@ These are random stats that can boost or weaken your weapon's abilties.
 Curio modifiers are always beneficial.
 
 Tools can have their modifiers rerolled by selecting the reforge tab in the smithing table, and using its repair material. Not all tools can be reforged.
-
-**1.18.2 Work In Progress! Not Yet Implemented**
-
-mod: [Tiered](https://www.curseforge.com/minecraft/mc-mods/tiered-forge)
-
-mod: [Dynamic Player and Weapon Progression / Difficulty](https://www.curseforge.com/minecraft/mc-mods/dynamic-player-weapon-progression-and-difficulty)
