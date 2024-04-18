@@ -40,8 +40,6 @@ That includes, but is not limited to new tools, armor and weapons, dungeon loot,
 
 New advancements will indicate your progress and most significant of your achievements in the mod. Every recipe can be unlocked in recipe book through obtaining one or multiple key ingredients, and most items have Shift-tooltip explaining their purpose, allowing you to learn everything you need to know in-game.
 
-![](https://github.com/skyjay1/img/blob/master/rpggods/rpggods-logo.png?raw=true)
-
 # Overhauled underground generation
 ![изображение_2022-10-04_101538426](https://user-images.githubusercontent.com/7347489/193757156-b39396cc-c838-49cf-b623-a1864659edbc.png)
 
