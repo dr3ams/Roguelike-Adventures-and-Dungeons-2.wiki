@@ -1,5 +1,7 @@
 _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
+-The tips found during the in-game loading screens can be found here: https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/paxi/resourcepacks/RAD2-RP-1.16.5/assets/rad2/lang/en_us.json
+
 - Trash Slot has a Hotkey to move items into it, and a hotkey to toggle it for the container you are in
 - Take a few minutes to look over your keybinds. Many mods mean that many keys conflict with each other.
 - Goblin Traders and Dwarves will buy ores and give you more ingots
@@ -40,4 +42,4 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 * Binding the "wall jump" key to the same as your jump key will make wall climbing much easier in a pinch.
 * Villagers do not trade enchanted books in this pack. Luckily there are many other ways to obtain them, like from fishing, champions, looting structures, and even End Infusion. Don't like the ones you find? Use the Altar of the Sea to recycle them into new more powerful ones!
 * When fighting the Starlit Crusher in the Everbright dimension throwing a spear at them allows you to briefly stun him and make him vulnerable to attacks.
-
+* Satyrs drop a wild rose on death. Standing on this flower gives you infinite absorption. Crafty players may use this to farm endurance early on without the risk of dying.
