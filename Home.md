@@ -7,23 +7,23 @@ Progressive difficulty and scaling mobs with different attributes forces you to 
 
 **Modpack encourages many different playstyles like**
 
-✔️ **questing**- over 1500 quests with useful rewards and shop;
+✔️ **Questing**- over 1500 quests with useful rewards and shop;
 
-✔️ **exploration**- 100+ biomes, dozens of structures, dungeons and dimensions;
+✔️ **Exploration**- 100+ biomes, dozens of structures, dungeons and dimensions;
 
-✔️ **nomadism**- pocket dimensions, backpacks, bags, portable homes;
+✔️ **Nomadism**- backpacks, bags, portable homes;
 
-✔️ **base building** - tons of new construction blocks and decorations;
+✔️ **Base building** - tons of new construction blocks and decorations;
 
-✔️ **farming**- new crops, trees and productive bees;
+✔️ **Farming**- new crops, trees, and bushes;
 
-✔️ **cooking**- dozens of new food and drinks with powerful bonuses;
+✔️ **Cooking**- dozens of new food and drinks with powerful bonuses;
 
-✔️ **basic technology contraptions** - basic processing and automation;
+✔️ **Basic technology contraptions** - basic processing and automation;
 
-✔️ **and a little bit of magic!**
+✔️ **And a little bit of magic!**
 
-... **but the main concept and focus is exploration. This was not designed as kitchen-sink modpack.**
+... **But the main concept and focus is exploration. This was not designed as kitchen-sink modpack.**
 
 # Differences from first RAD modpack
 
