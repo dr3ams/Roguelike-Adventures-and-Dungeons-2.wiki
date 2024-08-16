@@ -57,9 +57,13 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 - Consider making the various new weapons from spartan weaponry and spartan shields. Need some defense? Make a saber! Need some extra reach? A Spear might be your weapon of choice. The handles and poles do require string but that can be easily obtained thanks to the next tip.
 
-- The Cutting Board is an incredible cheap early-game crafting station. To use it, place the board down, place the item you want to cut from your offhand, then use the right tool on it. For example it can be used to quickly obtain bark by cutting logs with an axe, which can be turned into paper without having to find sugarcanes. It can turn wool back into string and also scrap old leather gear back into leather with shears.
+- You can craft a set of flint tools and armor which is a tier in between stone and iron. Make the flint shears first, as this will allow you to craft the fiber mesh to obtain flint much easier.
 
 - Flint and Chainmail have completely identical defense and durability stats and both require the same amount of endurance to wear.
+
+- The Cutting Board is an incredible cheap early-game crafting station. To use it, place the board down, place the item you want to cut from your offhand, then use the right tool on it. For example it can be used to quickly obtain bark by cutting logs with an axe, which can be turned into paper without having to find sugarcanes. It can turn wool back into string and also scrap old leather gear back into leather with shears.
+
+- A sleeping bag can be used to skip the night without changing your spawn point.
 
 - The Tin pickaxe is the first pickaxe that can mine diamonds, and the Lead pickaxe is the first pickaxe that can mine obsidian.
  
