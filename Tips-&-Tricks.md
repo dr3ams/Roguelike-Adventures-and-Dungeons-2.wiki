@@ -97,7 +97,7 @@ Chickens can be sheared to obtain feathers without killing them
 
 ### Dimension and Enemy Combat Tips:
 
-- Dragons are much tougher in this mudpack. **Rushing them is not recommended.**
+- Dragons are much tougher in this modpack. **Rushing them is not recommended.**
 
 - Barakoa tribes are normally hostile, but maybe you could trade with them if you had a disguise...
 
