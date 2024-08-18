@@ -67,6 +67,8 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 - The Tin pickaxe is the first pickaxe that can mine diamonds, and the Lead pickaxe is the first pickaxe that can mine obsidian.
  
+- You can craft dynamite which is a smaller tnt that can be thrown to harvest ores before you have met the pickaxe requirements.
+
 - Get a backpack ASAP, and a crafting upgrade
 
 - Paxels exist and are a nice way to reduce inventory clutter
