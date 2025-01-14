@@ -28,6 +28,14 @@ Champions is a mod that adds elite mobs of different rarities, with enhanced sta
 
 Champion mobs are defined by their ranks. Every time a valid mob is spawned into the world, it's assigned a rank. Most mobs will be common and exhibit no special characteristics. Some mobs will spawn as champions. Players can recognize them by the special colored particles they emit as well as the special health bar that appears on your screen when you look at them. Champions have ranks which are randomly assigned with higher ranks being progressively rarer. With each rank, champions gain stronger stats, more abilities, and more loot to drop.
 
+Champions get the following buffs per tier:
+1: +50% Health and Damage
+2: +200% Health and Damage
+3: +400% Health and Damage
+4: +800% Health and Damage
+5: +1600% Health and Damage
+6: +3200% Health and Damage
+
 ## Progressive Bosses
 Mod: [Progressive Bosses](https://www.curseforge.com/minecraft/mc-mods/progressive-bosses)
 
@@ -78,3 +86,4 @@ You can find full and updated info on mod's page.
 mod: [Harder Branch Mining](https://www.curseforge.com/minecraft/mc-mods/harder-branch-mining)
 
 Harder Branch Mining makes branch mining more difficult in various ways and to encourage caving.
+Ores will spawn more often on the sides of caves than when branch mining.
