@@ -1,5 +1,3 @@
-![championboss](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/0f43d761-d858-4978-852f-22891a329152)
-
 Upon a player killing the wither for the first time a message will appear in chat
 
 ![image](https://user-images.githubusercontent.com/85318453/212905984-939f4d98-a5a5-4880-a05c-8be09a5a4f86.png)
@@ -7,6 +5,8 @@ Upon a player killing the wither for the first time a message will appear in cha
 This message signifies the player meeting the requirements for legendary and ultimate champions to begin spawning (light blue and purple particles), and weaker bosses have the chance to spawn as skilled or elite champions (yellow and orange particles)
 
 ![image](https://user-images.githubusercontent.com/85318453/212908032-b13defca-9348-4bd1-b50c-123dd53cc75e.png)
+
+![championboss](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/0f43d761-d858-4978-852f-22891a329152)
 
 Upon a player killing the enderdragon for the first time a message will appear in chat
 ![image](https://user-images.githubusercontent.com/85318453/212906887-65d91ef8-5560-478f-8e33-b5ac96551945.png)
