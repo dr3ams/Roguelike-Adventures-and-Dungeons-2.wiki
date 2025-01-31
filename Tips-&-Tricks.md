@@ -71,6 +71,8 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 - Get a backpack ASAP, and a crafting upgrade
 
+- Cows are NOT the only way to get leather. Consider getting a cutting board, or slaying minotaur down in the caves.
+
 - Paxels exist and are a nice way to reduce inventory clutter
 
 - Gold tools give way more xp boosts
