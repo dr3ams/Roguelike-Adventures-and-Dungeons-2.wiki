@@ -99,6 +99,8 @@ Chickens can be sheared to obtain feathers without killing them
 
 -Check the Disenchanting Quest near the enchanting table quest to see how to disenchant items.
 
+-When wearing the Ring of Seven Curses, Elder Guardians have a chance to drop the Heart of the Guardian. Use this to distract endermen from attacking you in the end.
+
 ### Dimension and Enemy Combat Tips:
 
 - Dragons are much tougher in this modpack. **Rushing them is not recommended.**
