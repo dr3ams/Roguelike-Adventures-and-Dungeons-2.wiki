@@ -64,7 +64,7 @@
 
 * +Use the wall-cling mentioned earlier to escape from basic enemies like zombies.
 
-* +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much.
+* +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much. Note that Left Alt also toggles the pmmo skill list so you may want to rebind "Show List" to something else.
 
 * +Mobs can sometimes inflict the bleeding effect on you. Bandages from the majurszs difficulty mod can remove that effect, and golden ones make you immune to it for 2 minutes. They can be crafted from string which you can get from wool as mentioned earlier.
 
@@ -74,12 +74,6 @@
 * Defeating these Champions can drop enchanted books and coins which can be spent in the quest book's $Coin Shop$ section.
 
 * +Two Iron Bars lets you craft trapdoor-like blocks in your inventory crafting grid. Very handy for roguelike dungeons where iron bars are common and lets you crawl away from mobs.
-
-* +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
-
-* +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit them with a melee attack here you can do a lot of damage.
-
-* +When swampjaw is defeated they will drop the mossy tooth which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. If you can summon and defeat swampjaw again the bone raker is also handy with its +2 damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it at their feet.
 
 * In the shallow underground you will find coal ore, copper ore, tin ore, iron ore, and source gem ore.
 
@@ -128,6 +122,12 @@
 * -The tin pickaxe is the first pickaxe that can mine diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
 * +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
 * +Gold can upgrade an iron backpack to the next tier, giving you even more backpack space.
+
+* +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
+
+* +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit them with a melee attack here you can do a lot of damage.
+
+* +When Swampjaw is defeated they will drop the mossy tooth which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. It is a body curio that halves damage taken if the damage is more than 25% of your max health, which most attacks are further in the game. If you can summon and defeat swampjaw again the bone raker is a handy hand curio with +2 attack damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it at their feet.
 
 ## Part 4: The basics of Ars Nouveau:
 
