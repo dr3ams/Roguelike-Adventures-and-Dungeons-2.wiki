@@ -4,7 +4,7 @@
 
 * -The guide as the name suggests is not a requirement just a suggestion. Some things can be done out of order.
 
-* ## Part 1: Getting started with the quest book and teams
+## Part 1: Getting started with the quest book and teams
 
 * -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. You can get starting gear from a specialization but I will not be mentioning them in depth in the guide as the stuff you get depends on the specialization picked.
 
