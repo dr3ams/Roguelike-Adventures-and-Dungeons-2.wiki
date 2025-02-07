@@ -4,7 +4,7 @@ Due to their random spawning nature similar to that of structures Ice and Fire D
 
 -The guide as the name suggests is not a requirement just a suggestion. Some things can be done out of order.
 
-##Part 1: Getting started with the quest book and teams
+## Part 1: Getting started with the quest book and teams
 
 -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. You can get starting gear from a specialization but I will not be mentioning them in depth in the guide as the stuff you get depends on the specialization picked.
 
@@ -14,7 +14,7 @@ Due to their random spawning nature similar to that of structures Ice and Fire D
 -Also if you prefer to share pmmo xp with team members you can use the `pmmo party create` command to do so, `/pmmo party invite <playername>` to invite someone, and `pmmo party accept` to accept someone else's invitation.
 +Players in a Pmmo Party will also take reduced friendly fire from each other.
 
-##Part 2: Actually getting started with survival:
+## Part 2: Actually getting started with survival:
 
 -While holding an item (like the quest book) in your hand, hold ` while chopping down a tree to break the whole tree. Only logs and ores can be veinmined this way.
 
@@ -46,7 +46,7 @@ Due to their random spawning nature similar to that of structures Ice and Fire D
 
 -as you saw, you can scrap leather armor into leather. If no cows are nearby you can also find leather from certain enemies like minotaurs, and wilden stalker wings can be crafted into leather as well.
 
-##Part 3: First Combat:
+## Part 3: First Combat:
 
 -Time to delve in the caves and prepare for a fight! Craft a stone sword or axe, a boat, and a crude wooden shield.
 -Craft a bow and wooden arrows if you have at least agility 3 from running around at this point.
@@ -114,7 +114,7 @@ Life Steal: On a mob kill gain health back based on their health. The more healt
 +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
 +Gold can upgrade an iron backpack to the next tier, giving you even more backpack space.
 
-##Part 4: The basics of Ars Nouveau:
+## Part 4: The basics of Ars Nouveau:
 
 Getting the Leap and Break Spells early on will help make traveling and mining much easier.
 
@@ -159,7 +159,7 @@ When finished, close the book.
 +Now you have 2 very useful spells in your "Ars"enal. Break will let you instantly break any block weaker than obsidian by just clicking on it.
 Hold V to open a wheel that lets you switch between the 2 spells.
 
-##Part 5: Extra Dimensions (Optional):
+## Part 5: Extra Dimensions (Optional):
 
 +Modded dimensions are not mandatory but give you a shortcut in progression as equipment from other dimensions have lower pmmo requirements than the overworld and have better stats.
 
@@ -189,7 +189,7 @@ Hold V to open a wheel that lets you switch between the 2 spells.
 +Bandits roam the dimension at day, while undead arrive at night.
 +Wraiths in the dimension drop ectoplasm which will let you upgrade spirit orbs (more about that later)
 
-##Part 6: Basic Enchanting
+## Part 6: Basic Enchanting
 
 -With obsidian, diamonds, and a book you can craft an enchanting table and start delving into upgrading your gear with powerful enchantments. Enchantments are the primary way to get stronger in this modpack. You can only have up to 10 enchantments on an item. The enchanting table is divided into 3 stats: Eterna (green bar), Quanta (red bar), and Arcana (purple bar). 
 +Eterna is the standard vanilla enchanting system. Placing bookshelves around the table gives you better but more expensive enchantments.
@@ -242,7 +242,7 @@ These are the Tome of Scrapping, the Disenchantment Book, and the Tome of Hunger
 +Ares Grace: The description makes it tempting at first but what the description doesn't say is that it costs a lot of your weapon's durability. Can be useful on a secondary cheap weapon for the extra armor piercing
 +Ifrit's Judgement: Curse that sets you on fire for hitting a mob more than 4 times. If you defeat a mob in less than 4 hits Sneak-clicking a chest inserts fire-related items into it like fireworks, magma cream and obsidian.
 
-##Part 7: Getting better food and equipment
+## Part 7: Getting better food and equipment
 
 -Time to get some better food. Breeding animals for meat is one good options. If you can find a biome containing mushrooms or sweet berries you can make the Saturation Suspicious stew or the Sweet Berry Pie. A red mushroom, brown mushroom, dandelion or blue orchid, and a bowl makes a Suspicious Stew with the Saturation effect. Both of these provide a massive amount of saturation keeping your health topped off. Now that you have redstone, you can craft a Nature's Compass to find a specific biome easier.
 
@@ -259,7 +259,7 @@ These are the Tome of Scrapping, the Disenchantment Book, and the Tome of Hunger
 
 -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space + shift on them. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where they can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so they can't teleport around.
 
-##Part 8: The Nether
+## Part 8: The Nether
 
 -Now that you have a lot of xp, curios and gear, time to enter the nether! You will want to bring some gold blocks to be able to return back to the overworld and to avoid and barter with piglins. Making A gold helmet is a good option as it provides the same defense as an iron helmet while letting you avoid piglins. When you're ready, jump in one of the purple pools deep underground!
 
@@ -287,7 +287,7 @@ These champions can drop enchanted books with treasure enchantments and better c
 +After building a 4-layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
 +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit them!) and when they fly away you will see your enchanted books have combined into an enchanted book 1 level higher than before. You can also place 16 of the same book
 
-##Part 9: The End (Dimension)
+## Part 9: The End (Dimension)
 
 -With ender pearls and blaze rods time to head to the stronghold. The stronghold has been revamped and is much bigger than usual. The stronghold library also contains plenty of bookshelves to upgrade your enchanted gear more.
 -Save any extra eyes of ender, they have a use even once you enter the end.
@@ -340,7 +340,7 @@ To activate the pedestal, place the middle item last.
 
 -At this point you have unlocked the potential to do anything you want. Perhaps improve your house with all the new end blocks? Or maybe have a nice well deserved rest in the tropicraft dimension.
 
-##Extra Tips
+## Extra Tips
 
 -Have some extra tips I couldn't fit in the progression:
 Base Defense:
