@@ -56,9 +56,9 @@
 
 * -Time to delve in the caves and prepare for a fight! Craft a stone sword or axe, a boat, and a crude wooden shield.
 
-* -Craft a bow and wooden arrows if you have at least agility 3 from running around at this point.
+* -With an axe in the mainhand and logs in offhand you can create bark which can be turned into paper.
 
-* -With an axe in the mainhand and logs in offhand you can create bark which can be turned into paper for the arrows.
+* -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows .
 
 * -Keep any rotten flesh, bones and spider eyes for later. You will need these to summon your first boss fight.
 
