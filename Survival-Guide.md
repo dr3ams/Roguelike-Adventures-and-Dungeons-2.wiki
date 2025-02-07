@@ -60,7 +60,13 @@
 
 * -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows .
 
-* -Keep any rotten flesh, bones and spider eyes for later. You will need these to summon your first boss fight.
+* -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight.
+
+* -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. You can set a keybind to "Knowledge of Death" to be able to open it whenever you want without waiting for the chat message. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust of the Scribe perk, which will be helpful for disenchanting later on.
+
+* -Even rarer you may find Essence of Undeath which is a key component to crafting decorative graves, also useful for disenchanting later on.
+
+* -When you die, your items will be put in a grave. You can open it with a grave key you get upon respawning. If you got the Jailer perk there's a chance it will be an enchanted key which lets you instantly teleport to your grave by holding down right click.
 
 * +Use the wall-cling mentioned earlier to escape from basic enemies like zombies.
 
