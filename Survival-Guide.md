@@ -46,11 +46,13 @@
 
 * -using the cutting board, place the wool in offhand and shears in mainhand to turn it into string.
 
-* -also place the leather armor you started with in the offhand with the shears to turn it into 2 free leather.
+* -Try to make a backpack as soon as possible as the extra 27 slots of storage will be very helpful. You will need 4 leather, 4 string and a wooden chest. You have string from wool and the chest from wood so all you need is 4 leather.
 
-* -you should have 4 string and 2 leather at this point. You need 2 more leather for a backpack.
+* -If no cows are nearby you can also find leather from certain enemies like minotaurs, and wilden stalker wings can be crafted into leather as well. If you have enough leather and have some spare wilden wings I recommend keeping one as it will be useful later in this guide.
 
-* -as you saw, you can scrap leather armor into leather. If no cows are nearby you can also find leather from certain enemies like minotaurs, and wilden stalker wings can be crafted into leather as well.
+* -If you are really scarce on leather you can also put the leather armor you started with in the offhand with the shears to turn them into 2 leather.
+
+* -After getting enough leather for the backpack you can craft it, wear the backpack in the back slot and press B to open it.
 
 ## Part 3: First Combat:
 
@@ -58,7 +60,8 @@
 
 * -With an axe in the mainhand and logs in offhand you can create bark which can be turned into paper.
 
-* -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows .
+* -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows.
+* -Alternatively when you have the combat requirements crafting a boomerang from spartan weaponry can be useful for reliable medium range damage
 
 * -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight.
 
@@ -93,13 +96,9 @@
 
 * -To quickly get some endurance you can kill a satyr (horn dudes with flutes) to get a wild rose. This gives you infinite absorption while standing on it, giving you a safe way to earn endurance.
 
-* -After getting enough leather for the backpack you can craft it with 4 leather, 4 string, and any wooden chest.
+* -With 8 iron ingots you can upgrade the backpack through crafting to add more slots. The backpack retains its contents when upgraded.
 
-* -With 8 iron ingots you can upgrade it through crafting to make more space. The backpack retains its contents when upgraded.
-
-* -Wear the backpack in the back slot and press B to open it.
-
-* -If you have extra leather you may craft a Crafting Upgrade for the backpack to allow you to craft stuff on the go.
+* -If you still have extra leather from before you may also craft a Crafting Upgrade for the backpack to allow you to craft stuff on the go, and a leather belt for some extra armor toughness. The leather belt needs magic 2, to gain magic before gaining access to spells you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
 
 * -Don't craft iron tools and armor. Copper and tin equipment can do the job well and you want to spend iron on other more useful things like an anvil to be able to use the enchanted books from champions. Iron equipment is also very common in structures and can often come enchanted.
 
@@ -127,7 +126,7 @@
 
 * -The tin pickaxe is the first pickaxe that can mine diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
 * +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
-* +Gold can upgrade an iron backpack to the next tier, giving you even more backpack space.
+* +8 Gold Ingots can upgrade an iron backpack to the next tier, giving you even more backpack space, and 8 Diamonds can upgrade a gold backpack for even EVEN more space!
 
 * +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
 
@@ -144,7 +143,7 @@
 
 * +The Novice Spell Book comes with a Harm spell which is a simple damaging spell. However we want the Leap and Break Spells so we will have to craft the Glyph Press to make new Glyphs to add to the book. Use Esc to close the book.
 
-* +While the Novice Spell book only requires 5 Magic to use, some glyphs like Break require higher magic to use in the book. To gain magic before gaining access to spells you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
+* +While the Novice Spell book only requires 5 Magic to use, some glyphs like Break require higher magic to use in the book. Like before, to gain magic before gaining access to spells you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
 
 * +The Glyph Press requires Arcane Stone to craft, which is simply 8 of any stone plus a Source Gem in the middle. This makes 8 Arcane Stone
 
@@ -232,16 +231,21 @@
 
 * +If you can you may want to craft an Altar of the Sea. This block will let you turn 4 less useful enchanted books into one more useful one at the cost of some of your xp.
 
+* +Enchantments with the boomerang icon (like Razor's Edge) can be applied to throwables (boomerang, javelin, throwing knife, tomahawk) from spartan weaponry. Some enchantments from other mods like Ifrit's Blessing, Snare, and Loyalty can also be applied to throwables making them surprisingly strong despite their limited enchantment choices.
+
 * -Some good earlygame modded enchantments to look out for:
 * +Reinforced: Budget version of mending. Repairs gear over time.
 * +Ecological: Like Reinforced but only repairs when standing near leaves or logs.
 * +Lightweight: Negates the dodge penalty when wearing heavy armor.
-* +Ifrit's Blessing: Pairs well with fire aspect for some extra damage.
+* +Ifrit's Blessing: Pairs well with fire aspect for some extra damage. Very versatile as it works on spartan throwables as well.
 * +Sage's Blessing: Earn extra experience at the cost of some hunger.
 * +Focus Impact: Extra damage the slower your weapon is. Great on hammers and axes.
 * +Leeching: Heals you when you defeat a mob.
+* +Freezing: Slows down enemies. Incompatible with Fire Aspect but works just fine on weapons with innate fire abilities.
+* +Snare: Like freezing but for throwing weapons like the ones from spartan weaponry. Good for stopping foes in their tracks before they can get to you.
 * +Tombstone Soulbound: As mentioned earlier, the item will stay in your inventory when you die. Very good on backpacks, armor and other important items.
 * +Mobile: Lets you move faster while blocking with a shield or charging a bow.
+* +Mana Boost and Mana Regen: Lets you use the spell book more often.
 
 * -Modded treasure enchantments to look for. These are much rarer and can be usually found on equipment in dungeons.
 * +Safeguard: While incompatible with protection, it allows you to completely block a single hit, which can save your life from a champion or a lethal fall. Safeguard gains 1 block per level and recharges over time.
@@ -253,7 +257,7 @@
 * +Warrior's Grace: Repairs the weapon when defeating a mob.
 * +Magical Blade: Converts some of your damage to magic damage to pierce armor.
 * +Life Leech: Heals you based on damage dealt.
-* +Swift Blade: Increases damage with fast weapons like a dagger.
+* +Swift Blade: Increases damage with fast weapons like a dagger or studded cestus.
 * +Endest Reap: Slaying bosses and having a high xp level very slowly boosts the damage of your weapon which can scale infinitely.
 * +Exploding Shot: Great area of effect damage for bows and crossbows.
 * +Gunner: Lets bows charge up faster.
@@ -263,18 +267,28 @@
 * +Ares Grace: The description makes it tempting at first but what the description doesn't say is that it costs a lot of your weapon's durability. Can be useful on a secondary cheap weapon for the extra armor piercing
 * +Ifrit's Judgement: Curse that sets you on fire for hitting a mob more than 4 times. If you defeat a mob in less than 4 hits Sneak-clicking a chest inserts fire-related items into it like fireworks, magma cream and obsidian.
 
+* -Noteworthy changes to vanilla enchantments:
+
+* +Sharpness deals more damage in this modpack, Smite debuffs the undead like how bane of arthropods slows down the arthropods, and Sharpness, Smite, and Bane of Arthropods are compatible with each other. All 3 are incompatible with most modded damage enchantments however.
+* +Unbreaking is capped to level 1 but is still more powerful than unbreaking 3 in vanilla, especially on armor.
+* +Protection enchantments can go on anything. The enchantments help protect the item when it is thrown on the ground. This also means you can apply them to things like horse armor or non-armor wearables like a mob head.
+* +Some enchantments work on unexpected items, like Infinity on a water bucket!
+* +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate their main drawback of having to pick them up after throwing.
+
 ## Part 7: Getting better food and equipment
 
 * -Time to get some better food. Breeding animals for meat is one good options. If you can find a biome containing mushrooms or sweet berries you can make the Saturation Suspicious stew or the Sweet Berry Pie. A red mushroom, brown mushroom, dandelion or blue orchid, and a bowl makes a Suspicious Stew with the Saturation effect. Both of these provide a massive amount of saturation keeping your health topped off. Now that you have redstone, you can craft a Nature's Compass to find a specific biome easier.
 
 * -Crafting a cooking pot will allow you to make more advanced dishes which can provide buffs like the Comfort effect for extra health regeneration, or drinks like the hot cocoa to cure debuffs without removing helpful effects.
 
-* -As you delve deeper, you may find purple lakes surrounded by netherrack. These are how you get into the nether as regular portals do not work. Avoid entering these pools for now as you will have no way out. Just gather some of the netherrack it will come in handy for the second boss, Dame Fortuna.
+* -As you delve deeper, you may find purple lakes surrounded by netherrack. These are how you get into the nether as regular portals do not work. Avoid entering these pools for now as you will have no way out. Just gather some of the netherrack it will come in handy for summoning the second boss, Dame Fortuna.
 
 * +Dame Fortuna can be spawned by crafting the Devil's Ante, 4 netherrack, 4 gold and 1 diamond. This boss is much tougher than Swampjaw, so it is recommended to at least wear the caged heart for extra defense.
 
-* +Dame fortuna drops the lucky 7 which can make the slicer's dice, ace of iron, and cocktail cutlass.
+* +Dame fortuna drops the fortune's favor which can make the slicer's dice, ace of iron, and cocktail cutlass.
 * +Make the slicer's dice first, as it gives you the chance to deal double damage to enemies.
+* +Ace of iron gives the chance to not take damage, but its not as reliable as the caged heart's protection.
+* +Cocktail Cutlass has the same stats as a diamond sword, with lower combat requirements and granting random potion effects when attacking.
 
 * -Breaking monster spawners give you a huge amount of xp in combat, endurance and gathering as well as a spirit orb. Spirit orbs can be used to craft gateways, which can give a lot of loot and xp. Monster spawners deactivate after a certain number of spawns so making a standard mob farm is not reliable in the pack. The more monster spawners you break, the better quest rewards you will receive.
 
