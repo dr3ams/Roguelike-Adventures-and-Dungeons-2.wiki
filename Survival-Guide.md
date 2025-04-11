@@ -7,6 +7,8 @@
 ## Part 1: Getting started with the quest book and teams
 
 * -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. You can get starting gear from a specialization but I will not be mentioning them in depth in the guide as the stuff you get depends on the specialization picked.
+![2025-04-10_21 15 03](https://github.com/user-attachments/assets/faa5c41e-aeeb-441f-9a64-2a9ecc67fdf9)
+_An Example of a Quest Reward._
 
 * -If playing multiplayer and prefer to complete quests together you can use the `/ftbteams party create <name>` command to create a party and `/ftbteams party invite <playername>` to invite other players to your team. Do note that claiming a specialization will give all players the same one so make sure to claim it before creating or joining a team.
 
@@ -21,6 +23,8 @@
 * -While holding an item (like the quest book) in your hand, hold ` while chopping down a tree to break the whole tree. Only logs and ores can be veinmined this way.
 
 * -You can hold sneak against a wall to cling onto it. Press jump again to jump off the wall, allowing you to scale up to 3 block high walls. This will come in handy when attacked by enemies. When in a panic you can just spam space+shift against a wall and that often works too.
+![2025-04-10_21 20 01](https://github.com/user-attachments/assets/5f759e17-844c-4ab3-9602-7f718b4b0f25)
+_Wall Clinging in Action!_
 
 * -Using a crafting table craft earplugs, a cutting board, a wooden or stone pickaxe, and a wooden or stone shovel. You can use the search bar on the right of your inventory to see how to craft them. This menu is called JEI or Just Enough Items, and I will refer to it as JEI in the rest of this guide.
 
@@ -32,7 +36,9 @@
 
 * -Obtain gravel
 
-* +place the cutting board down then place the gravel in your offhand and the shovel in your mainhand. Stand next to the board and spam right click it. This will generate extra flint
+* +Place the cutting board down then place the gravel in your offhand and the shovel in your mainhand. Stand next to the board and spam right click it. This will generate extra flint
+![2025-04-10_21 24 59](https://github.com/user-attachments/assets/8bab2770-02c3-4d57-8e7b-229f6cb062bb)
+_Just a few of the many things that a Cutting Board can cut!_
 
 * +Once you have at least 2 flint craft the flint shears. This will allow you to get wool and more flint easier.
 
@@ -50,11 +56,11 @@
 
 * -If no cows are nearby you can also find leather from certain enemies like minotaurs, and wilden stalker wings can be crafted into leather as well. If you have enough leather and have some spare wilden wings I recommend keeping one as it will be useful later in this guide.
 
-* -If you are really scarce on leather you can also put the leather armor you started with in the offhand with the shears to turn them into 2 leather.
+* -If you are really scarce on leather you can also put the leather armor you started with in the offhand with the shears to turn them into 2 leather. This is a last resort though and recommended to do when you can wear other armor like flint, as you will be more vulnerable when encountering enemies.
 
 * -After getting enough leather for the backpack you can craft it, wear the backpack in the back slot and press B to open it.
 
-## Part 3: First Combat:
+## Part 3: First Combat and Mining:
 
 * -Time to delve in the caves and prepare for a fight! Craft a stone sword or axe, a boat, and a crude wooden shield.
 
@@ -77,10 +83,13 @@
 
 * +Mobs can sometimes inflict the bleeding effect on you. Bandages from the majurszs difficulty mod can remove that effect, and golden ones make you immune to it for 2 minutes. They can be crafted from string which you can get from wool as mentioned earlier.
 
-* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill.
+* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default C) to identify them from a safe distance.
 
 * +Some enemies have yellow and orange sparkles around them. These are champions, much tougher variants of the normal mobs. Try to avoid fighting these foes head-on and use your wall-cling and boat trapping to your advantage to take them down. If all else fails, escaping is always a valid option.
 * Defeating these Champions can drop enchanted books and coins which can be spent in the quest book's $Coin Shop$ section.
+
+![2025-04-10_22 03 47](https://github.com/user-attachments/assets/40fec0c4-c782-4d0d-a9ea-d72f8ac26212)
+_Show those champions who's boss with boats!_
 
 * +Two Iron Bars lets you craft trapdoor-like blocks in your inventory crafting grid. Very handy for roguelike dungeons where iron bars are common and lets you crawl away from mobs.
 
@@ -95,6 +104,8 @@
 * -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. They require endurance 6.
 
 * -To quickly get some endurance you can kill a satyr (horn dudes with flutes) to get a wild rose. This gives you infinite absorption while standing on it, giving you a safe way to earn endurance.
+![Endurance](https://github.com/user-attachments/assets/d802f4fa-e974-4a90-9e24-95ee78a6111c)
+_This simple setup consists of Iron Gates which prevent the lava from flowing while being resistant to burns unlike Fence Gates. Standing right in between the lava and rose allows one to get endurance xp fast without the risk of dying._
 
 * -With 8 iron ingots you can upgrade the backpack through crafting to add more slots. The backpack retains its contents when upgraded.
 
