@@ -124,3 +124,18 @@ Chickens can be sheared to obtain feathers without killing them
 - Minotaurs will run in place before charging at the player. Use a shield or dodge out of the way, or use this as an opportunity to defeat them before they finish charging.
 
 - Use a variety of weapons when fighting Adaptable Champion mobs. They will take less damage the more you keep using the same attack against them.
+
+Movement tips with elenai dodge + wall jump mod + second chance
+-When you fall off a block there is a brief window where you can jump in mid-air to save yourself from falling.
+
+-You can climb up to 3 blocks with wall-jump. Jump at the wall, then sneak, then jump again.
+
+-After performing a dodge there is a brief window where you can jump again in midair. This can be used to perform a mini double-jump allowing you to cross wide gaps you otherwise wouldn't be able to. This can let you cross up to 8 block gaps horizontally.
+
+-Using both of the previous tips you can climb up a 4 block high wall with no equipment. To do this, first while you are walking towards the wall press left alt (dodge) to dodge towards the wall. While in mid-air press jump to perform the double-jump then sneak on the wall, then jump again.
+
+-A dodge grants 3/4th of a second of invulnerability. Use it to dash through mobs when cornered.
+
+-This invulnerability even blocks explosions! Blast jumping anyone?
+
+-Dodging can be used to stay mobile while eating or charging a bow.
