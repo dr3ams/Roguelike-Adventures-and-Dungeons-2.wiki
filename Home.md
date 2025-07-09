@@ -27,9 +27,9 @@ Progressive difficulty and scaling mobs with different attributes forces you to 
 
 # Differences from first RAD modpack
 
-First difference is Minecraft version. **RAD 2 was built on Minecraft 1.16.5** ~~and later will be updated to 1.18.2 or 1.19.2~~ while RAD 1 is on Minecraft 1.12.2
+First difference is Minecraft version. **RAD 2 was built on Minecraft 1.16.5** while RAD 1 is on Minecraft 1.12.2
 
-While there are also a lot [more varied and new features](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-features), much more [new items](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-items), couple [new mechanics](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-mechanics) and a few [new dimensions alongside with revamped old dimensions](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-Dimensions) the main difference that many of players are noticing just from the beginning is [player progression](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Player-Progression(PMMO)).
+While there are also a lot [more varied and new features](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Other-New-features), much more [new items](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-items), couple [new mechanics](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-mechanics) and a few [new dimensions alongside with revamped old dimensions](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-Dimensions) the main difference that many of players are noticing just from the beginning is [player progression](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Player-Progression(PMMO)).
 
 ![изображение_2022-10-05_144529053](https://user-images.githubusercontent.com/7347489/194052398-1dd2ef32-188c-4a41-9990-e802154055c7.png)
 
