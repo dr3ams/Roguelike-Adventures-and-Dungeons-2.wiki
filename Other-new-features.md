@@ -16,7 +16,7 @@ Full list of [New items](https://github.com/dr3ams/Roguelike-Adventures-and-Dung
 # Enchantments
 mod: [Unique Enchantments](https://www.curseforge.com/minecraft/mc-mods/unique-enchantments)
 
-mod: [Ensorcellation](https://www.curseforge.com/minecraft/mc-mods/ensorcellation)
+mod: [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)
 # Magic
 ![изображение_2022-10-04_101218077](https://user-images.githubusercontent.com/7347489/193756646-59b521d2-d76b-472d-9fb8-cb1077b0f631.png)
 
