@@ -1,7 +1,7 @@
 **RAD2 FAQ:**
 **Please Read these questions before asking anywhere else.**
 
-# **----------------- Equipment --------------------**
+# **Equipment**
 
 **1.**
 
@@ -101,7 +101,7 @@ Q: I noticed you can apply Protection on every item, what does that do?
 A: Protection on any item makes it take longer to despawn. This is part of the vanilla changes made by Unique Enchantments.
 
 
-# **----------------- Best Best Best --------------------**
+# **Best Best Best**
 
 **12.**
 
@@ -122,7 +122,7 @@ Q: Best specialization to pick?
 
 A: Try to pick the one that would best suit your playstyle and what pmmo stats you want to level up the most. We try to make them as closely balanced as possible but if you find one to be a bit too weak compared to the rest you can discuss it in the dreams' modpacks discord in the r-a-d-2 channel, or suggest it in the issues section here on the GitHub.
 
-**----------------- Differences between other modpacks --------------------**
+# **Differences between other modpacks**
 
 **15.**
 
@@ -173,7 +173,7 @@ Q: Why can I never find heart containers from paraglider statues?
 A: Heart Containers are disabled in this pack. The advancement is still granted by having full stamina from statues.
 
 
-# **----------------- Gui & Controls --------------------**
+# **Gui & Controls**
 
 **21.**
 
@@ -224,7 +224,7 @@ Q: Why can't I veinmine blocks?
 
 A: Only ores and logs can be veinmined in this pack.
 
-# **----------------- Project MMO Stats --------------------**
+# **Project MMO Stats**
 
 **29.**
 
@@ -275,7 +275,7 @@ Q: Why does my weapon sometimes say I don't meet the requirements even thought I
 
 A: This sometimes happens when you deal magic damage while holding a melee weapon, for example from thorns damage. It does fix itself once your magic stat is high enough.
 
-# **----------------- Ice and Fire Dragons --------------------**
+# **Ice and Fire Dragons**
 
 **37.**
 
@@ -295,7 +295,7 @@ Q: How do I loot a dead dragon?
 
 A: Right-click with empty hand.
 
-# **----------------- Dimensions --------------------**
+# **Dimensions**
 
 **40.**
 
@@ -341,7 +341,7 @@ A: The new dimensions are:
 -twilight forest (twilight forest) 
 -undergarden (undergarden) 
 
-# **----------------- Other Questions --------------------**
+# **Other Questions**
 
 **45.**
 
