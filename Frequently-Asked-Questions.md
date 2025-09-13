@@ -120,7 +120,8 @@ A: It is best to use the armor that fits your needs the most. Armor is capped at
 
 Q: Best specialization to pick?
 
-A: Try to pick the one that would best suit your playstyle and what pmmo stats you want to level up the most. We try to make them as closely balanced as possible but if you find one to be a bit too weak compared to the rest you can discuss it in the dreams' modpacks discord in the r-a-d-2 channel, or suggest it in the issues section here on the GitHub.
+A: Try to pick the one that would best suit your playstyle and what pmmo stats you want to level up the most. If you really can't decide, Warrior is a good pick when starting out as it has the most simple yet effective kit.
+We try to make them as closely balanced as possible but if you find one to be a bit too weak compared to the rest you can discuss it in the dreams' modpacks discord in the r-a-d-2 channel, or suggest it in the issues section here on the GitHub.
 
 # **Differences between other modpacks**
 
@@ -341,27 +342,7 @@ A: The new dimensions are:
 -twilight forest (twilight forest) 
 -undergarden (undergarden) 
 
-# **Other Questions**
-
 **45.**
-
-Q: How do you tame the Pegasus?
-
-A: With a golden bridle. Looks like a lead but golden colored.
-
-**46.**
-
-Q: Why can't I put potions in the brewing stand?
-
-A: You can only place them in one at a time. Unstack the potions first.
-
-**47.**
-
-Q: Can I change my specialization?
-
-A: **NO.** But you can get a second specialization by completing the prestige quest after obtaining an ender dragon egg.
-
-**48.**
 
 Q: Where is the dragon head & elytra located in the new end ship?
 
@@ -370,3 +351,23 @@ A: Dragon Head is at the top of the ship, near the gray glass roof.
 
 Elytra is located at the bottom section of the ship.
 ![elytra](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/94d86f7e-bd1a-41bd-92e7-b84376c07c5c)
+
+# **Other Questions**
+
+**46.**
+
+Q: How do you tame the Pegasus?
+
+A: With a golden bridle. Looks like a lead but golden colored.
+
+**47.**
+
+Q: Why can't I put potions in the brewing stand?
+
+A: You can only place them in one at a time. Unstack the potions first.
+
+**48.**
+
+Q: Can I change my specialization?
+
+A: **NO.** But you can get a second specialization by completing the prestige quest after obtaining an ender dragon egg.
