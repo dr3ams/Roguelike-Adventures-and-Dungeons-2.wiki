@@ -34,6 +34,8 @@ _Wall Clinging in Action!_
 
 * -Harvest berry bushes and craft them into mixed fruit bowls using a bowl and 3 of any berry (can be the same or different). You may notice there is a bread icon in your inventory which shows how much nutrients you have. Don't worry about managing it at the moment, while you do get buffs for keeping it well-managed, there is no adverse effect for not doing so.
 
+* -If you manage to find wheat, you can craft it into noodles, which 3 can be crafted into pasta from simple farming. These provide much more hunger restoration than bread.
+
 * -Obtain gravel
 
 * +Place the cutting board down then place the gravel in your offhand and the shovel in your mainhand. Stand next to the board and spam right click it. This will generate extra flint
@@ -69,7 +71,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 * -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows.
 * -Alternatively when you have the combat requirements crafting a boomerang from spartan weaponry can be useful for reliable medium range damage
 
-* -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight.
+* -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight, as well as for obtaining more through gate pearls.
 
 * -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. You can set a keybind to "Knowledge of Death" to be able to open it whenever you want without waiting for the chat message. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust of the Scribe perk, which will be helpful for disenchanting later on.
 
@@ -201,7 +203,7 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 * +Getting all the arcs allows you to craft the Arc-Infused Sword later on, which has massive damage but needs to recharge.
 * +You cannot break blocks in a structure until the boss has been defeated there. The alchemist & summoner towers have a lot of bookshelves you can claim after defeating them.
 * +To access the alchemist and summoner bosses you need to find 4 keys scattered throughout the tower. Hint: check the brewing stands!
-* +The food prep table can be crafted which allows you to combine any 5 foods into one bowl and get the buffs of all 5 at once. Really useful for managing
+* +The food prep table can be crafted which allows you to combine any 5 foods into one bowl and get the buffs of all 5 at once. Really useful for managing your nutrients.
 
 * +A diamond can be used to access the Twilight Forest, Undergarden, and Atum dimensions.
 * +Following the twilight forest progression can grant powerful equipment:
