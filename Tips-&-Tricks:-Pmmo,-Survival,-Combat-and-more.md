@@ -2,6 +2,25 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 -The tips found during the in-game loading screens can be found here: https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/paxi/resourcepacks/RAD2-RP-1.16.5/assets/rad2/lang/en_us.json
 
+### Leveling Tips:
+
+-Breaking Monster Spawners are a great way to level up your Combat, Endurance, Gathering and Dungeoneering especially early on. Spawners are also the primary source of Spirit Orbs which can be used to craft gate pearls for farming mob drops.
+
+-Magic can be leveled early on by mining Source Gem Ores, reading Tattered Tomes, throwing rocks, and dealing magic damage through scepters or potions.
+After Magic level 5 you can cast ars spells to gain magic xp.
+
+-Dungeoneering can be leveled fast by breaking monster spawners. It currently has no use, but might be planned to be the requirement for dungeon items in a future update.
+
+-Light can be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
+Later on Dread mobs, Most Bosses except those that give Shadow, Atum, Blue Skies and Twilight Forest enemies can be fought for more light xp.
+
+-Shadow can be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
+
+-Wayfaring is granted when entering new structures and can be farmed by defeating yetis in the twilight forest. Its only use is for wearing the Arctic and Yeti Armor.
+
+-Gold tools give way more xp boosts than other tools of the same type.
+For example a golden sword grants +50% combat xp while a golden pickaxe grants +50% gathering xp.
+
 ### Familiarize yourself with the mechanics:
 
 * The Quest book will help you familiarize yourself with JEI, Wall Jump and provide a starter kit to help you survive.
@@ -46,6 +65,16 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 - Goblin Traders and Dwarves will buy ores and give you more ingots
 
+### Attributes and Modifiers
+
+-Holding shift on a piece of equipment shows all its attributes. Most just have the basic armor and attack damage, but some can boost your luck, magic damage, speed, lifesteal and more! They can also have random attributes from the modifiers mod.
+
+-The Modifiers Mod adds extra attributes to your tools and curios.
+These are random stats that can boost or weaken your weapon's abilties.
+Curio modifiers are always beneficial.
+
+-Tools can have their modifiers rerolled by selecting the reforge tab in the smithing table, and using its repair material. Not all tools can be reforged.
+
 
 ### Survival Tips:
 
@@ -74,8 +103,6 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 - Cows are NOT the only way to get leather. Consider getting a cutting board, or slaying minotaur down in the caves.
 
 - Paxels exist and are a nice way to reduce inventory clutter
-
-- Gold tools give way more xp boosts
  
 - Looking for a particular biome? Use a nature's compass.
 
