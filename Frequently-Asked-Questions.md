@@ -25,8 +25,10 @@ A: Right-click a player-placed grave with a grave's soul. A grave's soul is a fl
 
 Q: Why can't I apply X enchantment to an item?
 
-A: Press U in JEI to see what it can be applied to. The menu added by Unique Enchantments also shows what enchantments it is incompatible with.
+A: If it is in your inventory hold Left Alt on the book to inspect all its enchantments. Press U on one of the enchantments to see what it can be applied to. The menu added by Unique Enchantments also shows what enchantments it is incompatible with.
 If it doesn't have any, its probably bugged or disabled so just grindstone it down into xp.
+
+Note: Enchantments above the max level (through apotheosis, apex upgrading, ancient tomes, etc.) won't appear in jei recipe screen, but often still work.
 
 **5.**
 
