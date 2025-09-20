@@ -73,7 +73,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight, as well as for obtaining more through gate pearls.
 
-* -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. You can set a keybind to "Knowledge of Death" to be able to open it whenever you want without waiting for the chat message. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust of the Scribe perk, which will be helpful for disenchanting later on.
+* -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. You can set a keybind to "Knowledge of Death" to be able to open it whenever you want without waiting for the chat message. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust or the Scribe perk, which will be helpful for disenchanting later on.
 
 * -Even rarer you may find Essence of Undeath which is a key component to crafting decorative graves, also useful for disenchanting later on.
 
@@ -83,7 +83,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much. Note that Left Alt also toggles the pmmo skill list so you may want to rebind "Show List" to something else.
 
-* +Mobs can sometimes inflict the bleeding effect on you. Bandages from the majurszs difficulty mod can remove that effect, and golden ones make you immune to it for 2 minutes. They can be crafted from string which you can get from wool as mentioned earlier.
+* +Mobs can sometimes inflict the bleeding effect on you. Bandages (either one) can remove that effect, and golden bandages and Medkits make you immune to it for a while. They can be crafted from string which you can get from wool as mentioned earlier.
 
 * +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default C) to identify them from a safe distance.
 
@@ -103,7 +103,7 @@ _Show those champions who's boss with boats!_
 
 * -The Iron Ring is a curio that provides +1 free defense. Curios are passive items that can be worn in special slots accessed by pressing G. It can be crafted from 4 ingots and 4 nuggets. When crafting it you'll notice you can make chain links with the same pattern. An arrow button will appear below the output which lets you swap between the two.
 
-* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. They require endurance 6.
+* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6.
 
 * -To quickly get some endurance you can kill a satyr (horn dudes with flutes) to get a wild rose. This gives you infinite absorption while standing on it, giving you a safe way to earn endurance.
 ![Endurance](https://github.com/user-attachments/assets/d802f4fa-e974-4a90-9e24-95ee78a6111c)
@@ -115,7 +115,7 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 
 * -Don't craft iron tools and armor. Copper and tin equipment can do the job well and you want to spend iron on other more useful things like an anvil to be able to use the enchanted books from champions. Iron equipment is also very common in structures and can often come enchanted.
 
-* -Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 18 though so it may take a while till you can wear it.
+* -Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 16 though so it may take a while till you can wear it.
 
 * -The Mining Level of a tool shows what ore it can mine. For example the Tin Pickaxe has a mining level of "Diamond" which means it can mine diamond ores.
 
@@ -146,6 +146,19 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 * +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit them with a melee attack here you can do a lot of damage.
 
 * +When Swampjaw is defeated they will drop the mossy tooth which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. It is a body curio that halves damage taken if the damage is more than 25% of your max health, which most attacks are further in the game. If you can summon and defeat swampjaw again the bone raker is a handy hand curio with +2 attack damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it at their feet.
+
+* +If you got an ender pearl, use it to craft a Capsule! This will allow you to carry your important storage and workstations with you.
+A basic 3x3 one can be crafted with tin, copper, or iron, as well as a stone button, ender pearl and an extra iron ingot.
+You will also need to craft a Capture Base.
+
+* -Place the Capture Base so it is facing the area you want to take with you.
+When holding out the Capsule, an outline will appear showing the area that will be captured.
+Right-Click with the capsule to take the blocks in the area.
+It can then be placed back down wherever you want. You don't need the capture base to pick it up again.
+
+<img width="1360" height="650" alt="capsulebox" src="https://github.com/user-attachments/assets/f3fbab1d-bb4f-4fb9-b29c-b76bfd969baf" />
+
+_An example of how capsules can be useful._
 
 ## Part 4: The basics of Ars Nouveau:
 
@@ -227,7 +240,7 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 * -With obsidian, diamonds, and a book you can craft an enchanting table and start delving into upgrading your gear with powerful enchantments. Enchantments are the primary way to get stronger in this modpack. You can only have up to 10 enchantments on an item. The enchanting table is divided into 3 stats: Eterna (green bar), Quanta (red bar), and Arcana (purple bar). 
 * +Eterna is the standard vanilla enchanting system. Placing bookshelves around the table gives you better but more expensive enchantments.
 * +If you are feeling extra lucky consider getting some Quanta by placing mob heads around the enchanting table where the bookshelves would usually go. This stat randomly gives you better or worse enchantments based on its level. By default it is 15.
-* +Arcana increases the chance of getting rarer and enchantments. Add jack-o-lanterns around the enchanting table to increase this.
+* +Arcana increases the chance of getting rarer and more enchantments. Add jack-o-lanterns around the enchanting table to increase this.
 * +Rectification makes quanta favor its positive bonuses more. Amethyst Blocks can add rectification.
 
 * +Later on you will be able to craft better bookshelves to improve your enchantments beyond that of vanilla.
@@ -239,6 +252,8 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 * +The Tome of Scrapping is crafted with an anvil and 8 books, giving you 8 Tomes. Apply this to an enchanted item to remove one of the enchantments and convert it to an enchanted book, destroying the enchanted item in the process. This is the cheapest method, useful for getting enchantments from dungeon loot where you don't mind the item getting destroyed.
 
 * +The Disenchantment book requires getting into the Corail Tombstone mod. You may have noticed some mobs dropping Grave Dust. This is used to craft this book, along with a Decorative Grave. A Decorative Grave is more than just for decoration despite the name. Unlike the graves that appear when you die, a Decorative Grave has a low chance to spawn a purple orb around it which can be used along with the disenchantment book to remove enchantments from an item, retaining the original item unlike the tome of scrapping.
+
+* +If you aren't ready to take on an ocean monument (or can't find one), Slaying Naids can also drop prismarine crystals and shards. These are very handy for crafting many items for enchanting, like the prismatic cobweb, the seashelf, the book of repairing, the altar of the sea, and the Tome of Hungering Knowledge.
 
 * +The Tome of Hungering Knowledge is the most powerful of the 3 books but also the most expensive, requiring prismarine shards and blaze powder. When crafted with an enchanted item, it will remove all the enchantments off the item turning into an enchanted book and keep the original item.
 
@@ -315,7 +330,8 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 
 * -With a nature's compass search for a warped forest to find and slay some endermen to get some reliable ender pearls. The warped beetles in the warped forest are passive and will not attack you.
 
-* -A nether fortress gives access to blaze rods and wither skulls. Can't find a nether fortress? Look for obsidian pillars sticking out of the lava oceans. Tall ones with an orange glowing block (called blaze lanterns) contain a blaze spawner and some loot from nether fortresses.
+* -A nether fortress gives access to blaze rods and wither skulls. Can't find a nether fortress? Head over to a soul sand valley and slay wraiths for soul beads. When used these will fly in a spiral towards the nearest fortress.
+Another way to find blaze rods is by looking for obsidian pillars sticking out of the lava oceans. Tall ones with an orange glowing block (called blaze lanterns) contain a blaze spawner and some loot from nether fortresses.
 
 * -Wither skeletons can be found in fortresses, as well as roguelike dungeons in the overworld. Crafting a scythe allows you to significantly boost the chances of their skulls dropping. If you have some netherite you can craft an Axe of Executioner to even further boost the skull drop rate.
 
@@ -333,7 +349,7 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 
 * +The Nether Star as you may already know can be used to craft a beacon. The Beacon has an additional purpose in RAD2 through the use of Apex Enchantments.
 * +After building a 4-layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
-* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit them!) and when they fly away you will see your enchanted books have combined into an enchanted book 1 level higher than before. You can also place 16 of the same book
+* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit them!) and when they fly away you will see your enchanted books have combined into an enchanted book 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying.
 
 ## Part 9: The End (Dimension)
 
