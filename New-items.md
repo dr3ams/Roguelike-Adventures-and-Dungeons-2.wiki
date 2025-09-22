@@ -2,14 +2,70 @@
 
 These items are custom made for the RAD2 modpack. You won't find them anywhere else!
 
-Big Stick: A Large Two-Handed Wooden Stick with a great reach distance. Its damage increases the more times you deal critical damage with it. It can be bought from the shop for 75 coins.
+**Big Stick**: A Large Two-Handed Wooden Stick with a great reach distance. Its damage increases the more times you deal critical damage with it. It can be bought from the shop for 75 coins.
 
-Enchanter's Hammer: A heavier version of the enchanter's sword. Bigger Damage, Less Attack Speed and can still be inscribed with spells.
+**Enchanter's Hammer**: A heavier version of the enchanter's sword. Bigger Damage, Less Attack Speed and can still be inscribed with spells.
 It can be crafted in the Enchanting Apparatus by looking up the Enchanter's Sword in JEI. The Enchanter's Hammer will also be shown there.
 
 ![2024-01-02_15 40 52](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/f510c4e8-2aa1-48a4-b007-d2c01ef852c0)
 
-# Relics, trinkets, curious
+In addition, the dungeoncrawl mod has gotten a major overhaul in rad2 with new floors, enemies and loot! Very rarely in these chests you may find unique affix loot, which often revolve around a specific gimmick to become powerful.
+
+<img width="509" height="203" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/1d5b747d-1f20-4c09-b630-77900ad02f93" />
+
+Loot in order from left to right, top to bottom:
+
+### Common: Simple items that aren't that great.
+
+Affix Tome: A simple tome with a tiny amount of bonus stats can can be applied to any piece of equipment.
+
+Donkey's Intelligence: An enchanted saddle that can make donkeys smarter... or is a good source of getting the rare Knowledge of the Ages enchantment.
+
+Sled Slammer: A Lead Warhammer with low attack speed but high damage and can slow down foes.
+
+The Untouchable: A pair of outback leggings with improved dodging capabilities.
+
+Weighted Terror: A pair of flint boots with the defense of diamond and improved knockback resistance, however it is heavy and reduces your movement speed when worn.
+
+### Uncommon: Not as bad as commons, often has no penalties for using and a small bonus on top.
+
+Naga Fang Dagger: This uncommon dungeon variant has extra critical chance and damage.
+
+Beetle Rage: This chestplate lets you deal more damage and gain some absorption when attacking.
+
+Amulet of Mana Regen: Artifacts, Magic Damage, Ars Nouveau Mana and more! This curio has it all for all your magical needs.
+
+The Scorch n' Torch: Can burn enemies and deals bonus damage to those on fire. Also it can place torches.
+
+### Rare: Now we're talking! These items are fairly strong
+
+Skullcrusher: This silver mace deals incredible damage to the undead, especially skeletons.
+
+Helm of Darkness: A helmet that makes you completely invisible when worn, and slightly improves your max health.
+
+The Signature Move: A dagger that returns to you when thrown and temporarily stops enemies in place.
+
+### Epic: Stronger than rares, not much else to say really.
+
+The Diminisher: A shield that reflects damage back to enemies while also applying weakness.
+
+Sickle of the Battlefarmer: Great critical and cold damage, if you can meet the farming requirement.
+
+### Mythic: Huge upsides but huge drawbacks.
+
+Sword of the Seven Curses: An odd weapon that has -666% attack damage and a bunch of curses. But remember that two negatives equal a positive, if you can lower your attack power into the negatives such as through Weakness, this weapon's damage can even rival even that of dragonsteel!
+
+Serrated Edge: Deals great damage to armoured foes, though its durability runs out quick.
+
+Ring of Bulk: A ring that multiplies your max health by 5! Sounds crazy right? Well there is a drawback, and that is that your defense points drop to 0 when it is worn. A great ring if you have good health regeneration and defensive enchantments.
+
+### Ancient: The Final and rarest tier of items. Currently only 1 ancient item exists in loot.
+
+The Bonk: A Skillet with a very high critical chance, and has the unique blessed blade apex enchantment, giving it bonus magic damage.
+
+
+
+# Relics, trinkets, curios
 ![изображение_2022-08-24_232526046](https://user-images.githubusercontent.com/7347489/186515946-ca3d2726-3220-450a-b087-63d2b7522a8e.png)
 
 **Mod:** [Relics](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
