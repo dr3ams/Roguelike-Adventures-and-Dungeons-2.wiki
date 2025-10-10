@@ -2,26 +2,26 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 -The tips found during the in-game loading screens can be found here: https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/paxi/resourcepacks/RAD2-RP-1.16.5/assets/rad2/lang/en_us.json
 
-### Leveling Tips:
+## Leveling Tips:
 
--Breaking Monster Spawners are a great way to level up your Combat, Endurance, Gathering and Dungeoneering especially early on. Spawners are also the primary source of Spirit Orbs which can be used to craft gate pearls for farming mob drops.
+- Breaking Monster Spawners are a great way to level up your Combat, Endurance, Gathering and Dungeoneering especially early on. Spawners are also the primary source of Spirit Orbs which can be used to craft gate pearls for farming mob drops.
 
--Magic can be leveled early on by mining Source Gem Ores, reading Tattered Tomes, throwing rocks, and dealing magic damage through scepters or potions.
+- Magic can be leveled early on by mining Source Gem Ores, reading Tattered Tomes, throwing rocks, and dealing magic damage through scepters or potions.
 After Magic level 5 you can cast ars spells to gain magic xp.
 
--Dungeoneering can be leveled fast by breaking monster spawners. It currently has no use, but might be planned to be the requirement for dungeon items in a future update.
+- Dungeoneering can be leveled fast by breaking monster spawners. It currently has no use, but might be planned to be the requirement for dungeon items in a future update.
 
--Light can be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
+- Light can be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
 Later on Dread mobs, Most Bosses except those that give Shadow, Atum, Blue Skies and Twilight Forest enemies can be fought for more light xp.
 
--Shadow can be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
+- Shadow can be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
 
--Wayfaring is granted when entering new structures and can be farmed by defeating yetis in the twilight forest. Its only use is for wearing the Arctic and Yeti Armor.
+- Wayfaring is granted when entering new structures and can be farmed by defeating yetis in the twilight forest. Its only use is for wearing the Arctic and Yeti Armor.
 
--Gold tools give way more xp boosts than other tools of the same type.
+- Gold tools give way more xp boosts than other tools of the same type.
 For example a golden sword grants +50% combat xp while a golden pickaxe grants +50% gathering xp.
 
-### Familiarize yourself with the mechanics:
+## Familiarize yourself with the mechanics:
 
 * The Quest book will help you familiarize yourself with JEI, Wall Jump and provide a starter kit to help you survive.
 
@@ -65,18 +65,18 @@ For example a golden sword grants +50% combat xp while a golden pickaxe grants +
 
 - Goblin Traders and Dwarves will buy ores and give you more ingots
 
-### Attributes and Modifiers
+## Attributes and Modifiers
 
--Holding shift on a piece of equipment shows all its attributes. Most just have the basic armor and attack damage, but some can boost your luck, magic damage, speed, lifesteal and more! They can also have random attributes from the modifiers mod.
+- Holding shift on a piece of equipment shows all its attributes. Most just have the basic armor and attack damage, but some can boost your luck, magic damage, speed, lifesteal and more! They can also have random attributes from the modifiers mod.
 
--The Modifiers Mod adds extra attributes to your tools and curios.
+- The Modifiers Mod adds extra attributes to your tools and curios.
 These are random stats that can boost or weaken your weapon's abilties.
 Curio modifiers are always beneficial.
 
--Tools can have their modifiers rerolled by selecting the reforge tab in the smithing table, and using its repair material. Not all tools can be reforged.
+- Tools can have their modifiers rerolled by selecting the reforge tab in the smithing table, and using its repair material. Not all tools can be reforged.
 
 
-### Survival Tips:
+## Survival Tips:
 
 - Earplugs are a great defense earlygame only needing 2 planks and providing a small endurance boost.
 
@@ -124,11 +124,39 @@ Chickens can be sheared to obtain feathers without killing them
 
 - Villagers do not trade enchanted books in this pack. Luckily there are many other ways to obtain them, like from fishing, champions, looting structures, and even End Infusion. Don't like the ones you find? Use the Altar of the Sea to recycle them into new more powerful ones!
 
--Check the Disenchanting Quest near the enchanting table quest to see how to disenchant items.
+- Check the Disenchanting Quest near the enchanting table quest to see how to disenchant items.
 
--When wearing the Ring of Seven Curses, Elder Guardians have a chance to drop the Heart of the Guardian. Use this to distract endermen from attacking you in the end.
+- When wearing the Ring of Seven Curses, Elder Guardians have a chance to drop the Heart of the Guardian. Use this to distract endermen from attacking you in the end.
 
-### Dimension and Enemy Combat Tips:
+## Mechanics that may seem unintended but are actually intended (or just unfixable so we say its a feature):
+
+- Yes all features|mechanics quests are supposed to be auto-completed in hardcore mode, so experienced players won't have to click through those quests again. You can still read the quests if you need a refresher however.
+
+- Gear from other dimensions have slightly lower requirements to use than the overworld variant with similar stats. This is intended to encourage exploring other dimensions.
+
+- Purposely taking damage to level up endurance is intended.
+
+- Being able to steal guard villager equipment with hero of the village is intended.
+
+- The player can fall for a longer distance before taking fall damage. This is added by the wall jump mod.
+
+- Breaking a block with the ars break spell counts as 2 for block breaking quests.
+
+- Feywild Library bell can infinitely summon untradeable villagers/iron golems (though can only summon 1 at a time until slain)
+- zombifying this villager then curing will make this villager tradeable and will allow summoning a new villager with the bell.
+
+- Mobs that shoot arrows deal slightly more damage (though still less than a player's bow) due to a bug with Improved Mobs. Unfixable by us so consider it a difficulty tweak.
+
+- The Magic Damage Multiplier attribute does not affect damage dealt by ars nouveau spells as ars actually deals its own type of damage.
+What it does affect is any item that lets the player deal magic damage for example:
+Splash Potions of harming (and healing vs undead)
+Soulfire Wand
+Scepter of Twilight
+Scepter of Life Draining
+Ice Crystal
+Most Dungeons Gear Artifacts that deal damage
+
+## Dimension and Enemy Combat Tips:
 
 - Dragons are much tougher in this modpack. **Rushing them is not recommended.**
 
@@ -152,17 +180,17 @@ Chickens can be sheared to obtain feathers without killing them
 
 - Use a variety of weapons when fighting Adaptable Champion mobs. They will take less damage the more you keep using the same attack against them.
 
-Movement tips with elenai dodge + wall jump mod + second chance
--When you fall off a block there is a brief window where you can jump in mid-air to save yourself from falling.
+## Movement tips with elenai dodge + wall jump mod + second chance
+- When you fall off a block there is a brief window where you can jump in mid-air to save yourself from falling.
 
--You can climb up to 3 blocks with wall-jump. Jump at the wall, then sneak, then jump again.
+- You can climb up to 3 blocks with wall-jump. Jump at the wall, then sneak, then jump again.
 
--After performing a dodge there is a brief window where you can jump again in midair. This can be used to perform a mini double-jump allowing you to cross wide gaps you otherwise wouldn't be able to. This can let you cross up to 8 block gaps horizontally.
+- After performing a dodge there is a brief window where you can jump again in midair. This can be used to perform a mini double-jump allowing you to cross wide gaps you otherwise wouldn't be able to. This can let you cross up to 8 block gaps horizontally.
 
--Using both of the previous tips you can climb up a 4 block high wall with no equipment. To do this, first while you are walking towards the wall press left alt (dodge) to dodge towards the wall. While in mid-air press jump to perform the double-jump then sneak on the wall, then jump again.
+- Using both of the previous tips you can climb up a 4 block high wall with no equipment. To do this, first while you are walking towards the wall press left alt (dodge) to dodge towards the wall. While in mid-air press jump to perform the double-jump then sneak on the wall, then jump again.
 
--A dodge grants 3/4th of a second of invulnerability. Use it to dash through mobs when cornered.
+- A dodge grants 3/4th of a second of invulnerability. Use it to dash through mobs when cornered.
 
--This invulnerability even blocks explosions! Blast jumping anyone?
+- This invulnerability even blocks explosions! Blast jumping anyone?
 
--Dodging can be used to stay mobile while eating or charging a bow.
+- Dodging can be used to stay mobile while eating or charging a bow.
