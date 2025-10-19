@@ -11,7 +11,7 @@ It can be crafted in the Enchanting Apparatus by looking up the Enchanter's Swor
 
 In addition, the dungeoncrawl mod has gotten a major overhaul in rad2 with new floors, enemies and loot! Very rarely in these chests you may find unique affix loot, which often revolve around a specific gimmick to become powerful.
 
-<img width="509" height="203" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/1d5b747d-1f20-4c09-b630-77900ad02f93" />
+<img width="490" height="198" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/ed2c602f-a04e-41db-b86a-707181cf2e57" />
 
 Loot in order from left to right, top to bottom:
 
@@ -20,6 +20,8 @@ Loot in order from left to right, top to bottom:
 Affix Tome: A simple tome with a tiny amount of bonus stats can can be applied to any piece of equipment.
 
 Donkey's Intelligence: An enchanted saddle that can make donkeys smarter... or is a good source of getting the rare Knowledge of the Ages enchantment.
+
+360-Slow-Scope: A crossbow that slows your fall, handy for shooting foes while in the air. Note that it does not reduce fall damage as you'd expect.
 
 Sled Slammer: A Lead Warhammer with low attack speed but high damage and can slow down foes.
 
