@@ -21,7 +21,7 @@ More Villagers aims to fix that by adding multiple **new villager jobs**, all wi
 mod: [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers)
 
 This mod adds Guards, as well as new villager-related AI changes.
-In RAD2 they can spawn as 6 different classes.
+In RAD2 they can spawn as 7 different classes.
 
 * Warrior
 * Rogue
@@ -29,3 +29,4 @@ In RAD2 they can spawn as 6 different classes.
 * Knight
 * Mage
 * Mercenary
+* Bomber
