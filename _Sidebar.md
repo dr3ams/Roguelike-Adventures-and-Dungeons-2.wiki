@@ -1,1 +1,3 @@
-Copper Coin
+* Copper Coin
+
+Sidebar 2
