@@ -50,9 +50,13 @@ Additionally after unlocking the end one can more reliably obtain the various ty
 Q: How can I separate the enchantments on an enchanted book?
 
 A: There are multiple ways this can be done:
+
 -Enchanting an anvil with the Splitting enchantment will cause the enchanted book to separate into multiple books by placing the Splitting anvil above it to it falls on top of the book item. However the chance of success is only guaranteed at level 5, otherwise there is a chance the book will be destroyed.
+
 -If all the enchants on the book can be applied to a single piece of equipment, you may then use the corail book of disenchantment above to separate the enchantments.
+
 -Later on the enchantment library is the most efficient way to split enchantments. Simply add the book to the library then click only the enchantments you want.
+
 
 **8.**
 
