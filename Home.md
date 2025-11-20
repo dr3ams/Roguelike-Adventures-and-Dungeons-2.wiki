@@ -1,14 +1,19 @@
-# Welcome to the Roguelike-Adventures-and-Dungeons-2 wiki!
+# Welcome to the Roguelike Adventures and Dungeons 2 Wiki!
 
 ![](https://i.imgur.com/QXCjd7X.png)
 
-New to the modpack? Check out these pages first! Others can be found on the _Pages_ tab to the right to this page. On mobile devices this tab can be found near the bottom of this page.
+### New to the modpack? Check out these pages first! Others can be found on the _Pages_ tab to the right to this page. On mobile devices this tab can be found near the bottom of this page.
 
 ### [Frequently Asked Questions](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Frequently-Asked-Questions)
 
 ### [Tips and Tricks](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Tips-&-Tricks)
 
 ### [Survival Guide (endgame section work in progress)](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Survival-Guide)
+
+If you have Issues or Suggestions those can be reported over on the Issues tab (requires GitHub account). Before posting, see if someone else has already posted a similar issue or suggestion.
+https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues
+
+## 
 
 **Roguelike Adventures and Dungeons 2 is an official spiritual successor of well-known [Roguelike Adventures and Dungeons](https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons) modpack** inspired by many RPG, roguelike, roguelite and dungeon-delving games and modpacks. It's an exploration based modpack with over 250 mods, 100+ new biomes, 12+ dimensions and dozens of new dungeons to delve and loot, ground or flying structures to find and bosses to fight. Level up skills; find new better equipment, relics or trinkets; build and decorate your base and go exploring to find a lot of new interesting! Everyone can find something for themselves in this modpack.
 Progressive difficulty and scaling mobs with different attributes forces you to always be in shape in terms of equipment and skill. There are also a lot of option to gain more health to compensate.
