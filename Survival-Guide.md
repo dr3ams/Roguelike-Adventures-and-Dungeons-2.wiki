@@ -403,15 +403,3 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 * +Hydralux petals can be found in the end underwater in the sulfur springs biome. They also drop saplings to allow you to grow more.
 
 * -At this point you have unlocked the potential to do anything you want. Perhaps improve your house with all the new end blocks? Or maybe have a nice well deserved rest in the tropicraft dimension.
-
-## Extra Tips
-
-* -Have some extra tips I couldn't fit in the progression:
-* Base Defense:
-* +Guardians will drop guardian spikes when defeated. These blocks act as spike traps for mobs when powered, but most mobs will try to avoid them. However this can be used to your advantage since they avoid the spikes even when they are deactivated allowing you to create zones where you can pass but enemies cannot.
-* +Obsidian Pressure Plates can only be activated by players.
-* +You can buy warp pads to be able to teleport to two places you frequently go to without spending xp. To connect 2 pads swap the shards placed inside them. Breaking a warp pad resets its connection so don't do that.
-* Mining Dimension:
-* +Crafting the Mining Dimension Teleporter will give you plenty of resources to mine from all dimensions. It is also the only place you can find Deepslate which is located at the bottom of the dimension.
-* Titles:
-* +Change the open titles menu keybind to be able to see your titles. These can be earned by progressing through the game, defeating tough mobs or accomplishing certain feats. The Titles quest chapter shows most of the titles you can earn.* 
