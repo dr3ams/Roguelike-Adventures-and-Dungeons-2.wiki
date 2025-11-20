@@ -10,8 +10,8 @@
 
 ### [Survival Guide (endgame section work in progress)](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Survival-Guide)
 
-If you have Issues or Suggestions those can be reported over on the Issues tab (requires GitHub account). Before posting, see if someone else has already posted a similar issue or suggestion.
-https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues
+If you have Issues or Suggestions those can be reported over on the [Issues](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues) tab (requires GitHub account). Before posting, see if someone else has already posted a similar issue or suggestion.
+
 
 ## 
 
