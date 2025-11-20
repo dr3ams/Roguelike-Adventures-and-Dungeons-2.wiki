@@ -241,6 +241,8 @@ Evoker: 1
 Void Worm: 8
 Warped Mosco: 4
 Any of the 3 ice and fire dragons: 8
+Sea Serpent: 5
+Gorgon: 4
 Frostmaw: 4
 Ferrous Wroughtnaut: 4
 Naga (twilight forest): 3
