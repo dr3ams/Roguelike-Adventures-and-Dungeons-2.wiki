@@ -194,3 +194,84 @@ Most Dungeons Gear Artifacts that deal damage
 - This invulnerability even blocks explosions! Blast jumping anyone?
 
 - Dodging can be used to stay mobile while eating or charging a bow.
+
+## Extra Tips
+
+* Base Defense:
+* +Guardians will drop guardian spikes when defeated. These blocks act as spike traps for mobs when powered, but most mobs will try to avoid them. However this can be used to your advantage since they avoid the spikes even when they are deactivated allowing you to create zones where you can pass but enemies cannot.
+* +Obsidian Pressure Plates can only be activated by players.
+* +You can buy warp pads to be able to teleport to two places you frequently go to without spending xp. To connect 2 pads swap the shards placed inside them. Breaking a warp pad resets its connection so don't do that.
+* Mining Dimension:
+* +Crafting the Mining Dimension Teleporter will give you plenty of resources to mine from all dimensions. It is also the only place you can find Deepslate which is located at the bottom of the dimension.
+* Titles:
+* +Change the open titles menu keybind to be able to see your titles. These can be earned by progressing through the game, defeating tough mobs or accomplishing certain feats. The Titles quest chapter shows most of the titles you can earn.* 
+
+
+## Complex Unique Enchantments for simpler minds, and any notable changes to it in rad2
+
+This primarily explains any changes for the rad2 versions of these enchantments, for the original unique enchantments wiki see https://github.com/TinyModularThings/UniqueEnchantments/wiki
+
+### Combo Star:
+Combo star is considered "Active" while it is on any of your armor, curios, or holding a weapon with it.
+
+While Active: Combo Star reduces your melee damage dealt by 5%. Each time you deal a standard critical hit by hitting a mob while falling, your melee damage will increase by 1% for each level of Combo Star across all your equipped gear, with no maximum.
+
+Your attack speed will be permanently increased until you disconnect from the game.
+
+Bows and other hold-to-use items (like bandages) charge up faster while affected by combo star.
+
+Critical Chance items do not affect this enchantment.
+If you attack without a standard critical hit your damage will be completely reset. The attack speed boost will remain.
+
+While Inactive: Combo Star will be paused and will not increase or get reset. You will not have the critical damage boost/penalty but you will keep the charge speed and attack speed bonuses.
+
+
+### Endest Reap: 
+When you defeat one of the following mobs you get "points" stored in the weapon. You cannot get more "points" than your current xp level. Each point grants a small amount extra magic damage.
+
+If your xp level becomes less than your current points in the weapon, you will not lose points, but you won't be able to gain more either.
+
+After xp level 1000 you can gain an unlimited number of points even beyond 1000, but you earn points at a slower rate.
+
+Ender Dragon: 8
+Wither: 6
+Shulker: 1
+Ravager: 2
+Evoker: 1
+Void Worm: 8
+Warped Mosco: 4
+Any of the 3 ice and fire dragons: 8
+Frostmaw: 4
+Ferrous Wroughtnaut: 4
+Naga (twilight forest): 3
+Twilight Lich: 3
+Minoshroom: 3
+Hydra (twilight forest): 5
+Alpha Yeti: 4
+Snow Queen: 5
+Knight Phantom: 1 (6 spawn during its boss fight so you get 6 points total)
+Ur-Ghast: 5
+Summoner: 4
+Alchemist: 4
+Starlit Crusher: 5
+Arachnarch: 5
+
+
+### Ender's Marksmen:
+When you hit a target with the arrow you get the arrow back and some durability. Basically mending + endless quiver if you can consistently hit your targets. If you can manage to hit multiple targets through piercing/multishot the arrow(s) will be duplicated.
+
+
+### Resonance:
+
+Sneak-click with the pickaxe and a barely visible trail of particles will appear and travel towards a nearby ore. The ore itself will also play a sound.
+It may be useful to turn on subtitles to get a better indicator of the sound and therefore the ore's location.
+
+### Treasurer's Eyes:
+
+Prevents Piglin Anger as if wearing gold.
+When used alongside Resonance the ores found by it will glow, giving an even better indicator of where the ores are.
+
+
+### War's Odium:
+
+Defeating a non-player, non ageable mob spawns a copy of that mob with increased health. The chance to respawn a mob increases the more hits it took to defeat the mob.
