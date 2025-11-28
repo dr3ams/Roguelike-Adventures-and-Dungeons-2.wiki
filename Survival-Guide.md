@@ -6,13 +6,16 @@
 
 ## Part 1: Getting started with the quest book and teams
 
-* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. You can get starting gear from a specialization but I will not be mentioning them in depth in the guide as the stuff you get depends on the specialization picked.
+* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack.
+
 ![2025-04-10_21 15 03](https://github.com/user-attachments/assets/faa5c41e-aeeb-441f-9a64-2a9ecc67fdf9)
-_An Example of a Quest Reward._
+_An Example of a Quest Reward.
 
-* -If playing multiplayer and prefer to complete quests together you can use the `/ftbteams party create <name>` command to create a party and `/ftbteams party invite <playername>` to invite other players to your team. Do note that claiming a specialization will give all players the same one so make sure to claim it before creating or joining a team.
+* -Each player will receive a Blank Mark. This can be traded in the quest book to obtain a Specialization, a starting kit that boosts certain pmmo xp gains.
 
-* +If another player invites you to their team, type `ftbteams party join <name>` to join them.
+* -If playing multiplayer and prefer to complete quests together you can use the `/ftbteams party create <name>` command to create a party and `/ftbteams party invite <playername>` to invite other players to your team.
+
+* +If another player invites you to their team, type `ftbteams party join <name>` to join it.
 
 * -Also if you prefer to share pmmo xp with team members you can use the `pmmo party create` command to do so, `/pmmo party invite <playername>` to invite someone, and `pmmo party accept` to accept someone else's invitation.
 
@@ -20,7 +23,9 @@ _An Example of a Quest Reward._
 
 ## Part 2: Actually getting started with survival:
 
-* -While holding an item (like the quest book) in your hand, hold ` while chopping down a tree to break the whole tree. Only logs and ores can be veinmined this way.
+* -While holding an item (like the quest book) in your hand, hold ` (the key above Tab on a Qwerty keyboard) while chopping down a tree to break the whole tree. Only logs and ores can be veinmined this way.
+
+* +If that key does not work, or your keyboard does not have it, you can change the Excavate keybind in the options->controls menu.
 
 * -You can hold sneak against a wall to cling onto it. Press jump again to jump off the wall, allowing you to scale up to 3 block high walls. This will come in handy when attacked by enemies. When in a panic you can just spam space+shift against a wall and that often works too.
 ![2025-04-10_21 20 01](https://github.com/user-attachments/assets/5f759e17-844c-4ab3-9602-7f718b4b0f25)
@@ -30,7 +35,7 @@ _Wall Clinging in Action!_
 
 * -Save the earplugs until you have Endurance 2 which you can then wear them for +1 armor point.
 
-* -Mine stone to make stone tools and furnace. The stone tools can be combined into a stone paxel to save inventory space.
+* -Mine stone to make stone tools and furnace. The stone tools can be crafted into a stone paxel to save inventory space.
 
 * -Harvest berry bushes and craft them into mixed fruit bowls using a bowl and 3 of any berry (can be the same or different). You may notice there is a bread icon in your inventory which shows how much nutrients you have. Don't worry about managing it at the moment, while you do get buffs for keeping it well-managed, there is no adverse effect for not doing so.
 
@@ -44,7 +49,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * +Once you have at least 2 flint craft the flint shears. This will allow you to get wool and more flint easier.
 
-* +If you have extra flint you can craft flint tools and armor.
+* +If you have extra flint you can craft flint tools and armor. You likely won't be able to use these now, but you will very soon. Check your stats on the top left to see when you can use the items.
 
 * -Using the shears cut grass (or short grass) to craft grass fibers.
 
@@ -53,6 +58,8 @@ _Just a few of the many things that a Cutting Board can cut!_
 * -find wool from structures or shear sheep. Get some extra wool to make a sleeping bag, which will allow you to skip the night without changing your spawn point.
 
 * -using the cutting board, place the wool in offhand and shears in mainhand to turn it into string.
+
+* -Healing Salves can be crafted from any 2 flowers and a bowl. These provide quick healing and grant you Endurance xp when crafted. You can craft these into plasters or bandages using the string you got for better healing, stopping bleeding and even more endurance xp.
 
 * -Try to make a backpack as soon as possible as the extra 27 slots of storage will be very helpful. You will need 4 leather, 4 string and a wooden chest. You have string from wool and the chest from wood so all you need is 4 leather.
 
@@ -66,10 +73,14 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * -Time to delve in the caves and prepare for a fight! Craft a stone sword or axe, a boat, and a crude wooden shield.
 
+* +Shields boost your combat and endurance xp and have no requirements to use. A wooden shield can be upgraded into better shields by crafting it with 4 of a material like cobblestone, copper, or tin.
+
+* -After a fight you will likely reach Combat 2. Now you can use a flint sword which gives slightly higher attack power. Alternatively you can craft one of the various wooden weapons from Spartan Weaponry, like a Wooden Saber or Spear.
+
 * -With an axe in the mainhand and logs in offhand you can create bark which can be turned into paper.
 
 * -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows.
-* -Alternatively when you have the combat requirements crafting a boomerang from spartan weaponry can be useful for reliable medium range damage
+* -Alternatively when you have the combat requirements crafting a wooden boomerang from spartan weaponry can be useful for reliable medium range damage.
 
 * -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight, as well as for obtaining more through gate pearls.
 
@@ -83,7 +94,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much. Note that Left Alt also toggles the pmmo skill list so you may want to rebind "Show List" to something else.
 
-* +Mobs can sometimes inflict the bleeding effect on you. Bandages (either one) can remove that effect, and golden bandages and Medkits make you immune to it for a while. They can be crafted from string which you can get from wool as mentioned earlier.
+* +Mobs can sometimes inflict the bleeding effect on you. Bandages (either one) can remove that effect, and golden bandages and Medkits make you immune to it for a while. These can be crafted from string which you can get from wool as mentioned earlier.
 
 * +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default C) to identify them from a safe distance.
 
@@ -97,7 +108,7 @@ _Show those champions who's boss with boats!_
 
 * In the shallow underground you will find coal ore, copper ore, tin ore, iron ore, and source gem ore.
 
-* -Just like with trees you can hold down ` while mining them to harvest the while vein at once.
+* -Just like with trees you can hold down ` while mining the ores to harvest the while vein at once.
 
 * -Iron will be the most important here, since some items made from it have no pmmo requirements to use.
 
@@ -105,9 +116,7 @@ _Show those champions who's boss with boats!_
 
 * -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6.
 
-* -To quickly get some endurance you can kill a satyr (horn dudes with flutes) to get a wild rose. This gives you infinite absorption while standing on it, giving you a safe way to earn endurance.
-![Endurance](https://github.com/user-attachments/assets/d802f4fa-e974-4a90-9e24-95ee78a6111c)
-_This simple setup consists of Iron Gates which prevent the lava from flowing while being resistant to burns unlike Fence Gates. Standing right in between the lava and rose allows one to get endurance xp fast without the risk of dying._
+* -To safely get some endurance remember you can craft more healing salves.
 
 * -With 8 iron ingots you can upgrade the backpack through crafting to add more slots. The backpack retains its contents when upgraded.
 
@@ -115,7 +124,7 @@ _This simple setup consists of Iron Gates which prevent the lava from flowing wh
 
 * -Don't craft iron tools and armor. Copper and tin equipment can do the job well and you want to spend iron on other more useful things like an anvil to be able to use the enchanted books from champions. Iron equipment is also very common in structures and can often come enchanted.
 
-* -Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 16 though so it may take a while till you can wear it.
+* +Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 16 though so it may take a while till you can wear it.
 
 * -The Mining Level of a tool shows what ore it can mine. For example the Tin Pickaxe has a mining level of "Diamond" which means it can mine diamond ores.
 
@@ -298,14 +307,17 @@ _An example of how capsules can be useful._
 * -Noteworthy changes to vanilla enchantments:
 
 * +Sharpness deals more damage in this modpack, Smite debuffs the undead like how bane of arthropods slows down the arthropods, and Sharpness, Smite, and Bane of Arthropods are compatible with each other. All 3 are incompatible with most modded damage enchantments however.
+* +Bane of Arthropods increases the chances of getting Monster Coins from champions that can drop it (tier 2 "elite" and beyond)
 * +Unbreaking is capped to level 1 but is still more powerful than unbreaking 3 in vanilla, especially on armor.
 * +Protection enchantments can go on anything. The enchantments help protect the item when it is thrown on the ground. This also means you can apply them to things like horse armor or non-armor wearables like a mob head.
 * +Some enchantments work on unexpected items, like Infinity on a water bucket!
-* +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate their main drawback of having to pick them up after throwing.
+* +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate the main drawback of having to pick them up after throwing.
 
 ## Part 7: Getting better food and equipment
 
 * -Time to get some better food. Breeding animals for meat is one good options. If you can find a biome containing mushrooms or sweet berries you can make the Saturation Suspicious stew or the Sweet Berry Pie. A red mushroom, brown mushroom, dandelion or blue orchid, and a bowl makes a Suspicious Stew with the Saturation effect. Both of these provide a massive amount of saturation keeping your health topped off. Now that you have redstone, you can craft a Nature's Compass to find a specific biome easier.
+
+* -Cordials like the Apple Cordial are great drinks for combat, giving low hunger but high saturation and a slow regeneration effect.
 
 * -Crafting a cooking pot will allow you to make more advanced dishes which can provide buffs like the Comfort effect for extra health regeneration, or drinks like the hot cocoa to cure debuffs without removing helpful effects.
 
@@ -333,7 +345,11 @@ _An example of how capsules can be useful._
 * -A nether fortress gives access to blaze rods and wither skulls. Can't find a nether fortress? Head over to a soul sand valley and slay wraiths for soul beads. When used these will fly in a spiral towards the nearest fortress.
 Another way to find blaze rods is by looking for obsidian pillars sticking out of the lava oceans. Tall ones with an orange glowing block (called blaze lanterns) contain a blaze spawner and some loot from nether fortresses.
 
-* -Wither skeletons can be found in fortresses, as well as roguelike dungeons in the overworld. Crafting a scythe allows you to significantly boost the chances of their skulls dropping. If you have some netherite you can craft an Axe of Executioner to even further boost the skull drop rate.
+* -Brewing potions can be useful to craft Potion Charms, which can be equipped to constantly grant you the effect. It can be enchanted with Unbreaking to last longer.
+
+* +While potions are stackable, you can only place 1 in each of the 3 brewing stand slots. Make sure to unstack the potions.
+
+* -Wither skeletons can be found in fortresses, as well as roguelike dungeons in the overworld. Crafting a scythe allows you to significantly boost the chances of the skulls dropping. If you have some netherite you can craft an Axe of Executioner to even further boost the skull drop rate.
 
 * -With some soul sand you can craft the haunted bell. This summons the Bellringer, who is not as hard as Dame Fortuna but still puts up a good fight. You can craft the spectre's eye which allows you to see enemies through walls, the passage's toll to phase through walls yourself, at the cost of some xp and health, and the Spectre's grasp for some extra reach distance.
 
@@ -348,8 +364,10 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 * -To Enchant a hellshelf you will need the correct amounts of Eterna, Quanta and Arcana which you can see in the Jei Menu when clicking on the infused hellshelf. Try to enchant it at or near level 45 to avoid wasting xp levels.
 
 * +The Nether Star as you may already know can be used to craft a beacon. The Beacon has an additional purpose in RAD2 through the use of Apex Enchantments.
-* +After building a 4-layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
-* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit them!) and when they fly away you will see your enchanted books have combined into an enchanted book 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying.
+* +After building a 3+layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
+* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit these!) and when they fly away you will see your enchanted books have infused into the item, 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying.
+
+* +Store the new book in an enchantment library so the library can now store up to the book's new level.
 
 ## Part 9: The End (Dimension)
 
@@ -394,7 +412,7 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 * -The Respawn Obelisk can be crafted which allows you to set your spawn point in any dimension you want, the end included.
 
 * -Crafting the infusion pedestal will allow you to create enchantments and special items more reliably.
-* surround the infusion pedestal with 8 regular pedestals. Place 4 pedestals in the cardinal directions 3 blocks away from the infusion pedestal, then 4 more in diagonal directions 2 blocks away from the infusion pedestal.
+* surround the infusion pedestal with 8 regular pedestals from betterend. The pedestal from Supplementaries will NOT work. Place 4 pedestals in the cardinal directions 3 blocks away from the infusion pedestal, then 4 more in diagonal directions 2 blocks away from the infusion pedestal.
 * Pressing U or right click on the pedestal in the jei menu will let you see what you can make with them.
 
 * To activate the pedestal, place the middle item last.
