@@ -397,9 +397,9 @@ Elytra is located at the bottom section of the ship.
 
 Q: Why is spartan ice and fire not in the pack? It would fit perfectly in the pack!
 
-A: To summarize, lack of configurability, especially with disabling the lightning weapons from destroying drops.
+A: The short answer: Lack of configurability, especially with disabling the lightning weapons from destroying drops.
 
-Ice and fire's lightning weapons (lightning dragon bone sword, lightning dragonsteel sword) lightning could damage the user as well as any loot dropped from defeated mobs, making those weapons less preferable to craft. This was configured to be turned off and replaced with the dungeons gear thundering enchantment, which does not harm the user or destroy drops. However Spartan Fire does not have its own config, and does not carry over ice and fire's configurations, meaning the lightning attacks cannot be turned off. Of course we could just disable the lightning weapons but then this will just bring up questions about why only the lightning items are disabled. We can't stop you from adding it to the pack yourself but we do not need more people complaining about the lightning weapons (or the lack thereof) if it was added officially.
+The long answer: Ice and fire's lightning weapons (lightning dragon bone sword, lightning dragonsteel sword) lightning could damage the user as well as any loot dropped from defeated mobs, making those weapons less preferable to craft. This was configured to be turned off and replaced with the dungeons gear thundering enchantment, which does not harm the user or destroy drops. However Spartan Fire does not have its own config, and does not carry over ice and fire's configurations, meaning the lightning attacks cannot be turned off. Of course we could just disable the lightning weapons but then this will just bring up questions about why only the lightning items are disabled. We can't stop you from adding it to the pack yourself but we do not need more people complaining about the lightning weapons (or the lack thereof) if it was added officially.
 
 **2.**
 
@@ -427,7 +427,7 @@ A: Will not be in any of dreams packs. Dreams just isn't a fan of it (neither am
 
 **6.**
 
-Q: Add Aether, Betweenlands, Electrobob's Wizardry, most of the other mods that were in the first Roguelike Adventures and Dungeons
+Q: Add Aether, Betweenlands, Electrobob's Wizardry, Thaumcraft, most of the other mods that were in the first Roguelike Adventures and Dungeons
 
 A: Not available in the version Roguelike Adventures and Dungeons 2 is in, which is 1.16.5.
 
