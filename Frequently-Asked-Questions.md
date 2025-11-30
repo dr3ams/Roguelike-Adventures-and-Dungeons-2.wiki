@@ -118,20 +118,20 @@ A: Protection on any item makes it take longer to despawn. This is part of the v
 
 # **Best Best Best**
 
-**13.**
+**1.**
 
 Q: What is the best Enchantment?
 
 A: This is an extremely vague question that can depend on many various factors, like on a weapon what mobs you are fighting, or like on tools, if you want to silk touch blocks or not, and if the enchantments work well together.
 For example the enchantment Focus Impact increases damage the lower your weapon's attack speed is. This is great on axes but terrible on daggers.
 
-**14.**
+**2.**
 
 Q: What is the best armor/weapon in the game?
 
 A: It is best to use the armor that fits your needs the most. Armor is capped at 60, so try to get armor that grants special abilities rather than just focusing on stats alone. Weapons mainly rely on enchantments to deal their damage, so once again use a weapon with a secondary ability rather than just focusing on its attack damage.
 
-**15.**
+**3.**
 
 Q: Best specialization to pick?
 
@@ -140,19 +140,19 @@ We try to make them as closely balanced as possible but if you find one to be a 
 
 # **Differences between other modpacks**
 
-**16.**
+**1.**
 
 Q: How do I pick up spawners?
 
-A: You can't. Sorry. Spawners also disappear after 50 spawns, so they are temporary anyways.
+A: You can't. Sorry. Spawners also disappear after 50 spawns, so spawners are temporary anyways.
 
-**17.**
+**2.**
 
 Q: What do spirit orbs do?
 
-A: They are used to upgrade the paraglider's stamina, and also open Gateways.
+A: They are used to upgrade the paraglider's stamina, and also craft Gate Pearls, which are used to open Gateways.
 
-**18.**
+**3.**
 
 Q: Why is my health lower than before after I died?
 
@@ -169,123 +169,146 @@ Answer for 3: Simply store the exp until you are back down below level 200.
 Answer for 4: Remove the enchant from your chestplate/inventory.
 Answer for 5: You will have to eat a cookie enchanted with Death's odium. Must be a stack of at least 2 cookies to work.
 
-**19.**
+**4.**
 
 Q: How can I mine multiple blocks in an area (like the Mattock's 3x3 mining in RAD 1)?
 
 A: The Etherium Pickaxe, Axe & Shovel are endgame tools that can mine multiple blocks similar to the Mattock, you can also make an ars spell with the Break glyph and AOE glyph to mine a bigger area, the Astral Breaker can also mine a 3x3 area.
 
-**20.**
+**5.**
 
 Q: Why do spawners look like this?
 ![image](https://user-images.githubusercontent.com/85318453/218052009-c38624e2-a4dc-435c-9d3a-02d22e0b44f8.png)
 
 A: Spawners have a limit of spawning 50 mobs
 
-**21.**
+**6.**
 
 Q: Why can I never find heart containers from paraglider statues?
 
 A: Heart Containers are disabled in this pack. The advancement is still granted by having full stamina from statues.
 
+**7.**
+
+Q: How do I pick up waystones?
+
+A: Natural waystones can only be broken using the Pickarang, or the ars nouveau break spell. Originally intended to just be completely unbreakable, but now we regard it as a feature!
+
 
 # **Gui & Controls**
 
-**22.**
+**1.**
 
 Q: What is the blue bar on the bottom left of my screen?
 
 A: That's the soul bar, added by the Dungeons Gear mod. It is used by certain artifacts from the mod, and you can fill it up by defeating mobs while having items with the Soul Gathering attribute equipped.
 
-**23.**
+**2.**
 
 Q: What are Trinkets?
 
 A: Unlike Curios these use a special menu. They grant passive buffs to the player, and more slots can be unlocked with xp. The menu is opened with R by default but it conflicts with some other binds so you need to change it.
 
-**24.**
+**3.**
 
 Q: What does the blue/grey feather icons mean?
 
 A: It is the dodge meter. Pressing Left Alt and WSA or D causes the player to leap in that direction, gaining brief invulnerability during the dodge. Also a great mobility tool.
 Grey feathers are unusable and indicate armor weight. Stronger armor grants more gray feathers. The Lightweight enchantment reduces the gray feathers.
 
-**25.**
+**4.**
 
 Q: There is an inventory on my screen! How do I get rid of it?
 
 A: Press I to hide it.
 
-**26.**
+**5.**
 
 Q: How do I get rid of the cube next to my crosshair?
 
 A: You enabled rotation lock. Press K to turn it back off. Rotation lock makes all the blocks you place face in the same direction.
 
-**27.**
+**6.**
 
 Q: I accidentally removed the trashcan slot from my inventory! How do I get it back?
 
 A: Press T while in the inventory to get it back.
 
-**28.**
+**7.**
 
 Q: I keep auto-jumping and can't turn Auto-jump off!
 
 A: Press H to toggle between auto-jump, auto-step, and none.
 
-**29.**
+**8.**
 
 Q: Why can't I veinmine blocks?
 
 A: Only ores and logs can be veinmined in this pack.
 
+To excavate, make sure the ` (grave) key is held until after the block is fully broken, not before it.
+Some players have reported the default ` key not working. It can be changed by rebinding the "Excavate" key. Even then a very select few players still can't get it to work, we are currently searching for its cause.
+
 # **Project MMO Stats**
 
-**30.**
+**1.**
 
 Q: How do I levelup light?
 
 A: light you gain from certain mobs
 dread mobs, dragons, the wither, and bandits from atum, Twilight Forest bosses, and the shade from greek fantasy to name a few.
 
-**31.**
+**2.**
 
 Q: How do I level shadow?
 
 A: Killing villager guards, pixies, the goblin trader and crafting straw effigies levels up shadow.
 
-**32.**
+**3.**
+
+Q: How can I level endurance faster?
+
+A: Equip the most durable shield you are able to craft, and wear earplugs/gold armor to boost endurance xp gains. Then craft healing items like healing salves, plasters and bandages to safely gain endurance xp. There is a known bug where taking near-lethal damage saved by second chance with the old hurt sound will not give endurance xp.
+
+Being in the nether or in a desert also lets you earn endurance faster.
+
+**4.**
 
 Q: How do I level magic?
 
-A: Mine magic crystals and use tattered tomes. Then after level 5 you can start using ars nouveau spells.
+A: Mine magic crystals, use tattered tomes, defeat witches. Then after level 5 you can start using ars nouveau spells. If you started with the Wizard specialization, the caster tome can be used from the start.
 
-**33.**
+**5.**
 
 Q: How do I level Alchemy?
 
 A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
 
-**34.**
+**6.**
+
+Q: How am I supposed to get obsidian if the diamond pickaxe's gathering requirement is so high?
+
+A: Use the Lead Pickaxe first, which has a much lower Gathering requirement of 25. The Lead Pickaxe can mine and obtain obsidian, though is slightly slower than the diamond pickaxe.
+
+**7.**
 
 Q: How do I level dragonslayer?
 
 A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 300 xp, increased when a dragon skull is in your offhand, you are using a dragon bone weapon, or using another item which boosts dragonslayer xp. Additionally the Komodo dragon gives 0.1 dragonslayer but this is more as a joke and is not a reliable way to get the xp.
 
-**35.**
+**8.**
 
 Q: What is the max level for skills?
 
 A: 200.
 
-**36.**
+**9.**
 
 Q: Why can't I use boomerang/phantasmal blade / any other melee that throws projectiles despite having the requirements?
 
 A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic.
 
-**37.**
+**10.**
 
 Q: Why does my weapon sometimes say I don't meet the requirements even thought I have the correct combat/archery requirements?
 
@@ -293,19 +316,19 @@ A: This sometimes happens when you deal magic damage while holding a melee weapo
 
 # **Ice and Fire Dragons**
 
-**38.**
+**1.**
 
 Q: How to get Dragon Eggs?
 
 A: I assume you mean the Ice and Fire ones here, you have to kill and loot a tier 4/5 dragon that has no spots and more curvy horns.
 
-**39.**
+**2.**
 
 Q: Why can't I find any Ice and Fire dragons?
 
 A: Dragons only spawn 1000 blocks away from the world center. Even then they are very rare.
 
-**40.**
+**3.**
 
 Q: How do I loot a dead dragon?
 
@@ -313,19 +336,19 @@ A: Right-click with empty hand.
 
 # **Dimensions**
 
-**41.**
+**1.**
 
 Q: I can't build a nether portal! How do I get into the nether?
 
 A: Find dimensional plasma. This is a purple fluid found near the bottom of the world surrounded by netherrack.
 
-**42.**
+**2.**
 
 Q: How do I get out of the nether?
 
 A: Find a reclaimer. It looks like a black beacon. Place gold blocks in the missing spots next to it and stand in the beacon to travel home.
 
-**43.**
+**3.**
 
 Q: Why can't I damage the Hydra in the Twilight Forest? / Why am I burning even though I killed the Minoshroom?
 
@@ -333,13 +356,13 @@ A: You need to eat the Meef Stroganoff to gain access to the hydra swamps.
 
 There is also a known bug where multipart mobs (naga & hydra) sometimes can't be damaged by melee attacks. This seems to be an issue with certain forge versions. Shooting arrows or other projectiles will still hurt these bosses however.
 
-**44.**
+**4.**
 
 Q: How do I get out of tropicraft?
 
 A: Same way you got in, drinking a pina colada on a beach chair during a sunset. A beach chair can also be crafted entirely from bamboo in case you lack wool.
 
-**45.**
+**5.**
 
 Q: What are all the new dimensions in this pack?
 
@@ -357,7 +380,7 @@ A: The new dimensions are:
 -twilight forest (twilight forest) 
 -undergarden (undergarden) 
 
-**46.**
+**6.**
 
 Q: Where is the dragon head & elytra located in the new end ship?
 
@@ -367,22 +390,71 @@ A: Dragon Head is at the top of the ship, near the gray glass roof.
 Elytra is located at the bottom section of the ship.
 ![elytra](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/94d86f7e-bd1a-41bd-92e7-b84376c07c5c)
 
+
+# **Commonly Asked Mods**
+
+**1.**
+
+Q: Why is spartan ice and fire not in the pack? It would fit perfectly in the pack!
+
+A: To summarize, lack of configurability, especially with disabling the lightning weapons from destroying drops.
+
+Ice and fire's lightning weapons (lightning dragon bone sword, lightning dragonsteel sword) lightning could damage the user as well as any loot dropped from defeated mobs, making those weapons less preferable to craft. This was configured to be turned off and replaced with the dungeons gear thundering enchantment, which does not harm the user or destroy drops. However Spartan Fire does not have its own config, and does not carry over ice and fire's configurations, meaning the lightning attacks cannot be turned off. Of course we could just disable the lightning weapons but then this will just bring up questions about why only the lightning items are disabled. We can't stop you from adding it to the pack yourself but we do not need more people complaining about the lightning weapons (or the lack thereof) if it was added officially.
+
+**2.**
+
+Q: Can you add prefab?
+
+A: This mod was in older versions of the pack, however it was removed due to an exploit with pmmo xp gains. Deployed structures would carve out terrain and give you xp for it.
+
+**3.**
+
+Q: Add Simple Storage Network?
+
+A: This mod was also in older versions of the pack. It was removed due to server performance issues especially with larger storage issues compared to Tom's simple storage.
+
+**4.**
+
+Q: L_Ender's Cataclysm seems like a good idea, it's all about exploring new structures and finding unique loot!
+
+A: Honestly, I'm not sure why this one's not in rad2. Likely the 1.16.5 version's too unfinished compared to its future iterations. It is in the sequel Roguelike Adventures and Dungeons modpacks, however.
+
+**5.**
+
+Q: Add Create?
+
+A: Will not be in any of dreams packs. Dreams just isn't a fan of it (neither am I, but at least its ignorable and not as intrusive as the alex mods)
+
+**6.**
+
+Q: Add Aether, Betweenlands, Electrobob's Wizardry, most of the other mods that were in the first Roguelike Adventures and Dungeons
+
+A: Not available in the version Roguelike Adventures and Dungeons 2 is in, which is 1.16.5.
+
+**7.**
+
+Q: Add Minecolonies?
+
+A: No. Play life in the village for that. Even if you like defending villages from dragons, you likely will still have better luck just putting ice and fire into life in the village 2 (it will still be a buggy mess)
+Also the starting craftable structures are quite overpowered for loot.
+
+
 # **Other Questions**
 
-**47.**
+**1.**
 
 Q: How do you tame the Pegasus?
 
 A: With a golden bridle. Looks like a lead but golden colored.
 
-**48.**
+**2.**
 
 Q: Why can't I put potions in the brewing stand?
 
 A: You can only place them in one at a time. Unstack the potions first.
 
-**49.**
+**3.**
 
 Q: Can I change my specialization?
 
-A: **NO.** But you can get a second specialization by completing the prestige quest after obtaining an ender dragon egg.
+A: **NO.** But you can get a second specialization by completing the prestige quest after obtaining an ender dragon egg. You do not lose the dragon egg, but can only complete the prestige once.
