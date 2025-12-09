@@ -504,7 +504,7 @@ A: There are multiple ways to move other creatures in this pack:
 1. The Chain Line from Ice and Fire can be used as a stronger lead that can carry almost anything, including villagers.
 2. The Extradimensional Eye is a single-use item that can teleport a mob to a specified location.
 3. The Ender Bow from Twilight Forest swaps you and the target's location. With Training Arrows it deals no damage but still teleports.
-4. The Enderite Pearl is a reusable mob teleporter that only costs ender pearls to use.
+4. The Enderite Pearl is a reusable mob teleporter. After crafting it only costs 1 ender pearl per usage. Left-click to select a mob, Right-click to throw an ender pearl that teleports the mob instead of you. The Enderite Pearl deals no damage on both left and right-clicks.
 5. Warp Plates can be bought in the shop, which can teleport both you and other mobs to another plate. Inside every warp plate is a shard which you can take to another warp plate to connect.
 
 **4.**
