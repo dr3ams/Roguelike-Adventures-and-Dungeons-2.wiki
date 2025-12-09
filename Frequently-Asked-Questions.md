@@ -334,6 +334,18 @@ Q: How do I loot a dead dragon?
 
 A: Right-click with empty hand.
 
+**4.**
+
+Q: Why do ghosts keep spawning near my house?
+
+A: Graveyard Soil spawns ghosts at night. It is not related to the corail tombstone mod, so you can remove the blocks.
+
+**5.**
+
+Q: How do I fight the gorgon? I die in one hit!
+
+A: Gorgon can only petrify you if you are looking at the gorgon. Wear a blindfold to stop the petrifying gaze, or as a more risky method, quickly hit and look back down before the gorgon finishes the attack animation. The former will cause the gorgon to use poisonous attacks instead, so watch out!
+
 # **Dimensions**
 
 **1.**
@@ -425,6 +437,8 @@ Q: Add Create?
 
 A: Will not be in any of dreams packs. Dreams just isn't a fan of it (neither am I, but at least its ignorable and not as intrusive as the alex mods)
 
+Edit: It has arrived to my attention that the newer life in the village packs unfortunately do in fact have create. Dreams still likely won't add it as its already in those packs.
+
 **6.**
 
 Q: Add Aether, Betweenlands, Electrobob's Wizardry, Thaumcraft, most of the other mods that were in the first Roguelike Adventures and Dungeons
@@ -437,6 +451,35 @@ Q: Add Minecolonies?
 
 A: No. Play life in the village for that. Even if you like defending villages from dragons, you likely will still have better luck just putting ice and fire into life in the village 2 (it will still be a buggy mess)
 Also the starting craftable structures are quite overpowered for loot.
+
+
+# **Multiplayer**
+
+**1.**
+
+Q: Is there any official server?
+
+A: No, Dreams does not have an official server for RAD2.
+
+**2.**
+
+Q: How can I disable hurting other players on a LAN world?
+
+A: First of all, this is automatically enabled in Hardcore Mode. If you are NOT playing hardcore, continue reading.
+You will need cheats enabled, then use these commands:
+`/team add <Name>`
+`/team modify <Name> friendlyFire false`
+`/team join <Name> <playername>` (you may use @a instead of the player's name to have everyone currently online join your team.)
+
+**3.**
+
+Q: How can I claim chunks?
+
+A: Craft the Chunk Claim Block. It will protect the chunk it is placed in from ars spells, frost arrows, regular breaking, placing, creepers, and all other explosions. Right-Clicking on the block will let you add other players' names that you allow in your claim.
+To see chunks press `F3+G`, or `Fn+F3+G` on some laptops.
+You can only have up to 6 claims active at a time.
+
+_Note: This block is NOT a chunkloader! See the "How do I forceload chunks" question below in Other Questions._
 
 
 # **Other Questions**
@@ -455,6 +498,25 @@ A: You can only place them in one at a time. Unstack the potions first.
 
 **3.**
 
+Q: How can I move villagers (or most passive creatures)?
+
+A: There are multiple ways to move other creatures in this pack:
+1. The Chain Line from Ice and Fire can be used as a stronger lead that can carry almost anything, including villagers.
+2. The Extradimensional Eye is a single-use item that can teleport a mob to a specified location.
+3. The Ender Bow from Twilight Forest swaps you and the target's location. With Training Arrows it deals no damage but still teleports.
+4. The Enderite Pearl is a reusable mob teleporter that only costs ender pearls to use.
+5. Warp Plates can be bought in the shop, which can teleport both you and other mobs to another plate. Inside every warp plate is a shard which you can take to another warp plate to connect.
+
+**4.**
+
 Q: Can I change my specialization?
 
 A: **NO.** But you can get a second specialization by completing the prestige quest after obtaining an ender dragon egg. You do not lose the dragon egg, but can only complete the prestige once.
+
+**5.**
+
+Q: How do I forceload chunks?
+
+A: For no cheats enabled: An entity entering an undergarden portal will trigger a temporary forceload in the chunks the portal is in, both overworld and undergarden. A railway contraption that repeatedly moves a minecart back and forth through the portal will keep it constantly loaded.
+
+For cheats enabled: Much simpler, use the `/forceload` command. For example, `/forceload add ~ ~ ~ ~` will load the chunk you are standing in. Replace add with remove to stop forceloading, `remove all` to remove all your forceloaded chunks, `query` to see your loaded chunks.
