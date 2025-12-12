@@ -1,4 +1,4 @@
-Mod: [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty)
+# Difficulty added by [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-mods/majruszs-progressive-difficulty):
 
 The game gets more difficult after reaching certain milestones. Difficulty also scales with Regional Difficulty to
 keep Minecraft style.
@@ -74,13 +74,13 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 
 * experience from all sources is increased by 20%
 
-* all monsters have their health and damage increased by 15%
+* all monsters have their health and damage increased by 20%
 
-	(at night the bonus is doubled to 30%)
+	(at night the bonus is doubled to 40%)
 	
 	(works on monsters from other mods)
 
-* [Illusioner](https://minecraft.fandom.com/wiki/Illusioner) spawn naturally during the night
+* [Illusioner](https://minecraft.wiki/w/Illusioner) spawn naturally during the night
 
 * new Tank spawns naturally during the night
 
@@ -96,7 +96,7 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 
 * Creepers now take only 20% of the damage from explosions
 
-* [Jockey](https://minecraft.fandom.com/wiki/Spider_Jockey) now spawns more often
+* Spider Jockey (Skeleton riding a spider) now spawns more often
 
 	(every Spider has up to 12.5% chance* to be a Jockey)
 
@@ -128,8 +128,6 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 
 * Bleeding II is now always applied instead of Bleeding I
 
-* whenever you die from Bleeding or you are killed by a Zombie there spawns a special Zombie with your head
-
 * you receive a Angler Treasure Bag for every 15 items you fished
 
 	(instead of every 20 items)
@@ -148,9 +146,9 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 
 * experience from all sources is increased by 40% (instead of 20% chance)
 
-* all monsters have their health and damage increased by 30% (instead of 15%)
+* all monsters have their health and damage increased by 40% (instead of 20%)
 
-	(at night the bonus is doubled to 60%)
+	(at night the bonus is doubled to 80%)
 	
 	(works on monsters from other mods)
 
@@ -197,4 +195,29 @@ _*If there is an asterisk next to the feature, it means that this value is scale
 (actual values may change from time to time and not get updated on wiki)
 
 ***
-_Values updated: 07.11.2022_
+
+# Revamped Hardcore:
+
+A RAD2-custom feature. The Hardcore mode you know and love (and/or hate!) has been reworked to be more than just hard mode but with 1 life!
+
+Revamped Hardcore is intended for players who find the normal survival mode too easy. It is not recommended for a first playthrough, as it assumes the player already knows many features from the modpack.
+
+## Changes:
+### Positive:
+* You can now respawn in hardcore mode. However you cannot respawn forever. Each time you die you will lose a life. Retrieving your soul crystal at the spot you died (one of the mechanics of the Seven Curses ring) will also restore a life. You start with 9 lives and are notified how many lives you have left each time you die.
+
+
+
+* You now spawn with the Ring of Seven Curses equipped from the enigmatic legacy mod. This ring by itself has many upsides and drawbacks, and also informs the player of all the hardcore changes below in its tooltip.
+
+
+
+* The Ring of Seven Curses cannot be removed through the Unholy Stone. You will be stuck with it the whole playthrough.
+
+* You have almost no natural health regeneration. Food alone won't help you survive, you will want to bring healing items like salves and bandages with you.
+
+
+
+
+
+_Values updated: 12.11.2025_
