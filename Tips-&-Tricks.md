@@ -80,11 +80,11 @@ Curio modifiers are always beneficial.
 
 - Earplugs are a great defense earlygame only needing 2 planks and providing a small endurance boost.
 
-- Satyrs drop a wild rose on death. Standing on this flower gives you infinite absorption. Crafty players may use this to farm endurance early on without the risk of dying.
+- Crafting Healing Salves with a bowl and any 2 flowers grants endurance xp, without the risk of dying.
 
 - Mixed Fruit can be crafted with a bowl and 3 berries easily found in the wild, which is a huge step-up in hunger restoration compared to eating the berries alone.
 
-- Consider making the various new weapons from spartan weaponry and spartan shields. Need some defense? Make a saber! Need some extra reach? A Spear might be your weapon of choice. The handles and poles do require string but that can be easily obtained thanks to the next tip.
+- Consider making the various new weapons from spartan weaponry and spartan shields. Need some defense? Make a saber! Need some extra reach? A Spear might be your weapon of choice. The handles and poles do require string but that can be easily obtained thanks to the cutting board, a tip on it can be found below.
 
 - You can craft a set of flint tools and armor which is a tier in between stone and iron. Make the flint shears first, as this will allow you to craft the fiber mesh to obtain flint much easier.
 
