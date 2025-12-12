@@ -32,6 +32,8 @@ Progressive difficulty and scaling mobs with different attributes forces you to 
 
 ✔️ **Cooking**- dozens of new food and drinks with powerful bonuses;
 
+✔️ [**Revamped Hardcore**](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Difficulty-changes#revamped-hardcore) - More than just 1 life- now actually make the game harder!;
+
 ✔️ **Basic technology contraptions** - basic processing and automation;
 
 ✔️ **And a little bit of magic!**
