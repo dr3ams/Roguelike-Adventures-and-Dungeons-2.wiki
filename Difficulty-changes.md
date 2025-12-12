@@ -202,21 +202,53 @@ A RAD2-custom feature. The Hardcore mode you know and love (and/or hate!) has be
 
 Revamped Hardcore is intended for players who find the normal survival mode too easy. It is not recommended for a first playthrough, as it assumes the player already knows many features from the modpack.
 
-## Changes:
-### Positive:
+## New Changes exclusive to Hardcore:
+* The most important new feature of hardcore, you now spawn with the Ring of Seven Curses equipped from the enigmatic legacy mod. This ring by itself has many upsides and drawbacks (see _Changes from the Ring of Seven Curses_ below), and also informs the player of all the hardcore changes below in its tooltip.
+
 * You can now respawn in hardcore mode. However you cannot respawn forever. Each time you die you will lose a life. Retrieving your soul crystal at the spot you died (one of the mechanics of the Seven Curses ring) will also restore a life. You start with 9 lives and are notified how many lives you have left each time you die.
 
+* The entire Features|Mechanics quest chapter is completed from the start. You get no rewards from it. This feature is mainly to reduce the amount of quest-clicking since it is assumed the player already knows the basic mechanics of the pack in hardcore.
 
-
-* You now spawn with the Ring of Seven Curses equipped from the enigmatic legacy mod. This ring by itself has many upsides and drawbacks, and also informs the player of all the hardcore changes below in its tooltip.
-
-
+* You spawn with invulnerability for 1 minute. This was added due to one of the effects of the Ring of Seven Curses which makes most neutral mobs hostile towards the player. This invulnerability ensures the player will not die upon spawning.
 
 * The Ring of Seven Curses cannot be removed through the Unholy Stone. You will be stuck with it the whole playthrough.
 
 * You have almost no natural health regeneration. Food alone won't help you survive, you will want to bring healing items like salves and bandages with you.
 
+## Changes from the Ring of Seven Curses:
+These changes are from wearing the ring. You can get these even in non-hardcore modes by obtaining and wearing the Ring of Seven Curses.
 
+* You receive **double damage** from any source.
+
+* _most_ Neutral Creatures are aggressive towards you. Exceptions include the Gatekeeper and Bees. The Guide to Animal Companionship will make wolves neutral allowing you to still tame one.
+
+* Armor and Armor Toughness is reduced by 30%.
+
+* Monsters receive 50% less damage from your attacks. Animals still take full damage.
+
+* When on fire, you burn forever. Fire will never go away unless you extinguish yourself with water.
+
+* Every death tears your soul apart. Each time you die, you will lose 1 max heart (2 hp), up to 9 times. If you return the spot you died you can recover a floating blue soul crystal which will restore a heart back. In hardcore if you lose all 9, you will no longer be able to respawn!
+
+* You suffer from incurable insomnia. Sleeping in a bed does not pass the night. Can still set a spawn point however.
+
+* +1 Looting, Though it seems mobs drop a lot more loot than that.
+
+* +1 Fortune
+
+* Experience Gain is quadrupled.
+
+* You can get better enchantments in the enchanting table.
+
+* Some vanilla creatures gain new drops. For example Zombies can drop slimeballs, and Wither Skeletons can drop blaze powder, or even rarely netherite scrap!
+
+* Has the functionality of the Ring of Ender. In your inventory you gain a button that lets you access your ender chest.
+
+* You can craft and use unique relics like the Bloodstained Valor and the Enchanter's Pearl.
+
+* Extra Pmmo Stats from wearing the cursed ring. +50% Combat, Endurance, Light and Shadow.
+
+Overall a hardcore player should earlygame faster but more dangerous.
 
 
 
