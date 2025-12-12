@@ -209,6 +209,8 @@ Revamped Hardcore is intended for players who find the normal survival mode too 
 
 * The entire Features|Mechanics quest chapter is completed from the start. You get no rewards from it. This feature is mainly to reduce the amount of quest-clicking since it is assumed the player already knows the basic mechanics of the pack in hardcore.
 
+* Friendly fire between players is disabled. A quality of life change due to accidental hitting of other players being more deadly due to the double damage taken from the cursed ring.
+
 * You spawn with invulnerability for 1 minute. This was added due to one of the effects of the Ring of Seven Curses which makes most neutral mobs hostile towards the player. This invulnerability ensures the player will not die upon spawning.
 
 * The Ring of Seven Curses cannot be removed through the Unholy Stone. You will be stuck with it the whole playthrough.
