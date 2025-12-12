@@ -220,7 +220,7 @@ Revamped Hardcore is intended for players who find the normal survival mode too 
 ## Changes from the Ring of Seven Curses:
 These changes are from wearing the ring. You can get these even in non-hardcore modes by obtaining and wearing the Ring of Seven Curses.
 
-* You receive **double damage** from any source.
+* You receive **double damage** from any source. Note that this can make poison lethal if you happen to have less than 1 heart but more than half a heart.
 
 * _most_ Neutral Creatures are aggressive towards you. Exceptions include the Gatekeeper and Bees. The Guide to Animal Companionship will make wolves neutral allowing you to still tame one.
 
@@ -248,9 +248,9 @@ These changes are from wearing the ring. You can get these even in non-hardcore 
 
 * You can craft and use unique relics like the Bloodstained Valor and the Enchanter's Pearl.
 
-* Extra Pmmo Stats from wearing the cursed ring. +50% Combat, Endurance, Light and Shadow.
+* Extra _Project Massive Multiplayer Online_ Stats from wearing the cursed ring. +50% Combat, Endurance, Light and Shadow.
 
-Overall a hardcore player should earlygame faster but more dangerous.
+Overall a hardcore player should find the early game faster but more dangerous.
 
 
 
