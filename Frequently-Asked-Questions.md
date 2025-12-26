@@ -346,6 +346,12 @@ Q: How do I fight the gorgon? I die in one hit!
 
 A: Gorgon can only petrify you if you are looking at the gorgon. Wear a blindfold to stop the petrifying gaze, or as a more risky method, quickly hit and look back down before the gorgon finishes the attack animation. The former will cause the gorgon to use poisonous attacks instead, so watch out!
 
+**6.**
+
+Q: Shooting ghosts crashes my game! How do I stop that from happening?
+
+A: This happens when any arrow with Piercing (piercing enchantment, or archers paradox diamond arrow) hits an entity that is immune to projectile damage. This is a bug with 1.16 forge can't do anything about it other than just not using piercing vs an arrow-immune mob like ghosts.
+
 # **Dimensions**
 
 **1.**
