@@ -7,7 +7,7 @@
 
 Q: How do I Salvage Items?
 
-A: Shift-Right-Click a Smithing Table. There is also a quest that explains this in the features|mechanics tab.
+A: Shift-Right-Click a Smithing Table. There is also a quest that explains this in the features|mechanics tab, along with in the tooltip of any item you can salvage.
 
 **2.**
 
@@ -253,18 +253,15 @@ Some players have reported the default ` key not working. It can be changed by r
 
 **1.**
 
-Q: How do I levelup light?
+Q: How do I levelup karma?
 
-A: light you gain from certain mobs
-dread mobs, dragons, the wither, and bandits from atum, Twilight Forest bosses, and the shade from greek fantasy to name a few.
+A: The primary way is by defeating Bosses and breaking spawners. You can also get some by slaying mobs either of light or darkness.
+
+Mobs of light include killing villager guards, pixies, the goblin trader and crafting straw effigies.
+
+Some mobs of darkness include dread mobs, dragons, the wither, illagers, and bandits from atum, and the shade from greek fantasy to name a few.
 
 **2.**
-
-Q: How do I level shadow?
-
-A: Killing villager guards, pixies, the goblin trader and crafting straw effigies levels up shadow.
-
-**3.**
 
 Q: How can I level endurance faster?
 
@@ -272,47 +269,47 @@ A: Equip the most durable shield you are able to craft, and wear earplugs/gold a
 
 Being in the nether or in a desert also lets you earn endurance faster.
 
-**4.**
+**3.**
 
 Q: How do I level magic?
 
 A: Mine magic crystals, use tattered tomes, defeat witches. Then after level 5 you can start using ars nouveau spells. If you started with the Wizard specialization, the caster tome can be used from the start.
 
-**5.**
+**4.**
 
 Q: How do I level Alchemy?
 
 A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
 
-**6.**
+**5.**
 
 Q: How am I supposed to get obsidian if the diamond pickaxe's gathering requirement is so high?
 
 A: Use the Lead Pickaxe first, which has a much lower Gathering requirement of 25. The Lead Pickaxe can mine and obtain obsidian, though is slightly slower than the diamond pickaxe.
 
-**7.**
+**6.**
 
 Q: How do I level dragonslayer?
 
 A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 300 xp, increased when a dragon skull is in your offhand, you are using a dragon bone weapon, or using another item which boosts dragonslayer xp. Additionally the Komodo dragon gives 0.1 dragonslayer but this is more as a joke and is not a reliable way to get the xp.
 
-**8.**
+**7.**
 
 Q: What is the max level for skills?
 
 A: 200.
 
-**9.**
+**8.**
 
 Q: Why can't I use boomerang/phantasmal blade / any other melee that throws projectiles despite having the requirements?
 
 A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic.
 
-**10.**
+**9.**
 
 Q: Why does my weapon sometimes say I don't meet the requirements even thought I have the correct combat/archery requirements?
 
-A: This sometimes happens when you deal magic damage while holding a melee weapon, for example from thorns damage. It does fix itself once your magic stat is high enough.
+A: This sometimes happens when you deal damage considered by pmmo to be magic while holding a melee weapon, for example from thorns damage. It does fix itself once your magic stat is high enough.
 
 # **Ice and Fire Dragons**
 
@@ -408,6 +405,11 @@ A: Dragon Head is at the top of the ship, near the gray glass roof.
 Elytra is located at the bottom section of the ship.
 ![elytra](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/assets/89662661/94d86f7e-bd1a-41bd-92e7-b84376c07c5c)
 
+**7.**
+
+Q: I'm stuck in the mining dimension and lost my way in! How can I get out?
+
+A: In the quest book (remember you can open the quests without actually needing the book), you will see a broken heart icon called "emergency items". Here you will be able to obtain a dimensional recall potion by waiting on the screen for 15 minutes. You can use this to get back.
 
 # **Commonly Asked Mods**
 
