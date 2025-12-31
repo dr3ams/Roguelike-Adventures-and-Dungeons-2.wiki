@@ -217,6 +217,10 @@ Revamped Hardcore is intended for players who find the normal survival mode too 
 
 * You have almost no natural health regeneration. Food alone won't help you survive, you will want to bring healing items like salves and bandages with you.
 
+* You do not start with the Enigmatic Charm.
+
+* Loot chests that have not been opened by any player have a 2% chance, up to 3% depending on how far you opened the chest from, chance to turn into a mimic. This Mimic has reduced stats compared to the ones found at Artifact campsites, and start weakened for 2 seconds but are still not to be underestimated. When defeated the mimic will drop the loot that the chest originally had. In the endgame this can be beneficial as champion mimics have a chance to double the loot!
+
 ## Changes from the Ring of Seven Curses:
 These changes are from wearing the ring. You can get these even in non-hardcore modes by obtaining and wearing the Ring of Seven Curses.
 
@@ -244,14 +248,14 @@ These changes are from wearing the ring. You can get these even in non-hardcore 
 
 * Some vanilla creatures gain new drops. For example Zombies can drop slimeballs, and Wither Skeletons can drop blaze powder, or even rarely netherite scrap!
 
-* Has the functionality of the Ring of Ender. In your inventory you gain a button that lets you access your ender chest.
+* Has the functionality of the Ring of Ender. In your inventory you gain a button that lets you access your ender chest, which can also be opened with Ctrl+E.
 
 * You can craft and use unique relics like the Bloodstained Valor and the Enchanter's Pearl.
 
-* Extra _Project Massive Multiplayer Online_ Stats from wearing the cursed ring. +50% Combat, Endurance, Light and Shadow.
+* Extra _Project Massive Multiplayer Online_ Stats from wearing the cursed ring. +50% Combat, Endurance, Karma.
 
 Overall a hardcore player should find the early game faster but more dangerous.
 
 
 
-_Values updated: 12.11.2025_
+_Values updated: 12.31.2025_
