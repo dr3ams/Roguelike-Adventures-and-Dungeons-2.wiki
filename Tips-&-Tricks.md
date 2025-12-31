@@ -12,7 +12,7 @@ After Magic level 5 you can cast ars spells to gain magic xp.
 - Karma can be leveled fast by breaking monster spawners and defeating any bosses. It is used for many items relating to light or darkness.
 
 - Karma can especially be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
-Later on Dread mobs, Most Bosses except those that give Shadow, Atum, Blue Skies and Twilight Forest enemies can be fought for more karma xp.
+Later on Dread mobs, Atum, Blue Skies and Twilight Forest enemies can be fought for more karma xp.
 
 - Karma can also be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
 
@@ -162,7 +162,7 @@ Most Dungeons Gear Artifacts that deal damage
 
 - Barakoa tribes are normally hostile, but maybe you could trade if you had a disguise...
 
-- When fighting the Starlit Crusher in the Everbright dimension throwing a spear at them allows you to briefly stun the crusher and make the crusher open to attacks.
+- When fighting the Starlit Crusher in the Everbright dimension throwing a spear allows you to briefly stun the crusher and make the crusher open to attacks.
 
 - Sleeping Frostmaws leave their crystal in the open. Perhaps if you could go find a way to go unseen you could grab it...
 
@@ -170,7 +170,7 @@ Most Dungeons Gear Artifacts that deal damage
 
 - The Twilight Forest keeps track of your progress. If you can't advance in a certain biome, you may have unfinished business in another.
 
-- The Twilight Lich's Shields can only be damaged through certain magic attacks, like reflecting its oncoming ender pearl attack (but not the explosive attack). Having a hard time reflecting them? Just stand in front of the real lich with one of his clones behind! The shield can also be damaged through certain other items*  like splash healing potions and the lightning quiver.
+- The Twilight Lich's Shields can only be damaged through certain magic attacks, like reflecting the oncoming ender pearl attack (but not the explosive attack). Having a hard time reflecting the orbs? Just stand in front of the real lich with one of the clones behind! The shield can also be damaged through certain other items*  like splash healing potions and the lightning quiver.
 
 - If you think death worms are the cutest creatures to ever exist, well you're in luck! Kill those worms for a chance to get an egg and raise one as a pet!
 
@@ -200,7 +200,7 @@ Most Dungeons Gear Artifacts that deal damage
 * Base Defense:
 * +Guardians will drop guardian spikes when defeated. These blocks act as spike traps for mobs when powered, but most mobs will try to avoid the spikes. However this can be used to your advantage since the mobs will avoid the spikes even when deactivated allowing you to create zones where you can pass but enemies cannot.
 * +Obsidian Pressure Plates can only be activated by players.
-* +You can buy warp pads to be able to teleport to two places you frequently go to without spending xp. To connect 2 pads swap the shards placed inside them. Breaking a warp pad resets its connection so don't do that.
+* +You can buy warp pads to be able to teleport to two places you frequently go to without spending xp. To connect 2 pads swap the shards placed inside. Breaking a warp pad resets its connection so don't do that.
 * Mining Dimension:
 * +Crafting the Mining Dimension Teleporter will give you plenty of resources to mine from all dimensions. It is also the only place you can find Deepslate which is located at the bottom of the dimension.
 * Titles:
