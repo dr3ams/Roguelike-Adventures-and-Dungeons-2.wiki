@@ -4,22 +4,24 @@ _Got Tips & Tricks video on youtube? Message me and I'll it on this page!_
 
 ## Leveling Tips:
 
-- Breaking Monster Spawners are a great way to level up your Combat, Endurance, Gathering and Dungeoneering especially early on. Spawners are also the primary source of Spirit Orbs which can be used to craft gate pearls for farming mob drops.
+- Breaking Monster Spawners are a great way to level up your Combat, Endurance, Gathering and Karma especially early on. Spawners are also the primary source of Spirit Orbs which can be used to craft gate pearls for farming mob drops.
 
 - Magic can be leveled early on by mining Source Gem Ores, reading Tattered Tomes, throwing rocks, and dealing magic damage through scepters or potions.
 After Magic level 5 you can cast ars spells to gain magic xp.
 
-- Dungeoneering can be leveled fast by breaking monster spawners. It currently has no use, but might be planned to be the requirement for dungeon items in a future update.
+- Karma can be leveled fast by breaking monster spawners and defeating any bosses. It is used for many items relating to light or darkness.
 
-- Light can be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
-Later on Dread mobs, Most Bosses except those that give Shadow, Atum, Blue Skies and Twilight Forest enemies can be fought for more light xp.
+- Karma can especially be leveled early on by slaying Harpy and by summoning Swampjaw, which can be summoned with the Fossil Bait.
+Later on Dread mobs, Most Bosses except those that give Shadow, Atum, Blue Skies and Twilight Forest enemies can be fought for more karma xp.
 
-- Shadow can be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
+- Karma can also be leveled by slaying mobs of Light like pixies, and Barako, the sun chief, or by doing "evil" acts like slaying villagers.
 
 - Wayfaring is granted when entering new structures and can be farmed by defeating yetis in the twilight forest. Its only use is for wearing the Arctic and Yeti Armor.
 
 - Gold tools give way more xp boosts than other tools of the same type.
 For example a golden sword grants +50% combat xp while a golden pickaxe grants +50% gathering xp.
+
+- Throwing rocks at a pair of harpys will give both Magic and Karma xp, killing 2 birds with one stone.
 
 ## Familiarize yourself with the mechanics:
 
@@ -33,21 +35,19 @@ For example a golden sword grants +50% combat xp while a golden pickaxe grants +
 
 * PMMO is dumb, there are lots of ways to exploit things and they're too lazy to fix them so have fun finding them and exploiting them forever
 
-* Binding the "wall jump" key to the same as your jump key will make wall climbing much easier in a pinch.
-
 * The Elenai Dodge Key (default left alt) can be very versatile when mastered. It can be used to close the distance between you and a ranged mob, to quickly dodge attacks while you are eating, or leap over long gaps by jumping right as you press the dodge key.
 
 - You naturally take less fall damage than usual. Leveling up your Agility stat lets you take even less fall damage.
 
 - Some unique items give PMMO XP Boosts when held in off-hand
 
-- Open Project MMO's menu (default p) to see the Glossary, you can see highest unlocked items there, or enable "showLevelUpUnlocks" in the GUI Settings for messages in chat
+- Open Project MMO's menu (default Home) to see the Glossary, you can see highest unlocked items there, or enable "showLevelUpUnlocks" in the GUI Settings for messages in chat
 
 - If you fall without using your jump, you can jump midair
 
 - Do you need to place many blocks in the same direction? Tired of placing upside-down stairs? Try enabling Rotation Lock! (default k)
 
-- The "List Players" key will show you entity names on Xaero's Minimap/WorldMap
+- The "List Players" key will show you entity names on Xaero's Minimap/WorldMap, if it is enabled in the minimap settings.
 
 - Eat a variety of different food as it can grant a special nutritional bonus.
 
@@ -136,7 +136,7 @@ Chickens can be sheared to obtain feathers without killing them
 
 - Purposely taking damage to level up endurance is intended.
 
-- Being able to steal guard villager equipment with hero of the village is intended.
+- Being able to steal guard villager equipment with hero of the village is intended. You earned it (and probably don't need it anymore if you won a raid)
 
 - The player can fall for a longer distance before taking fall damage. This is added by the wall jump mod.
 
@@ -158,27 +158,27 @@ Most Dungeons Gear Artifacts that deal damage
 
 ## Dimension and Enemy Combat Tips:
 
-- Dragons are much tougher in this modpack. **Rushing them is not recommended.**
+- Dragons are much tougher in this modpack. **Rushing is not recommended.**
 
-- Barakoa tribes are normally hostile, but maybe you could trade with them if you had a disguise...
+- Barakoa tribes are normally hostile, but maybe you could trade if you had a disguise...
 
-- When fighting the Starlit Crusher in the Everbright dimension throwing a spear at them allows you to briefly stun him and make him vulnerable to attacks.
+- When fighting the Starlit Crusher in the Everbright dimension throwing a spear at them allows you to briefly stun the crusher and make the crusher open to attacks.
 
 - Sleeping Frostmaws leave their crystal in the open. Perhaps if you could go find a way to go unseen you could grab it...
 
-- The Ferrous Wroughtnaut tends to get his axe stuck in the ground when attacking. This is the perfect opportunity to strike his back, daggers and axes are most effective!
+- The Ferrous Wroughtnaut tends to get the axe stuck in the ground when attacking. This is the perfect opportunity to strike at the back, daggers and axes are most effective!
 
 - The Twilight Forest keeps track of your progress. If you can't advance in a certain biome, you may have unfinished business in another.
 
-- The Twilight Lich's Shields can only be damaged through certain magic attacks, like reflecting its oncoming ender pearl attack (but not the explosive attack). Having a hard time reflecting them? Just stand in front of the real lich with one of his clones behind him! The shield can also be damaged through certain other items*  like splash healing potions and the lightning quiver.
+- The Twilight Lich's Shields can only be damaged through certain magic attacks, like reflecting its oncoming ender pearl attack (but not the explosive attack). Having a hard time reflecting them? Just stand in front of the real lich with one of his clones behind! The shield can also be damaged through certain other items*  like splash healing potions and the lightning quiver.
 
-- If you think death worms are the cutest creatures to ever exist, well you're in luck! Kill them for a chance to get an egg and raise one as a pet!
+- If you think death worms are the cutest creatures to ever exist, well you're in luck! Kill those worms for a chance to get an egg and raise one as a pet!
 
 - There's so much sand in the Tropics... pass some through a sifter and you might find something interesting.
 
-- Minotaurs will run in place before charging at the player. Use a shield or dodge out of the way, or use this as an opportunity to defeat them before they finish charging.
+- Minotaurs will run in place before charging at the player. Use a shield or dodge out of the way, or use this as an opportunity to strike back before the charging finishes.
 
-- Use a variety of weapons when fighting Adaptable Champion mobs. They will take less damage the more you keep using the same attack against them.
+- Use a variety of weapons when fighting Adaptable Champion mobs. These champions will take less damage the more you keep using the same attack.
 
 ## Movement tips with elenai dodge + wall jump mod + second chance
 - When you fall off a block there is a brief window where you can jump in mid-air to save yourself from falling.
@@ -198,7 +198,7 @@ Most Dungeons Gear Artifacts that deal damage
 ## Extra Tips
 
 * Base Defense:
-* +Guardians will drop guardian spikes when defeated. These blocks act as spike traps for mobs when powered, but most mobs will try to avoid them. However this can be used to your advantage since they avoid the spikes even when they are deactivated allowing you to create zones where you can pass but enemies cannot.
+* +Guardians will drop guardian spikes when defeated. These blocks act as spike traps for mobs when powered, but most mobs will try to avoid the spikes. However this can be used to your advantage since the mobs will avoid the spikes even when deactivated allowing you to create zones where you can pass but enemies cannot.
 * +Obsidian Pressure Plates can only be activated by players.
 * +You can buy warp pads to be able to teleport to two places you frequently go to without spending xp. To connect 2 pads swap the shards placed inside them. Breaking a warp pad resets its connection so don't do that.
 * Mining Dimension:
