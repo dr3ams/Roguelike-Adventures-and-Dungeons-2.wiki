@@ -8,6 +8,8 @@
 
 * -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack.
 
+* -You can press L to open the quest book at any time. You do not need the quest book item.
+
 ![2025-04-10_21 15 03](https://github.com/user-attachments/assets/faa5c41e-aeeb-441f-9a64-2a9ecc67fdf9)
 _An Example of a Quest Reward.
 
@@ -23,17 +25,17 @@ _An Example of a Quest Reward.
 
 ## Part 2: Actually getting started with survival:
 
-* -While holding an item (like the quest book) in your hand, hold ` (the key above Tab on a Qwerty keyboard) while chopping down a tree to break the whole tree. Only logs and ores can be veinmined this way.
+* -While holding an item (like the quest book) in your hand, hold &6Left Shift while chopping down a tree to break the whole tree. This is called Ore Excavation. Only logs and ores can be excavated this way.
 
-* +If that key does not work, or your keyboard does not have it, you can change the Excavate keybind in the options->controls menu.
+* +If you don't like excavating on sneak, you can change the Excavate keybind in the options->controls menu.
 
-* -You can hold sneak against a wall to cling onto it. Press jump again to jump off the wall, allowing you to scale up to 3 block high walls. This will come in handy when attacked by enemies. When in a panic you can just spam space+shift against a wall and that often works too.
+* -You can hold Space against a wall to cling onto it. Release jump again to jump off the wall, allowing you to scale up to 3 block high walls. This will come in handy when attacked by enemies. When in a panic you can just spam space against a wall and that often works too.
 ![2025-04-10_21 20 01](https://github.com/user-attachments/assets/5f759e17-844c-4ab3-9602-7f718b4b0f25)
 _Wall Clinging in Action!_
 
 * -Using a crafting table craft earplugs, a cutting board, a wooden or stone pickaxe, and a wooden or stone shovel. You can use the search bar on the right of your inventory to see how to craft them. This menu is called JEI or Just Enough Items, and I will refer to it as JEI in the rest of this guide.
 
-* -Save the earplugs until you have Endurance 2 which you can then wear them for +1 armor point.
+* -Save the earplugs until you have Endurance 2 which you can then wear for +1 armor point.
 
 * -Mine stone to make stone tools and furnace. The stone tools can be crafted into a stone paxel to save inventory space.
 
@@ -43,23 +45,23 @@ _Wall Clinging in Action!_
 
 * -Obtain gravel
 
-* +Place the cutting board down then place the gravel in your offhand and the shovel in your mainhand. Stand next to the board and spam right click it. This will generate extra flint
+* +Place the cutting board down then place the gravel in your offhand and the shovel in your mainhand. Stand next to the board and spam right click it. This will generate extra flint without losing any gravel.
 ![2025-04-10_21 24 59](https://github.com/user-attachments/assets/8bab2770-02c3-4d57-8e7b-229f6cb062bb)
 _Just a few of the many things that a Cutting Board can cut!_
 
 * +Once you have at least 2 flint craft the flint shears. This will allow you to get wool and more flint easier.
 
-* +If you have extra flint you can craft flint tools and armor. You likely won't be able to use these now, but you will very soon. Check your stats on the top left to see when you can use the items.
-
 * -Using the shears cut grass (or short grass) to craft grass fibers.
 
 * -use the grass fibers to make a mesh, which can craft gravel into flint.
+
+* -With plenty of flint you can craft flint tools and armor. You likely won't be able to use these now, but you will very soon. Check your stats on the top left to see when you can use the items.
 
 * -find wool from structures or shear sheep. Get some extra wool to make a sleeping bag, which will allow you to skip the night without changing your spawn point.
 
 * -using the cutting board, place the wool in offhand and shears in mainhand to turn it into string.
 
-* -Healing Salves can be crafted from any 2 flowers and a bowl. These provide quick healing and grant you Endurance xp when crafted. You can craft these into plasters or bandages using the string you got for better healing, stopping bleeding and even more endurance xp.
+* -Healing Salves can be crafted from any 2 flowers and a bowl. These provide quick healing and grant you Endurance xp when crafted. You can craft these into plasters or bandages using the string you got for better healing, stopping bleeding and even more endurance xp. You should have enough endurance to wear the Earplugs now, especially if you have taken some damage earlier.
 
 * -Try to make a backpack as soon as possible as the extra 27 slots of storage will be very helpful. You will need 4 leather, 4 string and a wooden chest. You have string from wool and the chest from wood so all you need is 4 leather.
 
@@ -84,7 +86,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight, as well as for obtaining more through gate pearls.
 
-* -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. You can set a keybind to "Knowledge of Death" to be able to open it whenever you want without waiting for the chat message. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust or the Scribe perk, which will be helpful for disenchanting later on.
+* -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. Press ` (grave key) to open the Knowledge of Death. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust or the Scribe perk, which will be helpful for disenchanting later on.
 
 * -Even rarer you may find Essence of Undeath which is a key component to crafting decorative graves, also useful for disenchanting later on.
 
@@ -92,11 +94,11 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * +Use the wall-cling mentioned earlier to escape from basic enemies like zombies.
 
-* +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much. Note that Left Alt also toggles the pmmo skill list so you may want to rebind "Show List" to something else.
+* +When eating while running away spam the left alt button to negate the slowdown and gain brief invulnerability. Watch the blue feather meter as this shows how many times you can dodge. Wearing heavy armor prevents you from dodging as much.
 
 * +Mobs can sometimes inflict the bleeding effect on you. Bandages (either one) can remove that effect, and golden bandages and Medkits make you immune to it for a while. These can be crafted from string which you can get from wool as mentioned earlier.
 
-* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default C) to identify them from a safe distance.
+* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default Z) to identify them from a safe distance.
 
 * +Some enemies have yellow and orange sparkles around them. These are champions, much tougher variants of the normal mobs. Try to avoid fighting these foes head-on and use your wall-cling and boat trapping to your advantage to take them down. If all else fails, escaping is always a valid option.
 * Defeating these Champions can drop enchanted books and coins which can be spent in the quest book's $Coin Shop$ section.
@@ -108,7 +110,7 @@ _Show those champions who's boss with boats!_
 
 * In the shallow underground you will find coal ore, copper ore, tin ore, iron ore, and source gem ore.
 
-* -Just like with trees you can hold down ` while mining the ores to harvest the while vein at once.
+* -Just like with trees you can hold sneak while mining the ores to harvest the while vein at once.
 
 * -Iron will be the most important here, since some items made from it have no pmmo requirements to use.
 
@@ -126,7 +128,11 @@ _Show those champions who's boss with boats!_
 
 * +Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 16 though so it may take a while till you can wear it.
 
-* -The Mining Level of a tool shows what ore it can mine. For example the Tin Pickaxe has a mining level of "Diamond" which means it can mine diamond ores.
+* -The Mining Level of a tool shows what ore it can mine. For example the Tin Pickaxe has a mining level of "Diamond" which means it can mine diamond ores. Tin Pickaxe has a relatively low gathering level to use, making it a good choice for getting better ores.
+
+* -The tin pickaxe is the first pickaxe that can mine diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
+* +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
+* +8 Gold Ingots can upgrade an iron backpack to the next tier, giving you even more backpack space, and 8 Diamonds can upgrade a gold backpack for even EVEN more space!
 
 * -If you find the Tombstone Soulbound enchantment apply it to your backpack to be able to retain all its contents when you die. The backpack will be on your back slot when you respawn.
 
@@ -145,10 +151,6 @@ _Show those champions who's boss with boats!_
 * -There are 3 additional attributes related to souls and summoning called Soul Gathering, Soul Cap, and Summon Cap. These come from the dungeons gear mod and are related to the Artifact curios. You can wear up to 3 Artifacts and activate them by pressing B, N, or M. (you may want to rebind these in the options menu, as B also opens the backpack)
 
 * +Soul Gathering will give you Souls on a mob kill. These fill up a blue bar on the bottom left of your screen. Some Artifacts cost these Souls to use.
-
-* -The tin pickaxe is the first pickaxe that can mine diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
-* +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
-* +8 Gold Ingots can upgrade an iron backpack to the next tier, giving you even more backpack space, and 8 Diamonds can upgrade a gold backpack for even EVEN more space!
 
 * +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
 
@@ -421,3 +423,4 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 * +Hydralux petals can be found in the end underwater in the sulfur springs biome. They also drop saplings to allow you to grow more.
 
 * -At this point you have unlocked the potential to do anything you want. Perhaps improve your house with all the new end blocks? Or maybe have a nice well deserved rest in the tropicraft dimension.
+***
