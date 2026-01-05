@@ -528,3 +528,9 @@ Q: How do I forceload chunks?
 A: For no cheats enabled: An entity entering an undergarden portal will trigger a temporary forceload in the chunks the portal is in, both overworld and undergarden. A railway contraption that repeatedly moves a minecart back and forth through the portal will keep it constantly loaded.
 
 For cheats enabled: Much simpler, use the `/forceload` command. For example, `/forceload add ~ ~ ~ ~` will load the chunk you are standing in. Replace add with remove to stop forceloading, `remove all` to remove all your forceloaded chunks, `query` to see your loaded chunks.
+
+**6.**
+
+Q: Why haven't I seen any buddycard packs spawn in dwarf blacksmith chests anymore?
+
+A: In 1.14 this was a bug with the Platform mod. Make sure your modpack version is updated above that version. Also make sure that when updating, especially through the curseforge launcher that the Platform 1.2.0 jar file wasn't left behind. If you see two platform java files, delete the 1.2.0 version.
