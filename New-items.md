@@ -13,9 +13,19 @@ In addition, the dungeoncrawl mod has gotten a major overhaul in rad2 with new f
 
 <img width="490" height="198" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/ed2c602f-a04e-41db-b86a-707181cf2e57" />
 
-Loot in order from left to right, top to bottom:
+Loot image is outdated; more items have been added since then; will update soon. You can still read about these new items below.
 
 ### Common: Simple items that aren't that great.
+
+Modifier Remover: A book that can remove the modifier from any item. Useful for items that have no reforge material.
+
+Bracelet of Might: A bracelet with a significant attack damage boost but also a just as significant attack speed reduction. Most useful for weapons with high attack speeds like daggers.
+
+Bracelet of Bracing: A bracelet with high armor bonuses but multiplies your knockback greatly. The downside can be mitigated with the cobalt shield or similar items.
+
+Riot Shield: An aggressive shield for enforcing riots. Breaks through enemy shields and has great knockback when used as a weapon.
+
+Irresistible Cheese: Has famines odium and ambrosia. Holding it you might automatically consume food items without realizing, including itself.
 
 Affix Tome: A simple tome with a tiny amount of bonus stats can can be applied to any piece of equipment.
 
@@ -29,9 +39,15 @@ The Untouchable: A pair of outback leggings with improved dodging capabilities.
 
 Weighted Terror: A pair of flint boots with the defense of diamond and improved knockback resistance, however it is heavy and reduces your movement speed when worn.
 
+Naga Fang Dagger: This common dungeon variant has extra critical chance and damage.
+
 ### Uncommon: Not as bad as commons, often has no penalties for using and a small bonus on top.
 
-Naga Fang Dagger: This uncommon dungeon variant has extra critical chance and damage.
+Enchanted Garbage: When you disenchant this you will get one of the following enchantments: Mending, Ender Mending, Ameliorated Sharpness, Life Leech, Magical Blade, Fortune, Looting.
+
+Hammer of Wrongeousness: 3 Attack Damage with +200% Damage. Means any flat damage bonuses will be tripled with this, like Strength. A powerful weapon in the wrong hands.
+
+Support Pants: You get no bonuses wearing this, not even armor points. But pets and other players around you will be boosted with Strength 3, Speed 3, and Life Steal Aura 3. Great for summoner players or multiplayer. Drinking a healing potion also greatly heals those around you.
 
 Beetle Rage: This chestplate lets you deal more damage and gain some absorption when attacking.
 
@@ -41,19 +57,47 @@ The Scorch n' Torch: Can burn enemies and deals bonus damage to those on fire. A
 
 ### Rare: Now we're talking! These items are fairly strong
 
+Book of Potential: An enchanted book enchanted with a very high level. When you find this in loot, you will always get 3 with the same enchantments.
+
+Tiger's Gambit: An odd die with a bunch of seemingly random stats, useful for a rogue with a variety of weaponry. Defeating an ice and fire dragon too early makes this impossible to obtain until reaching the proper progression point (entering the end). This is a reference to recyclingtiger disliking when players decide to fight dragons even before entering another dimension. 
+
+Stats:
+* -0.5 Attack Speed
+* -25% Knockback Resistance
+* +20% Gravity
+* +3 Attack Damage
+* +25% Ranged Damage
+* +25% Magic Damage
+* +15% Paraglider Stamina
+* +0.5 Luck
+
+As a slicer's dice curio it also gives the chance to deal double damage, affected by Luck. Has a similar use case to the Bracelet of Might.
+
 Skullcrusher: This silver mace deals incredible damage to the undead, especially skeletons.
 
 Helm of Darkness: A helmet that makes you completely invisible when worn, and slightly improves your max health.
 
-The Signature Move: A dagger that returns to you when thrown and temporarily stops enemies in place.
+Sickle of the Battlefarmer: Great critical and cold damage, if you can meet the farming requirement.
 
 ### Epic: Stronger than rares, not much else to say really.
 
+Pacifist's Garbs: Massive +30 Max Health gain, +3 Luck and boosted healing. What's the catch? Oh just a -100% penalty to your attack damage.
+A useful chestplate for wizards and archers, and with the Ring of Bulk (see Mythic category below)
+
+Shrouded Takedown: A shortbow that zooms in your fov and grants greater damage the further you are from your target. The drops will be teleported to you on a successful takedown.
+
+Extra Corrupted Beacon: Strong Corrupted Beacon that reduces your luck greatly. Useful for obtaining the new Worthless rarity items, or for the high magic damage boost.
+
+Market Barterer: A netherite shovel with a high critical damage stat. It's not that strong, but is in the epic category due to the fact you could put the affix on something stronger. 
+Fun fact: This item, its lore and its "stats" are a reference to the similarly named team fortress 2 unlockable item for the soldier, and the lore specifically to an unfinished capture the flag custom map that tiger was going to make themed around the war between piglins and wither skeletons.
+
+The Signature Move: A dagger that returns to you when thrown and temporarily stops enemies in place.
+
 The Diminisher: A shield that reflects damage back to enemies while also applying weakness.
 
-Sickle of the Battlefarmer: Great critical and cold damage, if you can meet the farming requirement.
-
 ### Mythic: Huge upsides but huge drawbacks.
+
+Full Zatochi: A blindfold with high armor and other vanilla stats, comparable to dragonsteel. You lose out on many modded mechanics however, like paragliding and magic damage. Also it blinds you of course. Better find some sunglasses. 
 
 Sword of the Seven Curses: An odd weapon that has -666% attack damage and a bunch of curses. But remember that two negatives equal a positive, if you can lower your attack power into the negatives such as through Weakness, this weapon's damage can even rival even that of dragonsteel!
 
@@ -61,9 +105,31 @@ Serrated Edge: Deals great damage to armoured foes, though its durability runs o
 
 Ring of Bulk: A ring that multiplies your max health by 5! Sounds crazy right? Well there is a drawback, and that is that your defense points drop to 0 when it is worn. A great ring if you have good health regeneration and defensive enchantments.
 
-### Ancient: The Final and rarest tier of items. Currently only 1 ancient item exists in loot.
+### Ancient: The Final and rarest tier of items.
+Ancients can only appear when your Luck attribute is positive. Even then it is very rare.
 
-The Bonk: A Skillet with a very high critical chance, and has the unique blessed blade apex enchantment, giving it bonus magic damage.
+Glimmering Hope: Simply gives extra luck. No downsides. Due to being a bracelet its practically free luck which is why its in the ancient category.
+
+The Plague-gerizer: A snakeskin helmet that copies all the enchantments and affixes from your currently worn helmet, plus some poison enchantments. It can be useful to give to another player in multiplayer, or disenchant to double your enchantments.
+
+Axe of a billion metals: Provides a massive **60** Attack Damage, strongest weapon in the game! And its unbreakable just like the axe of a thousand metals. However it is also very slow and unwieldy to use, and requires defeating ferrous wroughtnaut to even find in loot.
+
+Mutual Demise: Okay I lied earlier. This, is the strongest weapon in the game, with Infinity attack damage! You heard that right, **INFINITY ATTACK DAMAGE.** But you may have already guessed just like with some of the other dungeon loot here, there is a catch. A big catch. While it can kill *almost* any foe in the game in one-hit, it will also instantly kill you as well. Getting to hit the foe in the first place will be difficult due to its low attack speed and the fact you are extremely suspectable to damage. And as a glass sword, you can only use this once before it breaks.
+
+Lich Pact: Once you wear this scroll, you cannot take it off (unless you remove the binding curse on it). It provides an over 6x non-ars magic damage bonus, but also drains your health and reduces your attack damage. It pairs well with the Sword of Seven Curses due to its negative attack damage.
+
+The Bonk: A Skillet with a very high critical chance and damage, and has the unique blessed blade apex enchantment, giving it bonus magic damage.
+
+### Worthless: An impossible to find tier worse than common.
+The only way to find Worthless items is by having a negative luck value. Currently this is only possible through the Extra Corrupted Beacon and the Bad Luck effect.
+
+Fluctuating Farmtool: A Wooden Hoe with randomized attributes and durability. Even if you get high rolls, it won't last very long and you won't be able to put many great enchantments on it.
+
+Earplugs: This version of the earplugs hides your name tag from other players and when equipped to a mob prevents the mob from seeing other mobs. However it gives no armor value.
+
+Worthless Tome: This tome increases the level of Pestilence's Odium on an item by 1.
+
+The Pumpkin of Gullibility: No curses, seems fine to wear...
 
 
 
