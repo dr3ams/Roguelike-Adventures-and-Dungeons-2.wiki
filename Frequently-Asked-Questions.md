@@ -322,7 +322,7 @@ A: This is not intentional and will be fixed next update. This happened due to a
 In the meantime, consider exploring other mod options. (yes it is known I don't like it when players try to rush dragons earlygame, but I promise I did NOT do this on purpose!)
 It is also still possible to gain some dragonslayer through breeding dragons.
 
-If the latest version is available for RAD2 and I forgot to update this message, updating will fix this problem.
+If the latest version available for RAD2 is higher than 1.16 and I forgot to update this message, updating will fix this problem.
 
 **11.**
 
