@@ -328,7 +328,7 @@ If the latest version available for RAD2 is higher than 1.16 and I forgot to upd
 
 Q: What is Light Yagami/Shadow the Hedgehog pmmo stats?
 
-A: These used to be the light/shadow stats. You will see this when updating from a version prior to 1.16. Since pmmo still keeps track of stats that were removed, it was suggested to rename the deprecated stats just for fun. You can't gain any more, and it is not required for anything. If something says it requires Light Yagami/Shadow the Hedgehog in multiplayer, please make sure the server you are playing on is not on an older version. If it still persists, it is a bug and you may report it in the Issues tab [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues).
+A: These used to be the light/shadow stats. You will see this when updating from a version prior to 1.16, if you had any light or shadow xp. Since pmmo still keeps track of stats that were removed, it was suggested to rename the deprecated stats just for fun. You can't gain any more, and it is not required for anything. If something says it requires Light Yagami/Shadow the Hedgehog in multiplayer, please make sure the server you are playing on is not on an older version. If it still persists, it is a bug and you may report it in the Issues tab [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues).
 
 **12.**
 
