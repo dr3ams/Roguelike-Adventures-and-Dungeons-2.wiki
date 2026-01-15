@@ -293,6 +293,8 @@ Q: How do I level dragonslayer?
 
 A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 300 xp, increased when a dragon skull is in your offhand, you are using a dragon bone weapon, or using another item which boosts dragonslayer xp. Additionally the Komodo dragon gives 0.1 dragonslayer but this is more as a joke and is not a reliable way to get the xp.
 
+Currently bugged in 1.16, see question 10.
+
 **7.**
 
 Q: What is the max level for skills?
@@ -310,6 +312,30 @@ A: Pmmo considers any projectile to be Magic or Archery even if it came from a m
 Q: Why does my weapon sometimes say I don't meet the requirements even thought I have the correct combat/archery requirements?
 
 A: This sometimes happens when you deal damage considered by pmmo to be magic while holding a melee weapon, for example from thorns damage. It does fix itself once your magic stat is high enough.
+
+**10.**
+
+Q: Why don't I get Dragonslayer from slaying dragons in 1.16?
+
+A: This is not intentional and will be fixed next update. This happened due to an error while converting light/shadow xp to karma, specifically an extra comma was accidentally added after the elder guardian entry (after the next "dungeoneering") in [xp_value_kill.json](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/pmmo/xp_value_kill.json)
+
+In the meantime, consider exploring other mod options. (yes it is known I don't like it when players try to rush dragons earlygame, but I promise I did NOT do this on purpose!)
+It is also still possible to gain some dragonslayer through breeding dragons.
+
+If the latest version is available for RAD2 and I forgot to update this message, updating will fix this problem.
+
+**11.**
+
+Q: What is Light Yagami/Shadow the Hedgehog pmmo stats?
+
+A: These used to be the light/shadow stats. You will see this when updating from a version prior to 1.16. Since pmmo still keeps track of stats that were removed, it was suggested to rename the deprecated stats just for fun. You can't gain any more, and it is not required for anything. If something says it requires Light Yagami/Shadow the Hedgehog in multiplayer, please make sure the server you are playing on is not on an older version. If it still persists, it is a bug and you may report it in the Issues tab [here](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/issues).
+
+**12.**
+
+Q: What is dungeoneering?
+
+A: Old name for the Karma stat. Pmmo sometimes still uses this name when players reach certain xp milestones.
+
 
 # **Ice and Fire Dragons**
 
