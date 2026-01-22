@@ -6,7 +6,9 @@
 
 ## Part 1: Getting started with the quest book and teams
 
-* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack.
+### Before we get started, let's try to get familiar with how the quest book works.
+
+* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack. It is not recommended to click the claim all rewards on the top right as you will likely miss some quest info.
 
 * -You can press L to open the quest book at any time. You do not need the quest book item.
 
@@ -25,7 +27,9 @@ _An Example of a Quest Reward.
 
 ## Part 2: Actually getting started with survival:
 
-* -While holding an item (like the quest book) in your hand, hold &6Left Shift while chopping down a tree to break the whole tree. This is called Ore Excavation. Only logs and ores can be excavated this way.
+### Now to actually play the game!
+
+* -While holding an item (like the quest book) in your hand, hold `Left Shift` while chopping down a tree to break the whole tree. This is called Ore Excavation. Only logs and ores can be excavated this way.
 
 * +If you don't like excavating on sneak, you can change the Excavate keybind in the options->controls menu.
 
@@ -73,7 +77,9 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 ## Part 3: First Combat and Mining:
 
-* -Time to delve in the caves and prepare for a fight! Craft a stone sword or axe, a boat, and a crude wooden shield.
+### Time to delve in the caves and prepare for a fight!
+
+* +Craft a stone sword or axe, a boat, and a crude wooden shield.
 
 * +Shields boost your combat and endurance xp and have no requirements to use. A wooden shield can be upgraded into better shields by crafting it with 4 of a material like cobblestone, copper, or tin.
 
@@ -173,7 +179,7 @@ _An example of how capsules can be useful._
 
 ## Part 4: The basics of Ars Nouveau:
 
-* Getting the Leap and Break Spells early on will help make traveling and mining much easier.
+### Getting the Leap and Break Spells early on will help make traveling and mining much easier.
 
 * +You'll need to craft some Magic Clay, and then craft those into Marvelous Clay.
 * +With 2 Marvelous Clay and some Source Gems you can craft the Novice Spell Book, which can cast Tier 1 Spells.
@@ -218,7 +224,7 @@ _An example of how capsules can be useful._
 
 ## Part 5: Extra Dimensions (Optional):
 
-* +Modded dimensions are not mandatory but give you a shortcut in progression as equipment from other dimensions have lower pmmo requirements than the overworld and have better stats.
+### Modded dimensions are not mandatory but give you a shortcut in progression as equipment from other dimensions have lower pmmo requirements than the overworld and have better stats.
 
 * +Some huts in the overworld are inhabited by the Gatekeeper. If you have the emeralds you can purchase a zeal lighter to access one of the 2 blue skies dimensions, the everbright and the everdawn. A small shed or the attic contains a portal to either dimension which you can light and enter to access the dimension.
 * +Your current tools are less effective here. You will need to craft some using materials from the dimension.
@@ -246,7 +252,21 @@ _An example of how capsules can be useful._
 * +Bandits roam the dimension at day, while undead arrive at night.
 * +Wraiths in the dimension drop ectoplasm which will let you upgrade spirit orbs (more about that later)
 
-## Part 6: Basic Enchanting
+## Part 6: Better Storage:
+
+### You've likely amassed a large amount of goodies from your explorations. Chests just won't be enough to carry all of it! Time to expand your storage!
+
+* +First, craft an Inventory Connector, and a Storage Terminal. It does need redstone comparators and glowstone to craft. Comparators can be found inside airships, which can be identified by the long ladder hanging down from it. Comparators can also be crafted from quartz. Quartz blocks can be found in the 3rd floor of dungeoncrawl dungeons, often hiding a spawner or chest behind. You can then use a cutting board to break the quartz block into quartz.
+
+* =Glowstone can be found on mystical trees covered by green banners, and on the ceiling when exploring dungeoncrawl dungeons. It is also sold by cleric villagers. In the twilight forest, it can be found by taking damage while wearing a firefly on your head, and can be found inside hollow hills and the hydra lair.
+
+* +Place the Inventory Connector and attach the storage terminal by sneaking and right-clicking on it. The Terminal will access any storage block directly adjacent or diagonal to the Inventory Connector. Craft Inventory Trims and place the trims next to the inventory connector to expand the amount of storage blocks it can reach. Like the Inventory Connector, any blocks adjacent or diagonal to the trim will be accessed by the terminal.
+
+* +Now that you have a way to easily access all your storage, now let's make larger storage containers. This can be done simply through the use of backpacks. Sneak-right clicking with a backpack will place it down and its contents will also be accessed by the connector. Since backpacks can be upgraded to have more slots than even a double chest, it is a very efficient storage method minimizing the amount of space you will need to build the storage system.
+
+## Part 7: Basic Enchanting
+
+### Enchantments will make up the majority of your power, even more now's a good time to get into it.
 
 * -With obsidian, diamonds, and a book you can craft an enchanting table and start delving into upgrading your gear with powerful enchantments. Enchantments are the primary way to get stronger in this modpack. You can only have up to 10 enchantments on an item. The enchanting table is divided into 3 stats: Eterna (green bar), Quanta (red bar), and Arcana (purple bar). 
 * +Eterna is the standard vanilla enchanting system. Placing bookshelves around the table gives you better but more expensive enchantments.
@@ -315,9 +335,11 @@ _An example of how capsules can be useful._
 * +Some enchantments work on unexpected items, like Infinity on a water bucket!
 * +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate the main drawback of having to pick them up after throwing.
 
-## Part 7: Getting better food and equipment
+## Part 8: Getting better food and equipment
 
-* -Time to get some better food. Breeding animals for meat is one good options. If you can find a biome containing mushrooms or sweet berries you can make the Saturation Suspicious stew or the Sweet Berry Pie. A red mushroom, brown mushroom, dandelion or blue orchid, and a bowl makes a Suspicious Stew with the Saturation effect. Both of these provide a massive amount of saturation keeping your health topped off. Now that you have redstone, you can craft a Nature's Compass to find a specific biome easier.
+### Time to get some better food.
+
+* +Breeding animals for meat is one good options. If you can find a biome containing mushrooms or sweet berries you can make the Saturation Suspicious stew or the Sweet Berry Pie. A red mushroom, brown mushroom, dandelion or blue orchid, and a bowl makes a Suspicious Stew with the Saturation effect. Both of these provide a massive amount of saturation keeping your health topped off. Now that you have redstone, you can craft a Nature's Compass to find a specific biome easier.
 
 * -Cordials like the Apple Cordial are great drinks for combat, giving low hunger but high saturation and a slow regeneration effect.
 
@@ -336,7 +358,9 @@ _An example of how capsules can be useful._
 
 * -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space + shift on them. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where they can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so they can't teleport around.
 
-## Part 8: The Nether
+## Part 9: The Nether
+
+### I made this title before "The Nether" became a fad from the Minecraft movie. It's not a reference to it.
 
 * -Now that you have a lot of xp, curios and gear, time to enter the nether! You will want to bring some gold blocks to be able to return back to the overworld and to avoid and barter with piglins. Making A gold helmet is a good option as it provides the same defense as an iron helmet while letting you avoid piglins. When you're ready, jump in one of the purple pools deep underground!
 
@@ -367,11 +391,11 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 
 * +The Nether Star as you may already know can be used to craft a beacon. The Beacon has an additional purpose in RAD2 through the use of Apex Enchantments.
 * +After building a 3+layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
-* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest and right click it with a totem of undying. End Crystals will appear (don't hit these!) and when they fly away you will see your enchanted books have infused into the item, 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying.
+* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest. You can optionally add an item to the left of the 4 books if you want to directly enchant that item. Then right click the top chest with a totem of undying. End Crystals will appear (don't hit these!) and when they fly away you will see your enchanted books have infused into the item, 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying. This can also be used to add normally incompatible enchantments and bypass the 10-enchantment limit.
 
 * +Store the new book in an enchantment library so the library can now store up to the book's new level.
 
-## Part 9: The End (Dimension)
+## Part 10: The End (Dimension)
 
 * -With ender pearls and blaze rods time to head to the stronghold. The stronghold has been revamped and is much bigger than usual. The stronghold library also contains plenty of bookshelves to upgrade your enchanted gear more.
 * -Save any extra eyes of ender, they have a use even once you enter the end.
@@ -424,3 +448,7 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 
 * -At this point you have unlocked the potential to do anything you want. Perhaps improve your house with all the new end blocks? Or maybe have a nice well deserved rest in the tropicraft dimension.
 ***
+
+## Part 11: Going beyond
+
+* +The storage system from part 6 is already very compact, but we can make it even larger now through the Inception upgrade. It requires a nether star, for a good reason, as it allows you to have near-infinite storage in a single block. Simply add the upgrade to one of your backpacks in your storage system, then put all the other backpacks inside it. The Inventory Connector will be able to access all the backpacks inside the backpack.
