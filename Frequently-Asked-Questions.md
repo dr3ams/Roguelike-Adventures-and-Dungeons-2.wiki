@@ -246,8 +246,7 @@ Q: Why can't I veinmine blocks?
 
 A: Only ores and logs can be veinmined in this pack.
 
-To excavate, make sure the ` (grave) key is held until after the block is fully broken, not before it.
-Some players have reported the default ` key not working. It can be changed by rebinding the "Excavate" key. Even then a very select few players still can't get it to work, we are currently searching for its cause.
+To excavate, hold Left Shift while breaking an ore or log while holding an item in your hand. This can be any item as long as its not an empty slot.
 
 # **Project MMO Stats**
 
@@ -279,7 +278,7 @@ A: Mine magic crystals, use tattered tomes, defeat witches. Then after level 5 y
 
 Q: How do I level Alchemy?
 
-A: Brew Potions in a Brewing Stand or craft certain potion ingredients.
+A: Brew Potions in a Brewing Stand or craft certain potion ingredients. Make sure the brewing stand was placed by you. If you find a naturally generating stand, break then place it back before using it.
 
 **5.**
 
@@ -291,9 +290,7 @@ A: Use the Lead Pickaxe first, which has a much lower Gathering requirement of 2
 
 Q: How do I level dragonslayer?
 
-A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 300 xp, increased when a dragon skull is in your offhand, you are using a dragon bone weapon, or using another item which boosts dragonslayer xp. Additionally the Komodo dragon gives 0.1 dragonslayer but this is more as a joke and is not a reliable way to get the xp.
-
-Currently bugged in 1.16, see question 10.
+A: Kill the Ender Dragon or one of the Ice and Fire Dragons. Each awards 300 xp (actually 60 due to pmmo jank), increased when a dragon skull is in your offhand, you are using a dragon bone weapon, or using another item which boosts dragonslayer xp. Additionally the Komodo dragon gives 0.1 dragonslayer but this is more as a joke and is not a reliable way to get the xp.
 
 **7.**
 
@@ -305,7 +302,7 @@ A: 200.
 
 Q: Why can't I use boomerang/phantasmal blade / any other melee that throws projectiles despite having the requirements?
 
-A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic.
+A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic. This should be fixed for throwable spartan weapons, which only need combat now.
 
 **9.**
 
@@ -317,12 +314,9 @@ A: This sometimes happens when you deal damage considered by pmmo to be magic wh
 
 Q: Why don't I get Dragonslayer from slaying dragons in 1.16?
 
-A: This is not intentional and will be fixed next update. This happened due to an error while converting light/shadow xp to karma, specifically an extra comma was accidentally added after the elder guardian entry (after the next "dungeoneering") in [xp_value_kill.json](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/pmmo/xp_value_kill.json)
+A: This happened due to an error while converting light/shadow xp to karma, specifically an extra comma was accidentally added after the elder guardian entry (after the next "dungeoneering") in [xp_value_kill.json](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/blob/main/config/pmmo/xp_value_kill.json)
 
-In the meantime, consider exploring other mod options. (yes it is known I don't like it when players try to rush dragons earlygame, but I promise I did NOT do this on purpose!)
-It is also still possible to gain some dragonslayer through breeding dragons.
-
-If the latest version available for RAD2 is higher than 1.16 and I forgot to update this message, updating will fix this problem.
+Updating to 1.17 or later will fix this issue.
 
 **11.**
 
@@ -437,6 +431,7 @@ Q: I'm stuck in the mining dimension and lost my way in! How can I get out?
 
 A: In the quest book (remember you can open the quests without actually needing the book), you will see a broken heart icon called "emergency items". Here you will be able to obtain a dimensional recall potion by waiting on the screen for 15 minutes. You can use this to get back.
 
+
 # **Commonly Asked Mods**
 
 **1.**
@@ -497,6 +492,13 @@ A: No, Dreams does not have an official server for RAD2.
 
 **2.**
 
+Q: Is there a server I can join then?
+
+A: You can check in #server-adverts on the dreams' modpacks discord server, or on other minecraft server websites searching "RAD2" or "Roguelike Adventures and Dungeons 2". 
+Note that RAD servers in general tend to not last very long. If none there are up to your liking, on the dreams' modpacks discord server, you may also direct message @recyclingtiger (if online with a green circle) about starting a server and I *might* play if I feel like it at the moment. Too shy and don't know what to say? Just type "RAD2 FAQ Multiplayer Question 2" and I'll know what you mean.
+
+**3.**
+
 Q: How can I disable hurting other players on a LAN world?
 
 A: First of all, this is automatically enabled in Hardcore Mode. If you are NOT playing hardcore, continue reading.
@@ -505,7 +507,7 @@ You will need cheats enabled, then use these commands:
 `/team modify <Name> friendlyFire false`
 `/team join <Name> <playername>` (you may use @a instead of the player's name to have everyone currently online join your team.)
 
-**3.**
+**4.**
 
 Q: How can I claim chunks?
 
@@ -514,6 +516,12 @@ To see chunks press `F3+G`, or `Fn+F3+G` on some laptops.
 You can only have up to 6 claims active at a time.
 
 _Note: This block is NOT a chunkloader! See the "How do I forceload chunks" question below in Other Questions._
+
+**5.**
+
+Q: Why do I (or another player on my server) crash when trying to open the money shop in the quest book?
+
+A: Make sure `online-mode` on the server is set to `true`. The crash can happen to any player on a offline-mode server, even if the affected player is using an official minecraft account. This is due to uuid checks on the player's money balance, which is not possible on offline mode servers.
 
 
 # **Other Questions**
