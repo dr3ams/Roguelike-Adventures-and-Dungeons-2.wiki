@@ -11,6 +11,30 @@ It can be crafted in the Enchanting Apparatus by looking up the Enchanter's Swor
 
 In addition, the dungeoncrawl mod has gotten a major overhaul in rad2 with new floors, enemies and loot! Very rarely in these chests you may find unique affix loot, which often revolve around a specific gimmick to become powerful.
 
+Secret rooms, identified by having an enchanting table and a red-and-black carpet, are guaranteed to have 2 of these items. Other chests have a very small chance of generating one.
+
+When a unique affix loot item is generated, it then chooses from 1 of 7 categories with the following chances when the player has 0 Luck:
+
+`Worthless: 0%`
+
+`Common: 40%`
+
+`Uncommon: 25%`
+
+`Rare: 17%`
+
+`Epic: 12%`
+
+`Mythic: 6%`
+
+`Ancient: 0%`
+
+
+These chances are modified by your Luck attribute. Worthless, Common, and Uncommon are less likely to appear with high luck, while Epic, Mythic and Ancient items are more likely to appear.
+
+Negative Luck is the only way to obtain Worthless items, while Positive Luck is the only way to get Ancient items from dungeoncrawl loot.
+
+
 <img width="490" height="198" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/ed2c602f-a04e-41db-b86a-707181cf2e57" />
 
 Loot image is outdated; more items have been added since then; will update soon. You can still read about these new items below.
