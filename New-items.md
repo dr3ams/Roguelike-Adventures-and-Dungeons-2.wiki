@@ -36,7 +36,8 @@ Negative Luck is the only way to obtain Worthless items, while Positive Luck is 
 
 
 To manually give yourself one of these items with cheats enabled, you may run the command `/loot give @s loot dungeoncrawl:chests/rad2_extra_rare_affix_item/_<rarity>_`
-_<rarity>_ can be worthless, common, uncommon, rare, epic, mythic, ancient which gives a random item from that rarity. You can also just use `dungeoncrawl:chests/rad2_extra_rare_affix_item` without the rarity to simulate opening a loot chest with a rad2 affix item, which will be affected by your luck.
+
+`_<rarity>_` can be worthless, common, uncommon, rare, epic, mythic, ancient which gives a random item from that rarity. You can also just use `dungeoncrawl:chests/rad2_extra_rare_affix_item` without the rarity to simulate opening a loot chest with a rad2 affix item, which will be affected by your luck.
 
 Note that some items will still not appear without having certain advancements, like the axe of a billion metals. See the list below for more details.
 
