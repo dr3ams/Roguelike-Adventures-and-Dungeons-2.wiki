@@ -41,10 +41,9 @@ To manually give yourself one of these items with cheats enabled, you may run th
 
 Note that some items will still not appear without having certain advancements, like the axe of a billion metals. See the list below for more details.
 
+<img width="655" height="381" alt="dungeoncrawl loot_1 17" src="https://github.com/user-attachments/assets/ddd95fb8-a24d-4e21-aaac-c2acbce01a9d" />
 
-<img width="490" height="198" alt="dungeoncrawl_loot" src="https://github.com/user-attachments/assets/ed2c602f-a04e-41db-b86a-707181cf2e57" />
-
-Loot image is outdated; more items have been added since then; will update soon. You can still read about these new items below.
+_Items shown in the image are ordered according to the list below from westmost to eastmost, each row indicates a different rarity._
 
 ### Common: Simple items that aren't that great.
 
@@ -109,6 +108,8 @@ Skullcrusher: This silver mace deals incredible damage to the undead, especially
 Helm of Darkness: A helmet that makes you completely invisible when worn, and slightly improves your max health.
 
 Sickle of the Battlefarmer: Great critical and cold damage, if you can meet the farming requirement.
+
+Golden Apple Sapling: A rare sapling whose leaves drop golden apples and enchanted golden apples! Does not drop more saplings however.
 
 ### Epic: Stronger than rares, not much else to say really.
 
