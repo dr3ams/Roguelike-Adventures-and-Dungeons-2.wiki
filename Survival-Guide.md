@@ -104,9 +104,9 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * +Mobs can sometimes inflict the bleeding effect on you. Bandages (either one) can remove that effect, and golden bandages and Medkits make you immune to it for a while. These can be crafted from string which you can get from wool as mentioned earlier.
 
-* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles around them. You can press the zoom key (default Z) to identify them from a safe distance.
+* +While running from a mob place the boat on the ground below you to trap mobs chasing you down giving you a free kill. This is especially effective vs mobs like zombies and minotaurs, but less effective against skeletons and spiders. Try to avoid fighting skeletons and spiders with orange particles. You can press the zoom key (default Z) to identify the mobs from a safe distance.
 
-* +Some enemies have yellow and orange sparkles around them. These are champions, much tougher variants of the normal mobs. Try to avoid fighting these foes head-on and use your wall-cling and boat trapping to your advantage to take them down. If all else fails, escaping is always a valid option.
+* +Some enemies emit yellow and orange sparkles. These are champions, much tougher variants of the normal mobs. Try to avoid fighting these foes head-on and use your wall-cling and boat trapping to your advantage to trivialize the fights. If all else fails, escaping is always a valid option.
 * Defeating these Champions can drop enchanted books and coins which can be spent in the quest book's $Coin Shop$ section.
 
 ![2025-04-10_22 03 47](https://github.com/user-attachments/assets/40fec0c4-c782-4d0d-a9ea-d72f8ac26212)
@@ -142,9 +142,9 @@ _Show those champions who's boss with boats!_
 
 * -If you find the Tombstone Soulbound enchantment apply it to your backpack to be able to retain all its contents when you die. The backpack will be on your back slot when you respawn.
 
-* -If you find recall or wormhole potions you can use them to teleport back home or to other players if playing in multiplayer.
+* -If you find recall or wormhole potions you can use the potions to teleport back home or to other players if playing in multiplayer.
 
-* -You may have noticed your tools and curios have additional bonuses on them. Some are obvious like +2% attack damage, others may seem more unfamiliar to you. Here are what some of them do:
+* -You may have noticed your tools and curios have additional bonuses. Some are obvious like +2% attack damage, others may seem more unfamiliar to you. Here are what some of these do:
 
 * Smite: Bonus damage to undead, pierces armor.
 
@@ -154,13 +154,13 @@ _Show those champions who's boss with boats!_
 
 * Life Steal: On a mob kill gain health back based on their health. The more health the mob has, the more health you gain.
 
-* -There are 3 additional attributes related to souls and summoning called Soul Gathering, Soul Cap, and Summon Cap. These come from the dungeons gear mod and are related to the Artifact curios. You can wear up to 3 Artifacts and activate them by pressing B, N, or M. (you may want to rebind these in the options menu, as B also opens the backpack)
+* -There are 3 additional attributes related to souls and summoning called Soul Gathering, Soul Cap, and Summon Cap. These come from the dungeons gear mod and are related to the Artifact curios. You can wear up to 3 Artifacts which can be activated by pressing the 1, 2, and 3 keys on the numpad. You may rebind these by finding the artifact slot 1-3 keybinds in the controls menu.
 
 * +Soul Gathering will give you Souls on a mob kill. These fill up a blue bar on the bottom left of your screen. Some Artifacts cost these Souls to use.
 
 * +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
 
-* +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit them with a melee attack here you can do a lot of damage.
+* +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit Swampjaw with a melee attack here you can do a lot of damage.
 
 * +When Swampjaw is defeated they will drop the mossy tooth which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. It is a body curio that halves damage taken if the damage is more than 25% of your max health, which most attacks are further in the game. If you can summon and defeat swampjaw again the bone raker is a handy hand curio with +2 attack damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it at their feet.
 
@@ -184,9 +184,14 @@ _An example of how capsules can be useful._
 * +You'll need to craft some Magic Clay, and then craft those into Marvelous Clay.
 * +With 2 Marvelous Clay and some Source Gems you can craft the Novice Spell Book, which can cast Tier 1 Spells.
 
-* +The Novice Spell Book comes with a Harm spell which is a simple damaging spell. However we want the Leap and Break Spells so we will have to craft the Glyph Press to make new Glyphs to add to the book. Use Esc to close the book.
+* +The Novice Spell Book comes with a Harm spell which is a simple damaging spell.
 
-* +While the Novice Spell book only requires 5 Magic to use, some glyphs like Break require higher magic to use in the book. Like before, to gain magic before gaining access to spells you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
+* +Create a simple projectile harm spell by clicking Projectile then Harm, then Create. You can also name the spell to remember it easier.
+* When finished, close the book using the Esc key.
+
+ However we want the Leap and Break Spells so we will have to craft the Glyph Press to make new Glyphs to add to the book.
+
+* +While the Novice Spell book doesn't require magic to use, some glyphs like Leap and Break do require higher magic to use in the book. You can cast the default harm spell to gain magic xp. You gain more when hitting mobs with the projectile. Also like before, you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
 
 * +The Glyph Press requires Arcane Stone to craft, which is simply 8 of any stone plus a Source Gem in the middle. This makes 8 Arcane Stone
 
@@ -204,23 +209,28 @@ _An example of how capsules can be useful._
 
 * +1 Magic Clay and 1 Wilden Wing (obtained from wilden stalkers) will give you the glyph. Right-click the glyph in hand to learn it for your spell book.
 
+* -Remember you need to meet the requirements to learn a spell. If you cannot learn the glyph, continue to use your harm spell until you have enough magic to use the leap glyph.
+
 * +The Break Glyph requires 1 Magic Clay and 1 Iron Pickaxe instead.
 
-* +Now that you have these 2 spells learned you will see them when opening the novice spell book.
+* +Now that you have these 2 spells learned you will see these spells when opening the novice spell book.
+* +Press C with the book in hand to re-open the spell making menu.
+* +On the eastern side of the book click 2 to make a new spell in that slot.
 * +Create the leap spell by clicking Self then Leap, then Create. You can also name the spell to remember it easier.
 * When finished, close the book.
 
+* Hold V to open a wheel that lets you switch between the 2 spells.
+
 * +With the book in hand, right clicking will now launch you in the direction you are looking at. Using this along with another item that lets you glide or block fall damage (like paragliders which can be easily crafted for found in towers) gives you an early means of flight.
 
-* +Now let's make the Break spell. Press C with the book in hand to re-open the spell making menu.
-* +On the right hand side click 2 to make a new spell in that slot.
+* +Now let's make the Break spell.
+* +Like before, press C to open the spell making menu, then click 3 on the eastern side of the book to make another new spell.
 * +Click Touch then Break, name it if you want, then Create, and close the book.
-* +You can also create a third spell with Projectile instead of Touch for long-distance mining.
+* +You can also create a fourth spell with Projectile instead of Touch for long-distance mining.
 
-* +The Break spell requires 20 magic and 30 gathering to use. Luckily now that you have the leap spell you will be able to passively gain magic xp just by traveling with the leap spell.
+* +The Break spell requires 20 magic and 30 gathering to use. Luckily now that you have the harm and leap spell you will be able to passively gain magic xp just by traveling with the leap spell and fighting with the harm spell.
 
-* +Now you have 2 very useful spells in your "Ars"enal. Break will let you instantly break any block weaker than obsidian by just clicking on it.
-* Hold V to open a wheel that lets you switch between the 2 spells.
+* +Now you have 3 very useful spells in your "Ars"enal. Break will let you instantly break any block weaker than obsidian by just clicking on it.
 
 ## Part 5: Extra Dimensions (Optional):
 
@@ -231,7 +241,7 @@ _An example of how capsules can be useful._
 * +Falsite can be used to enhance the durability of Blue Skies equipment using a tool box.
 * +These dimensions give you access to Arcs, which are like curios but go in their own unique slots.
 * +Getting all the arcs allows you to craft the Arc-Infused Sword later on, which has massive damage but needs to recharge.
-* +You cannot break blocks in a structure until the boss has been defeated there. The alchemist & summoner towers have a lot of bookshelves you can claim after defeating them.
+* +You cannot break blocks in a structure until the boss has been defeated there. The alchemist & summoner towers have a lot of bookshelves you can claim upon defeating the boss.
 * +To access the alchemist and summoner bosses you need to find 4 keys scattered throughout the tower. Hint: check the brewing stands!
 * +The food prep table can be crafted which allows you to combine any 5 foods into one bowl and get the buffs of all 5 at once. Really useful for managing your nutrients.
 
@@ -277,7 +287,7 @@ _An example of how capsules can be useful._
 * +Later on you will be able to craft better bookshelves to improve your enchantments beyond that of vanilla.
 * +Hold Alt on an enchanted item or book to see what each enchantment does, what they are incompatible with, and their rarity.
 
-* -There are also 3 books that can instead remove enchantments from your gear and convert them into enchanted books.
+* -There are also 3 books that can instead remove enchantments from your gear and convert into enchanted books.
 * These are the Tome of Scrapping, the Disenchantment Book, and the Tome of Hungering Knowledge.
 
 * +The Tome of Scrapping is crafted with an anvil and 8 books, giving you 8 Tomes. Apply this to an enchanted item to remove one of the enchantments and convert it to an enchanted book, destroying the enchanted item in the process. This is the cheapest method, useful for getting enchantments from dungeon loot where you don't mind the item getting destroyed.
@@ -290,7 +300,7 @@ _An example of how capsules can be useful._
 
 * +If you can you may want to craft an Altar of the Sea. This block will let you turn 4 less useful enchanted books into one more useful one at the cost of some of your xp.
 
-* +Enchantments with the boomerang icon (like Razor's Edge) can be applied to throwables (boomerang, javelin, throwing knife, tomahawk) from spartan weaponry. Some enchantments from other mods like Ifrit's Blessing, Snare, and Loyalty can also be applied to throwables making them surprisingly strong despite their limited enchantment choices.
+* +Enchantments with the boomerang icon (like Razor's Edge) can be applied to throwables (boomerang, javelin, throwing knife, tomahawk) from spartan weaponry. Some enchantments from other mods like Ifrit's Blessing, Snare, and Loyalty can also be applied to throwables making these enchantments surprisingly strong despite their limited enchantment choices.
 
 * -Some good earlygame modded enchantments to look out for:
 * +Reinforced: Budget version of mending. Repairs gear over time.
@@ -331,9 +341,9 @@ _An example of how capsules can be useful._
 * +Sharpness deals more damage in this modpack, Smite debuffs the undead like how bane of arthropods slows down the arthropods, and Sharpness, Smite, and Bane of Arthropods are compatible with each other. All 3 are incompatible with most modded damage enchantments however.
 * +Bane of Arthropods increases the chances of getting Monster Coins from champions that can drop it (tier 2 "elite" and beyond)
 * +Unbreaking is capped to level 1 but is still more powerful than unbreaking 3 in vanilla, especially on armor.
-* +Protection enchantments can go on anything. The enchantments help protect the item when it is thrown on the ground. This also means you can apply them to things like horse armor or non-armor wearables like a mob head.
+* +Protection enchantments can go on anything. The enchantments help protect the item when it is thrown on the ground. This also means you can apply Protection to things like horse armor or non-armor wearables like a mob head.
 * +Some enchantments work on unexpected items, like Infinity on a water bucket!
-* +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate the main drawback of having to pick them up after throwing.
+* +Loyalty works on spartan weaponry throwing weapons like the javelins, which helps negate the main drawback of having to retrieve the weapon after throwing.
 
 ## Part 8: Getting better food and equipment
 
@@ -356,7 +366,7 @@ _An example of how capsules can be useful._
 
 * -Breaking monster spawners give you a huge amount of xp in combat, endurance and gathering as well as a spirit orb. Spirit orbs can be used to craft gateways, which can give a lot of loot and xp. Monster spawners deactivate after a certain number of spawns so making a standard mob farm is not reliable in the pack. The more monster spawners you break, the better quest rewards you will receive.
 
-* -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space + shift on them. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where they can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so they can't teleport around.
+* -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space against the pillar. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where they can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so they can't teleport around.
 
 ## Part 9: The Nether
 
@@ -423,7 +433,7 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 
 * +End Shard Ore is immune to explosions and can only be mined with a netherite pickaxe or better, like the Aeternium Pickaxe. Mining it aggravates all nearby endermen to you so be ready for a fight!
 
-* +End Shards (not to be confused with the aforementioned Ender Shards) can craft End Ingots. These can upgrade netherite equipment into End Equipment which grants them special abilities.
+* +End Shards (not to be confused with the aforementioned Ender Shards) can craft End Ingots. These can upgrade netherite equipment into End Equipment. The end leggings has a particularly powerful bonus, granting +0.2 extra armor for each level of enchantment you have across all armor.
 
 * -Time to find an end city. Throwing an eye of ender will guide you towards the nearest one similar to finding a stronghold.
 
@@ -439,7 +449,7 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 
 * -Crafting the infusion pedestal will allow you to create enchantments and special items more reliably.
 * surround the infusion pedestal with 8 regular pedestals from betterend. The pedestal from Supplementaries will NOT work. Place 4 pedestals in the cardinal directions 3 blocks away from the infusion pedestal, then 4 more in diagonal directions 2 blocks away from the infusion pedestal.
-* Pressing U or right click on the pedestal in the jei menu will let you see what you can make with them.
+* Pressing U or right click on the pedestal in the jei menu will let you see what you can make utilizing end infusion.
 
 * To activate the pedestal, place the middle item last.
 
