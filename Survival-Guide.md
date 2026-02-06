@@ -90,6 +90,20 @@ _Just a few of the many things that a Cutting Board can cut!_
 * -Craft a bow if you have at least agility 3 from running around at this point, and use the paper to make wooden arrows.
 * -Alternatively when you have the combat requirements crafting a wooden boomerang from spartan weaponry can be useful for reliable medium range damage.
 
+* -You may have noticed your tools and curios have additional bonuses. Some are obvious like +2% attack damage, others may seem more unfamiliar to you. Here are what some of these do:
+
+`Smite: Bonus damage to undead, pierces armor.`
+
+`Blessed: When attacked by an undead, deal damage back`
+
+`Serendipity: Chance to get more loot from ores and mobs`
+
+`Life Steal: On a mob kill heal for a portion of the mob's max health. The more health the mob has, the more health you gain.`
+
+* -There are 3 additional attributes related to souls and summoning called Soul Gathering, Soul Cap, and Summon Cap. These come from the dungeons gear mod and are related to the Artifact curios. You can wear up to 3 Artifacts which can be activated by pressing the 1, 2, and 3 keys on the numpad. You may rebind these by finding the artifact slot 1-3 keybinds in the controls menu.
+
+* +Soul Gathering will give you Souls on a mob kill. These fill up a blue bar on the bottom left of your screen. Some Artifacts cost these Souls to use.
+
 * -Keep any rotten flesh, bones, and spider eyes for later. You will need these to summon your first boss fight, as well as for obtaining more through gate pearls.
 
 * -Grave Dust will drop from certain undead enemies. Picking up your first one unlocks levels in the Knowledge of Death, which are extra perks that buff the player. Press ` (grave key) to open the Knowledge of Death. If you find yourself dying a lot picking Jailer or Memento Mori are good picks to retain your xp or get back into the fight quicker. If you don't die that often Treasure Seeker is a good option to get more grave dust or the Scribe perk, which will be helpful for disenchanting later on.
@@ -112,51 +126,57 @@ _Just a few of the many things that a Cutting Board can cut!_
 ![2025-04-10_22 03 47](https://github.com/user-attachments/assets/40fec0c4-c782-4d0d-a9ea-d72f8ac26212)
 _Show those champions who's boss with boats!_
 
-* +Two Iron Bars lets you craft trapdoor-like blocks in your inventory crafting grid. Very handy for roguelike dungeons where iron bars are common and lets you crawl away from mobs.
-
 * In the shallow underground you will find coal ore, copper ore, tin ore, iron ore, and source gem ore.
 
 * -Just like with trees you can hold sneak while mining the ores to harvest the while vein at once.
 
-* -Iron will be the most important here, since some items made from it have no pmmo requirements to use.
+* +Make sure to use the modded materials like copper and tin to make your progression much smoother. Here's the basic rundown on how this guide will progress your equipment.
+
+Basic Pickaxe Progression: 
+`Wood -> Stone -> Flint -> Tin -> Copper -> Iron -> Lead -> Sapphire -> Diamond -> Emerald -> Netherite -> Any Upgraded Netherite (Golderite, Enderite, etc.) -> End -> Aeternium -> Etherium`
+
+Wood, Stone, Flint, Diamond, Emerald and Netherite additionally have paxels for convenience. A Paxel can be used as an axe, pickaxe and shovel.
+
+Basic Armor Progression:
+`Leather -> Flint -> Chainmail -> Tin -> Iron -> Copper -> Lead -> Diamond -> Sapphire -> Emerald -> Netherite -> Any Upgraded Netherite (Gain set bonuses for wearing 2 of the same type; Having 2 different pairs lets you have 2 bonuses at once!) -> End (end leggings has extra bonus) -> Aeternium -> Etherium`
+
+Basic Weapon Progression:
+`Wood -> Stone -> Wood Spartan Weapon -> Flint -> Stone Spartan -> Tin/Tin Spartan -> Copper/Copper Spartan -> Iron/Iron Spartan -> Lead/Lead Spartan -> Diamond/Diamond Spartan -> Emerald -> Netherite -> Any Upgraded Netherite (Works well if it matches one of the armor sets) -> End -> Etherium`
+
+Spartan Weapons are a side grade to swords of the same material, and are more or less useful depending on the types of enemies you will be fighting. For example, a flanged mace deals extra damage to undead, while a warhammer is strong against armored foes. Type `@spartanweaponry` in JEI to see all the available weapons.
+
+You may get additional gear from structures and enemies and other modded dimensions, but all of the gear above can be crafted from mining in the overworld, nether, or end. Etherium is the only "ore" exclusively found in structure loot rather than as a block.
+Consider checking the [New Items](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-items) page on this wiki to see some custom items found exclusively in this modpack.
+
+* -Iron will require unlocking the Tin Pickaxe to be able to be mined, which is at Gathering 8, and Iron equipment itself requires much higher. As stated above, you will want to acquire flint, tin, and copper gear so you're not just stuck with using stone tools until then.
+
+* -Once obtaining iron ore it still has a large variety of uses even though you cannot use iron equipment directly.
 
 * -The Iron Ring is a curio that provides +1 free defense. Curios are passive items that can be worn in special slots accessed by pressing G. It can be crafted from 4 ingots and 4 nuggets. When crafting it you'll notice you can make chain links with the same pattern. An arrow button will appear below the output which lets you swap between the two.
 
-* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6.
+* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6. While both have the same defense, chainmail boosts archery xp when worn, while chainmail increases your combat xp.
 
-* -To safely get some endurance remember you can craft more healing salves.
+* -To safely get some endurance remember you can craft more healing salves, which both give you xp directly and let you quickly heal off any damage taken faster than food. (and even more important in hardcore, where natural regeneration from food is almost none)
 
 * -With 8 iron ingots you can upgrade the backpack through crafting to add more slots. The backpack retains its contents when upgraded.
 
 * -If you still have extra leather from before you may also craft a Crafting Upgrade for the backpack to allow you to craft stuff on the go, and a leather belt for some extra armor toughness. The leather belt needs magic 2, to gain magic before gaining access to spells you can mine more Source Gem ore, open Tattered Tomes, and use unconventional attacks, like throwing rocks and dynamite at your foes or the Barbs fishing rod enchantment.
 
-* -Don't craft iron tools and armor. Copper and tin equipment can do the job well and you want to spend iron on other more useful things like an anvil to be able to use the enchanted books from champions. Iron equipment is also very common in structures and can often come enchanted.
+* +While crafting wooden trapdoors is generally cheaper, two Iron Bars lets you craft trapdoor-like blocks in your inventory crafting grid. Very handy for roguelike dungeons where iron bars are common and lets you crawl away from mobs.
+
+* -Even when you can use it, I still do not recommend crafting iron tools and armor. Copper and tin equipment can do the job well and you want to spend iron on other more useful things like an anvil to be able to use the enchanted books from champions. Iron equipment is also very common in structures and can often come enchanted.
 
 * +Copper armor is just better than iron armor in every way, granting the same defense plus some extra max health. It needs Endurance 16 though so it may take a while till you can wear it.
 
 * -The Mining Level of a tool shows what ore it can mine. For example the Tin Pickaxe has a mining level of "Diamond" which means it can mine diamond ores. Tin Pickaxe has a relatively low gathering level to use, making it a good choice for getting better ores.
 
-* -The tin pickaxe is the first pickaxe that can mine diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
+* -The tin pickaxe is the first pickaxe that can mine gold, diamonds and other higher-tier ores. You will want to get gathering 8 to be able to use it. Mining more ores will get you there.
 * +With a tin pickaxe you can mine lead. Lead is the first pickaxe that can mine obsidian, albeit very slowly. It needs a gathering level of 25.
 * +8 Gold Ingots can upgrade an iron backpack to the next tier, giving you even more backpack space, and 8 Diamonds can upgrade a gold backpack for even EVEN more space!
 
 * -If you find the Tombstone Soulbound enchantment apply it to your backpack to be able to retain all its contents when you die. The backpack will be on your back slot when you respawn.
 
 * -If you find recall or wormhole potions you can use the potions to teleport back home or to other players if playing in multiplayer.
-
-* -You may have noticed your tools and curios have additional bonuses. Some are obvious like +2% attack damage, others may seem more unfamiliar to you. Here are what some of these do:
-
-* Smite: Bonus damage to undead, pierces armor.
-
-* Blessed: When attacked by an undead, deal damage back
-
-* Serendipity: Chance to get more loot from ores and mobs
-
-* Life Steal: On a mob kill gain health back based on their health. The more health the mob has, the more health you gain.
-
-* -There are 3 additional attributes related to souls and summoning called Soul Gathering, Soul Cap, and Summon Cap. These come from the dungeons gear mod and are related to the Artifact curios. You can wear up to 3 Artifacts which can be activated by pressing the 1, 2, and 3 keys on the numpad. You may rebind these by finding the artifact slot 1-3 keybinds in the controls menu.
-
-* +Soul Gathering will give you Souls on a mob kill. These fill up a blue bar on the bottom left of your screen. Some Artifacts cost these Souls to use.
 
 * +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
 
@@ -276,7 +296,7 @@ _An example of how capsules can be useful._
 
 ## Part 7: Basic Enchanting
 
-### Enchantments will make up the majority of your power, even more now's a good time to get into it.
+### Enchantments will make up the majority of your power, even more than armor stats. now's a good time to get into it.
 
 * -With obsidian, diamonds, and a book you can craft an enchanting table and start delving into upgrading your gear with powerful enchantments. Enchantments are the primary way to get stronger in this modpack. You can only have up to 10 enchantments on an item. The enchanting table is divided into 3 stats: Eterna (green bar), Quanta (red bar), and Arcana (purple bar). 
 * +Eterna is the standard vanilla enchanting system. Placing bookshelves around the table gives you better but more expensive enchantments.
