@@ -272,13 +272,15 @@ Being in the nether or in a desert also lets you earn endurance faster.
 
 Q: How do I level magic?
 
-A: Mine magic crystals, use tattered tomes, defeat witches. Then after level 5 you can start using ars nouveau spells. If you started with the Wizard specialization, the caster tome can be used from the start.
+A: Mine magic crystals, use tattered tomes, defeat witches. You can also use a novice spellbook with harm from the start, which can then be used to unlock better glyphs. If you started with the Wizard specialization, the caster tome can be used from the start.
 
 **4.**
 
 Q: How do I level Alchemy?
 
 A: Brew Potions in a Brewing Stand or craft certain potion ingredients. Make sure the brewing stand was placed by you. If you find a naturally generating stand, break then place it back before using it.
+
+Additionally, the Alchemist boss from the blue skies dimension grants alchemy xp.
 
 **5.**
 
@@ -302,7 +304,7 @@ A: 200.
 
 Q: Why can't I use boomerang/phantasmal blade / any other melee that throws projectiles despite having the requirements?
 
-A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic. This should be fixed for throwable spartan weapons, which only need combat now.
+A: Pmmo considers any projectile to be Magic or Archery even if it came from a melee weapon. For the spartan weapons you can put them in the offhand and they will work. Otherwise you will have to level up your magic. This should be fixed for throwable spartan weapons, which only need combat now, and weapons that have a magic requirement.
 
 **9.**
 
