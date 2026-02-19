@@ -1,6 +1,6 @@
 ### recyclingtiger's minimal rng survival guide to RAD2
 * -This guide will try to avoid grinding, finding specific structures and xp farming as much as possible so while I may mention structures for easy loot I'll give alternative methods when they come up. This guide also assumes you are starting a new survival world with or without other players who are also starting out and playing cooperatively with you, aka singleplayer or a private multiplayer game with friends.
-* Due to their random spawning nature similar to that of structures Ice and Fire Dragons will also not be covered in depth in this guide.
+* Due to random spawning nature similar to that of structures Ice and Fire Dragons will also not be covered in depth in this guide.
 
 * -The guide as the name suggests is not a requirement just a suggestion. Some things can be done out of order.
 
@@ -8,7 +8,7 @@
 
 ### Before we get started, let's try to get familiar with how the quest book works.
 
-* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack. It is not recommended to click the claim all rewards on the top right as you will likely miss some quest info.
+* -When starting out, claim the rewards in the quest book for free stuff like food, coins and xp. Make sure to check the quest book often, even on vanilla (unmodded) items. Certain vanilla and modded mechanics may be changed in this modpack. It is **_not_** recommended to click the claim all rewards on the top right as you will likely miss some quest info.
 
 * -You can press L to open the quest book at any time. You do not need the quest book item.
 
@@ -19,7 +19,7 @@ _An Example of a Quest Reward.
 
 * -If playing multiplayer and prefer to complete quests together you can use the `/ftbteams party create <name>` command to create a party and `/ftbteams party invite <playername>` to invite other players to your team.
 
-* +If another player invites you to their team, type `ftbteams party join <name>` to join it.
+* +If you are invited by another player's team, type `ftbteams party join <name>` to join it.
 
 * -Also if you prefer to share pmmo xp with team members you can use the `pmmo party create` command to do so, `/pmmo party invite <playername>` to invite someone, and `pmmo party accept` to accept someone else's invitation.
 
@@ -37,13 +37,13 @@ _An Example of a Quest Reward.
 ![2025-04-10_21 20 01](https://github.com/user-attachments/assets/5f759e17-844c-4ab3-9602-7f718b4b0f25)
 _Wall Clinging in Action!_
 
-* -Using a crafting table craft earplugs, a cutting board, a wooden or stone pickaxe, and a wooden or stone shovel. You can use the search bar on the right of your inventory to see how to craft them. This menu is called JEI or Just Enough Items, and I will refer to it as JEI in the rest of this guide.
+* -Using a crafting table craft earplugs, a cutting board, a wooden or stone pickaxe, and a wooden or stone shovel. You can use the search bar on the right of your inventory to see how to craft these items. This menu is called JEI or Just Enough Items, and I will refer to it as JEI in the rest of this guide.
 
 * -Save the earplugs until you have Endurance 2 which you can then wear for +1 armor point.
 
 * -Mine stone to make stone tools and furnace. The stone tools can be crafted into a stone paxel to save inventory space.
 
-* -Harvest berry bushes and craft them into mixed fruit bowls using a bowl and 3 of any berry (can be the same or different). You may notice there is a bread icon in your inventory which shows how much nutrients you have. Don't worry about managing it at the moment, while you do get buffs for keeping it well-managed, there is no adverse effect for not doing so.
+* -Harvest berry bushes and craft the berries into mixed fruit bowls using a bowl and 3 of any berry (can be the same or different). You may notice there is a bread icon in your inventory which shows how much nutrients you have. Don't worry about managing it at the moment, while you do get buffs for keeping it well-managed, there is no adverse effect for not doing so.
 
 * -If you manage to find wheat, you can craft it into noodles, which 3 can be crafted into pasta from simple farming. These provide much more hunger restoration than bread.
 
@@ -71,7 +71,7 @@ _Just a few of the many things that a Cutting Board can cut!_
 
 * -If no cows are nearby you can also find leather from certain enemies like minotaurs, and wilden stalker wings can be crafted into leather as well. If you have enough leather and have some spare wilden wings I recommend keeping one as it will be useful later in this guide.
 
-* -If you are really scarce on leather you can also put the leather armor you started with in the offhand with the shears to turn them into 2 leather. This is a last resort though and recommended to do when you can wear other armor like flint, as you will be more vulnerable when encountering enemies.
+* -If you are really scarce on leather you can also put the leather armor you started with in the offhand with the shears to turn the armor into 2 leather. This is a last resort though and recommended to do when you can wear other armor like flint, as you will be more vulnerable when encountering enemies.
 
 * -After getting enough leather for the backpack you can craft it, wear the backpack in the back slot and press B to open it.
 
@@ -154,7 +154,7 @@ Consider checking the [New Items](https://github.com/dr3ams/Roguelike-Adventures
 
 * -The Iron Ring is a curio that provides +1 free defense. Curios are passive items that can be worn in special slots accessed by pressing G. It can be crafted from 4 ingots and 4 nuggets. When crafting it you'll notice you can make chain links with the same pattern. An arrow button will appear below the output which lets you swap between the two.
 
-* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6. While both have the same defense, chainmail boosts archery xp when worn, while chainmail increases your combat xp.
+* -Chain links can make chainmail armor. Craft either Chainmail or Flint armor for a major improvement over leather armor, which you should have recycled into leather by now. Flint requires Endurance 5 while Chainmail requires Endurance 6. While both have the same defense, flint boosts archery xp when worn, while chainmail increases your combat xp.
 
 * -To safely get some endurance remember you can craft more healing salves, which both give you xp directly and let you quickly heal off any damage taken faster than food. (and even more important in hardcore, where natural regeneration from food is almost none)
 
@@ -178,11 +178,11 @@ Consider checking the [New Items](https://github.com/dr3ams/Roguelike-Adventures
 
 * -If you find recall or wormhole potions you can use the potions to teleport back home or to other players if playing in multiplayer.
 
-* +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the swampjaw boss. Try finding a flat open area to summon it as they can fly through walls. Also craft a lot of wooden arrows as they are a flying foe.
+* +If you have at least 4 rotten flesh, 3 bones and 2 spider eyes you can craft the fossil bait to summon the Swampjaw boss. Try finding a flat open area to summon it as Swampjaw can fly through walls. Also craft a lot of wooden arrows as Swampjaw is a flying foe.
 
 * +Swampjaw will fly around and drop explosives on you. After dropping 3 it will swoop down and try to hit you like a phantom. If you can hit Swampjaw with a melee attack here you can do a lot of damage.
 
-* +When Swampjaw is defeated they will drop the mossy tooth which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. It is a body curio that halves damage taken if the damage is more than 25% of your max health, which most attacks are further in the game. If you can summon and defeat swampjaw again the bone raker is a handy hand curio with +2 attack damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it at their feet.
+* +Swampjaw will drop the mossy tooth when defeated which can make the caged heart, bone raker, or depth star. The caged heart while requiring a whopping 20 endurance will be very handy throughout the game. It is a body curio that halves damage taken if the damage is more than 25% of your max health, which most attacks are further in the game. If you can summon and defeat swampjaw again the bone raker is a handy hand curio with +2 attack damage. Depth star is also useful as when you hold right click lets you summon an explosion which can launch enemies in the air if you aim it near the mob's feet.
 
 * +If you got an ender pearl, use it to craft a Capsule! This will allow you to carry your important storage and workstations with you.
 A basic 3x3 one can be crafted with tin, copper, or iron, as well as a stone button, ender pearl and an extra iron ingot.
@@ -259,7 +259,7 @@ _An example of how capsules can be useful._
 * +Some huts in the overworld are inhabited by the Gatekeeper. If you have the emeralds you can purchase a zeal lighter to access one of the 2 blue skies dimensions, the everbright and the everdawn. A small shed or the attic contains a portal to either dimension which you can light and enter to access the dimension.
 * +Your current tools are less effective here. You will need to craft some using materials from the dimension.
 * +Falsite can be used to enhance the durability of Blue Skies equipment using a tool box.
-* +These dimensions give you access to Arcs, which are like curios but go in their own unique slots.
+* +These dimensions give you access to Arcs, which are like curios but go in the arc slots. This can be found on a tab on the eastern side of your inventory.
 * +Getting all the arcs allows you to craft the Arc-Infused Sword later on, which has massive damage but needs to recharge.
 * +You cannot break blocks in a structure until the boss has been defeated there. The alchemist & summoner towers have a lot of bookshelves you can claim upon defeating the boss.
 * +To access the alchemist and summoner bosses you need to find 4 keys scattered throughout the tower. Hint: check the brewing stands!
@@ -305,7 +305,7 @@ _An example of how capsules can be useful._
 * +Rectification makes quanta favor its positive bonuses more. Amethyst Blocks can add rectification.
 
 * +Later on you will be able to craft better bookshelves to improve your enchantments beyond that of vanilla.
-* +Hold Alt on an enchanted item or book to see what each enchantment does, what they are incompatible with, and their rarity.
+* +Hold Alt on an enchanted item or book to see what each enchantment does, what the enchantment is incompatible with, and the rarity.
 
 * -There are also 3 books that can instead remove enchantments from your gear and convert into enchanted books.
 * These are the Tome of Scrapping, the Disenchantment Book, and the Tome of Hungering Knowledge.
@@ -320,7 +320,7 @@ _An example of how capsules can be useful._
 
 * +If you can you may want to craft an Altar of the Sea. This block will let you turn 4 less useful enchanted books into one more useful one at the cost of some of your xp.
 
-* +Enchantments with the boomerang icon (like Razor's Edge) can be applied to throwables (boomerang, javelin, throwing knife, tomahawk) from spartan weaponry. Some enchantments from other mods like Ifrit's Blessing, Snare, and Loyalty can also be applied to throwables making these enchantments surprisingly strong despite their limited enchantment choices.
+* +Enchantments with the boomerang icon (like Razor's Edge) can be applied to throwables (boomerang, javelin, throwing knife, tomahawk) from spartan weaponry. Some enchantments from other mods like Ifrit's Blessing, Snare, and Loyalty can also be applied to throwables making these enchantments surprisingly strong despite the weapon's limited enchantment choices.
 
 * -Some good earlygame modded enchantments to look out for:
 * +Reinforced: Budget version of mending. Repairs gear over time.
@@ -331,14 +331,14 @@ _An example of how capsules can be useful._
 * +Focus Impact: Extra damage the slower your weapon is. Great on hammers and axes.
 * +Leeching: Heals you when you defeat a mob.
 * +Freezing: Slows down enemies. Incompatible with Fire Aspect but works just fine on weapons with innate fire abilities.
-* +Snare: Like freezing but for throwing weapons like the ones from spartan weaponry. Good for stopping foes in their tracks before they can get to you.
+* +Snare: Like freezing but for throwing weapons like the ones from spartan weaponry. Good for stopping foes at range.
 * +Tombstone Soulbound: As mentioned earlier, the item will stay in your inventory when you die. Very good on backpacks, armor and other important items.
 * +Mobile: Lets you move faster while blocking with a shield or charging a bow.
 * +Mana Boost and Mana Regen: Lets you use the spell book more often.
 
 * -Modded treasure enchantments to look for. These are much rarer and can be usually found on equipment in dungeons.
 * +Safeguard: While incompatible with protection, it allows you to completely block a single hit, which can save your life from a champion or a lethal fall. Safeguard gains 1 block per level and recharges over time.
-* +Ameliorated enchantments are better versions of their regular counterparts and are compatible with more enchantments.
+* +Ameliorated enchantments are better versions of the regular counterparts and are compatible with more enchantments.
 * +Ender's Marksmen: Shoot a mob with your bow or crossbow, get the arrow back and repairs the bow! Unlike infinity it works with all types of arrows. Allows arrow duplication if you can hit multiple targets at once with other enchantments.
 * +Ender Mending: Like mending but only for tools. Excess experience is stored in the tool/weapon which keeps it repaired.
 * +Life Mending: A curse that converts your natural healing into durability. Good if you have other sources of healing and are in need of xp.
@@ -351,7 +351,7 @@ _An example of how capsules can be useful._
 * +Exploding Shot: Great area of effect damage for bows and crossbows.
 * +Gunner: Lets bows charge up faster.
 
-* -Some modded enchantments to watch out for. While they are still useful they can fool a player unfamiliar with how they work:
+* -Some modded enchantments to watch out for. While still useful these enchantments can fool a player unfamiliar with the enchantment's mechanics:
 * +Pestilence's Odium: Equipment with this item hurt animals over time. Avoid being near animal farms with this on, or you may find your livestock slowly wither away...
 * +Ares Grace: The description makes it tempting at first but what the description doesn't say is that it costs a lot of your weapon's durability. Can be useful on a secondary cheap weapon for the extra armor piercing
 * +Ifrit's Judgement: Curse that sets you on fire for hitting a mob more than 4 times. If you defeat a mob in less than 4 hits Sneak-clicking a chest inserts fire-related items into it like fireworks, magma cream and obsidian.
@@ -386,7 +386,7 @@ _An example of how capsules can be useful._
 
 * -Breaking monster spawners give you a huge amount of xp in combat, endurance and gathering as well as a spirit orb. Spirit orbs can be used to craft gateways, which can give a lot of loot and xp. Monster spawners deactivate after a certain number of spawns so making a standard mob farm is not reliable in the pack. The more monster spawners you break, the better quest rewards you will receive.
 
-* -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space against the pillar. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where they can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so they can't teleport around.
+* -Since gateways generally only spawn one specific mob type an easy way to beat gateways that spawn melee mobs earlygame is to build a 3-block tall pillar surrounded by 4 boats. Remember you can climb up 3 block pillars by spamming space against the pillar. Craft a dagger for its 4x damage bonus on a back attack. Open up the gateway next to the boats (Not on the pillar) and then jump onto the pillar. Let the mobs come to you and get stuck in the boats where the mobs can't turn around giving you an opportunity to land backstabs with the dagger. When all are defeated jump back on the pillar and repeat for all 5 waves. When activating an enderman gateway it is recommended to build a platform in the middle of the ocean so the endermen can't teleport around.
 
 ## Part 9: The Nether
 
@@ -421,14 +421,13 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 
 * +The Nether Star as you may already know can be used to craft a beacon. The Beacon has an additional purpose in RAD2 through the use of Apex Enchantments.
 * +After building a 3+layer pyramid place 5 chests around the beacon. You can now upgrade your enchantments past their usual max level and unlock even more powerful enchantments than before.
-* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest. You can optionally add an item to the left of the 4 books if you want to directly enchant that item. Then right click the top chest with a totem of undying. End Crystals will appear (don't hit these!) and when they fly away you will see your enchanted books have infused into the item, 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying. This can also be used to add normally incompatible enchantments and bypass the 10-enchantment limit.
+* +To upgrade an enchantment place 4 of the same enchanted book (unstacked) in the top chest. You can optionally add an item to the left of the 4 books if you want to directly enchant that item. Then right click the top chest with a totem of undying. End Crystals will appear (don't hit these!) and when the crystals fly away you will see your enchanted books have infused into the item, 1 level higher than before. You can also place 16 of the same book to get an enchanted book 2 levels higher than before, saving a totem of undying. This can also be used to add normally incompatible enchantments and bypass the 10-enchantment limit.
 
 * +Store the new book in an enchantment library so the library can now store up to the book's new level.
 
 ## Part 10: The End (Dimension)
 
 * -With ender pearls and blaze rods time to head to the stronghold. The stronghold has been revamped and is much bigger than usual. The stronghold library also contains plenty of bookshelves to upgrade your enchanted gear more.
-* -Save any extra eyes of ender, they have a use even once you enter the end.
 
 * -Arriving to the end will also activate expert mode if you haven't defeated the wither yet.
 
@@ -474,7 +473,7 @@ Another way to find blaze rods is by looking for obsidian pillars sticking out o
 * To activate the pedestal, place the middle item last.
 
 * -The main thing you can make with the pedestal is the Ancient Tomes. These let you upgrade an enchantment 1 level above the max, for a lot cheaper than apex enchanting. It also gives you a reliable way to get treasure enchantments like Mending and Infinity without relying on randomness. To make it you will need an enchanted hydralux petal.
-* +Hydralux petals can be found in the end underwater in the sulfur springs biome. They also drop saplings to allow you to grow more.
+* +Hydralux petals can be found in the end underwater in the sulfur springs biome. The petals also drop saplings to allow you to grow more.
 
 * -At this point you have unlocked the potential to do anything you want. Perhaps improve your house with all the new end blocks? Or maybe have a nice well deserved rest in the tropicraft dimension.
 ***
