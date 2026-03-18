@@ -10,7 +10,7 @@ Mod: [Majrusz's Progressive Difficulty](https://www.curseforge.com/minecraft/mc-
 The game gets more difficult after reaching certain milestones. Difficulty also scales with Regional Difficulty to
 keep Minecraft style.
 - **Normal Mode** starts at the beginning of the game.
-- **Expert Mode** starts when the first player enters the Nether. (or enters any dimension from other mods)
+- **Expert Mode** starts when the first player defeats the Wither or enters the End.
 - **Master Mode** starts when you defeat the Ender Dragon.
 
 * [Normal Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
@@ -29,30 +29,17 @@ Champions is a mod that adds elite mobs of different rarities, with enhanced sta
 Champion mobs are defined by their ranks. Every time a valid mob is spawned into the world, it's assigned a rank. Most mobs will be common and exhibit no special characteristics. Some mobs will spawn as champions. Players can recognize them by the special colored particles they emit as well as the special health bar that appears on your screen when you look at them. Champions have ranks which are randomly assigned with higher ranks being progressively rarer. With each rank, champions gain stronger stats, more abilities, and more loot to drop.
 
 Champions get the following buffs per tier:
-1: +50% Health and Damage
-2: +200% Health and Damage
-3: +400% Health and Damage
-4: +800% Health and Damage
-5: +1600% Health and Damage
-6: +3200% Health and Damage
+1: +40% Health, +80% Damage
+2: +80% Health, +160% Damage
+3: +160% Health, +320% Damage
+4: +320% Health, +640% Damage
+5: +640% Health, +1280% Damage
+6: +1280% Health, +2560% Damage
 
 ## Progressive Bosses
 Mod: [Progressive Bosses](https://www.curseforge.com/minecraft/mc-mods/progressive-bosses)
 
 Makes Wither and Ender Dragon harder each time a new one is fought. Also makes the Elder Guardian's fight harder.
-
-## Difficult Raids (MC 1.18.2+)
-Mod: [Difficult Raids](https://www.curseforge.com/minecraft/mc-mods/difficult-raids)
-
-This mod adds 4 new tiers of raid difficulty!
-
-**Hero** - Harder than vanilla Raids, you will find yourself fighting the same Raiders, but with upgraded gear. On later waves, you may catch a glimpse of some new friends joining the fight!
-
-**Legend** - The Illagers know you mean business. And so, they will properly introduce you to their new friends. Be prepared to face an onslaught of new, powerful Raiders!
-
-**Master** - It's you versus them. They're not holding back anymore, and you want the pinnacle challenge. The Illagers attack with the full force of their army. This is the true test!
-
-**Grandmaster** -The ultimate test of strength. The Illagers are equipped with the most powerful gear possible, and their skills have been tuned to their maximum potential. How long will you survive?
 
 # Gameplay related mechanics
 ## New nether portals
