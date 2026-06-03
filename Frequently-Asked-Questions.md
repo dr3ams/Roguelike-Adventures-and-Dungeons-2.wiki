@@ -497,7 +497,7 @@ A: No, Dreams does not have an official server for RAD2.
 Q: Is there a server I can join then?
 
 A: You can check in #server-adverts on the dreams' modpacks discord server, or on other minecraft server websites searching "RAD2" or "Roguelike Adventures and Dungeons 2". 
-Note that RAD servers in general tend to not last very long. If none there are up to your liking, on the dreams' modpacks discord server, you may also direct message @recyclingtiger (if online with a green circle) about starting a server and I *might* play if I feel like it at the moment. Too shy and don't know what to say? Just type "RAD2 FAQ Multiplayer Question 2" and I'll know what you mean.
+Note that RAD servers in general tend to not last very long. If none there are up to your liking, on the dreams' modpacks discord server, you may also ping @recyclingtiger (if online with a green circle) in the rad2 channel about starting a server and I *might* play if I feel like it at the moment. Too shy and don't know what to say? Just type "RAD2 FAQ Multiplayer Question 2" and I'll know what you mean.
 
 **3.**
 
