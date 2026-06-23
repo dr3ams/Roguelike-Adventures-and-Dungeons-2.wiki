@@ -115,6 +115,14 @@ Q: I noticed you can apply Protection on every item, what does that do?
 
 A: Protection on any item makes it take longer to despawn. This is part of the vanilla changes made by Unique Enchantments.
 
+**13.**
+
+Q: Why does my armor show negative durability in the tooltip?
+
+A: There is a script that makes all armor have triple durability, however on servers there is an issue where client side stuff (crafttweaker durability & attribute changes, pmmo custom skill colors, ftb quest book not opening, etc.) don't work unless loaded in singleplayer first.
+
+To fix this, simply open a singleplayer world, exit the world, then rejoin the server.
+
 
 # **Best Best Best**
 
