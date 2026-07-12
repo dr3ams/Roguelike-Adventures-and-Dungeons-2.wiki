@@ -81,7 +81,8 @@ Level 5 "Master" Tier
 
 
 # Guard Villagers
-![image](https://user-images.githubusercontent.com/7347489/201528893-c3d1f00e-c3f3-4c97-86c9-f69ad857da8a.png)
+
+![image](https://github.com/user-attachments/assets/c269c758-cfbf-4563-a6ed-50906861a98d)
 
 mod: [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers)
 
