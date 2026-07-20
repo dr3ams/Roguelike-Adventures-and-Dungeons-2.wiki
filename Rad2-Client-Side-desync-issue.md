@@ -47,6 +47,10 @@ Spelunker/Cave Crawler Armor: Summons a squeaky bat that.. doesn't really do muc
 
 Bandage: Removes Bleeding
 
+Medkit: Removes Bleeding and 2 Minutes of Bleed Immunity
+
+Enchanted Medkit: Removes Bleeding, 2 Minutes of Bleed Immunity and 1 Minute Absorption
+
 Crystallite Armor: Full set gives regeneration 1, Boots gives speed 1, Chestplate gives haste 1.
 
 Dread Knight Sword: 10 Attack Damage (-7)
