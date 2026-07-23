@@ -225,6 +225,8 @@ If you attack without a standard critical hit your damage will be completely res
 
 While Inactive: Combo Star will be paused and will not increase or get reset. You will not have the critical damage boost/penalty but you will keep the charge speed and attack speed bonuses.
 
+(rad2 1.18+) Combo Star scales 4x faster than usual.
+
 
 ### Endest Reap: 
 When you defeat one of the following mobs you get "points" stored in the weapon. You cannot get more "points" than your current xp level. Each point grants a small amount extra magic damage.
@@ -260,13 +262,23 @@ Arachnarch: 5
 
 
 ### Ender's Marksmen:
+
+Max Level Reduced 5 -> 1
+
 When you hit a target with the arrow you get the arrow back and some durability. Basically mending + endless quiver if you can consistently hit your targets. If you can manage to hit multiple targets through piercing/multishot the arrow(s) will be duplicated.
+
+As endless quiver cannot be applied to crossbows, this enchantment becomes very useful as a substitute on crossbows.
 
 
 ### Resonance:
 
 Sneak-click with the pickaxe and a barely visible trail of particles will appear and travel towards a nearby ore. The ore itself will also play a sound.
 It may be useful to turn on subtitles to get a better indicator of the sound and therefore the ore's location.
+
+The range has been increased to help compete with and act as an early game version of ars nouveau's scrying ability.
+
+(Rad2 1.18+) Max Level increased 4 -> 5
+
 
 ### Treasurer's Eyes:
 
@@ -277,3 +289,191 @@ When used alongside Resonance the ores found by it will glow, giving an even bet
 ### War's Odium:
 
 Defeating a non-player, non ageable mob spawns a copy of that mob with increased health. The chance to respawn a mob increases the more hits it took to defeat the mob.
+
+
+### Ecological:
+
+Max Level increased 3 -> 4
+
+Standing next to leaves or logs repairs your equipment with this enchantment. This enchantment's repair rate has been increased in this modpack, and an extra level to give more longevity into the midgame.
+
+
+### Ifrit's Blessing:
+
+Can be applied to more items
+Boomerangs, Scepters, Spears, you name it. Ifrit's Blessing deals more damage to burning enemies and/or if you are burning, making it a useful enchantment for any weapon with fire properties.
+
+
+### Snare:
+
+Can be applied to most throwables
+This enchantment causes mobs to stop in place for a few seconds after being hit by a throwable weapon. Usually this is only for tridents, but its functionality has been extended to work on the throwable weapons from spartan weaponry, and the spears from blue skies as well.
+
+
+### Deep Wounds:
+
+Can be applied to more items
+When attacking an enemy without a chestplate, the enemy will receive a bleeding effect that bypasses all resistances.
+
+
+### Phoenix's Blessing:
+
+Can be applied to Netherite Totems of Undying
+The effects of Phoenix's Blessing will only activate if the totem is in your offhand, not a curio slot.
+
+
+### Spartan Weapon:
+Not to be confused with the mod of similar name, this enchantment lets you deal magic damage with a shield in the offhand. This enchantment has been toned down in this modpack, but is still a strong enchantment.
+
+
+### Ameliorated Bane of Arthropods
+Deals 3 more damage to arthropods per level, and applies 2 seconds of slowness, +0.75 seconds for each level.
+
+Ameliorated Bane of Arthropods also adds a second 20% chance to get monster coins from any tier 2+ champions. This is in addition to the regular monster coin drop, so there is a chance you can get 2 monster coins (or 4 in expert/master mode)
+
+
+## Upcoming Rad2 1.18
+
+### Ameliorated Smite:
+
+Compatible with vanilla sharpness, 3 damage to undead per level
+
+
+### Ameliorated Bane of Arthropods:
+
+Max Level increased 5 -> 8
+
+Compatible with vanilla sharpness, Increased damage to arthropods per level 3 -> 4
+
+
+### Fury:
+
+Increases Attack speed by around 25% and has a 1/10000 chance per level to disarm an enemy on hit.
+
+Applies to any axe including the battleaxe and axe of executioner
+
+Originally this enchantment was disabled due to mobs spawning with any weapon. However it has been brought back but with its bonuses greatly toned down in favor of making battleaxes more useful, a spartan weapon that was otherwise lacking.
+The main appeal of this enchantment is the attack speed boost. The disarming can be seen more as a lucky nice bonus, but not something that is reliably useful.
+
+Due to these nerfs it is no longer a treasure enchantment, allowing players to make use of enchanting battleaxes earlier in the game.
+
+
+### Ares Grace:
+
+Durability loss is 25% less harsh.
+
+
+## Other Enchantment Rebalances
+
+### Unbreaking:
+
+Max Level decreased 3 -> 1
+
+Due to a bug with unique enchantments unbreaking actually got worse at higher levels. However it is still stronger than unbreaking in vanilla, especially on armor.
+
+### Smite:
+
+Applies weakness to undead.
+
+
+### Bane of Arthropods:
+
+Max Level increased 5 -> 8
+
+Bane of Arthropods also adds a second 20% chance to get monster coins from any tier 2+ champions. This is in addition to the regular monster coin drop, so there is a chance you can get 2 monster coins (or 4 in expert/master mode)
+
+
+### Illager's Bane / Bane of Illagers:
+
+Max Level increased 5 -> 8
+
+Both are nearly identical enchantments which increase damage against illager enemies. Both can be applied on the same weapon for incredibly high damage.
+Applies weakness to illagers.
+
+
+### Thorns
+
+Max Level increased 3 -> 7
+
+Each level of thorns gives a 15% chance to deal damage back to attackers. Level 7 allows the chance to go to 105% for a guaranteed thorns activation.
+
+
+### Razor's Edge
+
+Max Level increased 5 -> 20, Minimum Level 3
+
+Throwable weapons lack as many damage enchantments as other weapons, so the level of razor's edge was increased instead. Each level adds +0.5 damage to the weapon, so at level 20 a throwable will deal 10 more damage.
+
+
+### Backstabbing
+
+Max Level increased 3 -> 8
+
+As a knife-only enchantment this one was quite lacking. This enchantment lets a knife deal more damage when attacking from the "back" (dependent on enemy head rotation). Increasing the level allows it to compete better with the spartan weaponry daggers which also got an increase to backstab damage.
+
+
+### Hunting
+
+Max Level increased 3 -> 8
+
+Has 2 variations, one for swords and one for bows.
+
+Both increase the damage you deal to any animals, including dragons from ice and fire.
+The sword variation increases damage way more than the bow variant, sword hunting alone lets you deal damage in the hundreds to dragons if you can get that close in the first place.
+
+A level 7 book for both variations can be crafted using Wild Roses. A Wild Rose can be crafted from a rose, which can be found in the rose fields biome or from slaying satyrs.
+
+
+### Fuse Shot
+
+Max Level increased 3 -> 5
+
+At level 1, every 5th arrow causes an explosion that does not damage terrain. Each level makes the explosions happen 1 arrow more frequently, at level 5 every arrow explodes.
+
+
+### Ricochet
+
+Max Level increased 3 -> 5
+
+Crossbow enchantment only. The arrow on hitting an enemy has a 20% chance per level to bounce towards another enemy. Level 5 guarantees this will happen.
+
+
+### Potion Barrier
+
+Max Level increased 3 -> 5
+
+Drinking a healing potion (instant health I or II) gives you Resistance 4 for 5 seconds, +2 seconds for each level afterwards. Maxed gives 13 seconds.
+
+
+### Health Synergy
+
+Max Level increased 3 -> 30, Minimum Level 3
+
+Using an artifact heals you for 0.1 health per level. That is 0.05 of a heart. Artifacts are activated with your numpad keys.
+
+The high levels of this enchantment can be useful with the end leggings which give +0.2 armor per enchantment you have across all armor.
+
+
+### Double Jump
+
+Max Level increased 3 -> 5
+
+Gives you an extra jump with each level. Stacks with Cloud in a Bottle curio, which will activate first, and the Featherite Armor set bonus.
+
+
+## Upcoming Rad2 1.18
+
+### Backstabbing
+
+Max Level increased 8 -> 20
+
+A further damage increase to even better compete with the spartan weaponry daggers, as well as the improved naga fang dagger which now has 10x backstab damage.
+
+
+### Payback
+
+Max Level increased 4 -> 40, Minimum Level 5
+
+Spartan Shields only. Blocking damage stores 50% of the blocked damage in the shield, which makes your next shield bash deal that much more damage.
+
+This is capped at 2 max stored damage per level. Increasing the level to 40 allows the player to store up to 80 damage which can deal a sizeable dent to even the strongest of champions.
