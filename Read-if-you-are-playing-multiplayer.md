@@ -85,14 +85,24 @@ Enderite Pearl: Left Click to select mob, Right click with ender pearl in invent
 Soulfire Wand: +150% Damage
 Twilight Scepter and Lifedrain Scepter: +100% Damage
 
+Netherite Bow and upgrades, Netherite Crossbow and upgrades, Netherite Shield and upgrades have x3 durability.
+
+### Upcoming in modpack version 1.18
+
 Leather Horse Armor: +7 Armor, +40% Speed
+
 Iron Horse Armor: +15 Armor, +30% Speed, +30% Jump
+
 Golden Horse Armor: +11 Armor, +16 Max Hp, +20% Speed, +55% Jump
+
 Diamond Horse Armor: +20 Armor, +12 Toughness, +50% Speed, +40% Jump
+
 Netherite Horse Armor: +20 Armor, +20 Toughness, +30 Max Hp, +80% Speed, +80% Knockback Resistance, +50% Jump.
 
-Prismarite Horse Armor: Same stats as Netherite Horse Armor with +175% Swim Speed
-Phanterite Horse Armor: Same stats as Netherite Horse Armor with -60% Gravity
-Corrupterite Horse Armor: +20 Armor, +20 Toughness, -10% Max Hp, +140% Speed, +140% Jump, +80% Knockback Resistance, +70% Gravity
 
-Netherite Bow and upgrades, Netherite Crossbow and upgrades, Netherite Shield and upgrades have x3 durability.
+
+Prismarite Horse Armor: Same stats as Netherite Horse Armor with +175% Swim Speed
+
+Phanterite Horse Armor: Same stats as Netherite Horse Armor with -60% Gravity
+
+Corrupterite Horse Armor: +20 Armor, +20 Toughness, -10% Max Hp, +140% Speed, +140% Jump, +80% Knockback Resistance, +70% Gravity
