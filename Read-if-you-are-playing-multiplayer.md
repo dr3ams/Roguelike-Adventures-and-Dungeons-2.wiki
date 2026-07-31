@@ -1,11 +1,27 @@
-Client side desync issue
+# Client side desync issue
 
 All of these changes work on servers but are not shown to clients due to a bug.
 This page is to track all changes affected by this bug.
 
 This can sometimes be fixed by logging onto a singleplayer world first.
 
+## Other effects only (no attributes):
+
 Pmmo: Custom Skill colors (light purple magic, gray karma, tan dragonslayer)
+
+Spelunker/Cave Crawler Armor: Summons a squeaky bat that.. doesn't really do much, but it's there.
+
+Golden Bridle used to tame Pegasus
+
+Bandage: Removes Bleeding
+
+Medkit: Removes Bleeding and 2 Minutes of Bleed Immunity
+
+Enchanted Medkit: Removes Bleeding, 2 Minutes of Bleed Immunity and 1 Minute Absorption
+
+Crystallite Armor: Full set gives regeneration 1, Boots gives speed 1, Chestplate gives haste 1.
+
+## Attributes and Durability modifications
 
 All Armor (Except dungeons gear, this is handled differently): Durability Tripled.
 
@@ -24,9 +40,13 @@ Sailor Hat: +0.4 Swim Speed
 Pirate Hat: +0.6 Swim Speed
 
 Copper Sword: 5.5 Attack Damage (-0.5)
+
 Tin Sword: 5.75 Attack Damage (-0.25)
+
 Tin Axe: 9.75 Attack Damage (-0.25)
+
 Silver Sword: 5.5 Attack Damage (+0.5), +3 Damage vs undead (+1)
+
 Silver Axe: 8 Attack Damage (+1), +3 Damage vs undead (+1)
 
 Infused Arc Sword: Damage increased to 18.4 when the weapon has charged hits remaining, 6.6 uncharged
@@ -42,18 +62,6 @@ Christmas Hat: +3 Luck (-47), +0.02 Speed (-0.03)
 Passage's Toll costs 10 xp levels to use and applies negative effects
 
 Uncrafting Table cannot uncraft items.
-
-Golden Bridle used to tame Pegasus
-
-Spelunker/Cave Crawler Armor: Summons a squeaky bat that.. doesn't really do much, but it's there.
-
-Bandage: Removes Bleeding
-
-Medkit: Removes Bleeding and 2 Minutes of Bleed Immunity
-
-Enchanted Medkit: Removes Bleeding, 2 Minutes of Bleed Immunity and 1 Minute Absorption
-
-Crystallite Armor: Full set gives regeneration 1, Boots gives speed 1, Chestplate gives haste 1.
 
 Dread Knight Sword: 10 Attack Damage (-7)
 
