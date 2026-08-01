@@ -87,6 +87,29 @@ Twilight Scepter and Lifedrain Scepter: +100% Damage
 
 Netherite Bow and upgrades, Netherite Crossbow and upgrades, Netherite Shield and upgrades have x3 durability.
 
+## Stack Sizes:
+
+Some of these won't stack in multiplayer by normal clicking but you can stack by shift-clicking in the inventory or dropping on the ground.
+
+Saddles: Stacks to 16
+
+Enchanted Book: Stacks to 64 (Note: Unstack when combining in anvil)
+
+Potion, Splash Potion and Lingering Potion: Stacks to 16 (Note: Unstack when placing in brewing stand)
+
+Totem of Undying: Stacks to 4
+
+Netherite Totem of Undying and upgrades: Stacks to 4, can place multiple in curio slot
+
+Boats: Stack to 16
+
+Beds: Stack to 16
+
+Music Discs: Stack to 16
+
+Simple Farming foods in bowls, and drinks stack to 16. These are the most bugged due to using a custom tag
+
+
 ### Upcoming in modpack version 1.18
 
 Leather Horse Armor: +7 Armor, +40% Speed
@@ -99,10 +122,10 @@ Diamond Horse Armor: +20 Armor, +12 Toughness, +50% Speed, +40% Jump
 
 Netherite Horse Armor: +20 Armor, +20 Toughness, +30 Max Hp, +80% Speed, +80% Knockback Resistance, +50% Jump.
 
-
-
 Prismarite Horse Armor: Same stats as Netherite Horse Armor with +175% Swim Speed
 
 Phanterite Horse Armor: Same stats as Netherite Horse Armor with -60% Gravity
 
 Corrupterite Horse Armor: +20 Armor, +20 Toughness, -10% Max Hp, +140% Speed, +140% Jump, +80% Knockback Resistance, +70% Gravity
+
+All other netherite horse armor upgrades have same stats as netherite horse armor
