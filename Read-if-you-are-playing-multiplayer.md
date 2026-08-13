@@ -112,6 +112,12 @@ Simple Farming foods in bowls, and drinks stack to 16. These are the most bugged
 
 ### Upcoming in modpack version 1.18
 
+Lightning Dragon Bone Sword: 10 Attack Damage (+0.5)
+
+All Spartan Weaponry Quarterstaffs gain a new trait. **Survival Skills:** _Defeating a mob heals for 10% of that mob's max health._
+
+All Spartan Weaponry Parrying Daggers gain a new trait. **Deflection:** _+3 Armor when in either hand._
+
 Leather Horse Armor: +7 Armor, +40% Speed
 
 Iron Horse Armor: +15 Armor, +30% Speed, +30% Jump
