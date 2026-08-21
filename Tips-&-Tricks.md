@@ -231,7 +231,7 @@ While Inactive: Combo Star will be paused and will not increase or get reset. Yo
 ### Endest Reap: 
 When you defeat one of the following mobs you get "points" stored in the weapon. You cannot get more "points" than your current xp level. Each point grants a small amount extra magic damage.
 
-If your xp level becomes less than your current points in the weapon, you will not lose points, but you won't be able to gain more either.
+If your xp level becomes less than your current points in the weapon, you will lose points the next time you try to gain points.
 
 After xp level 1000 you can gain an unlimited number of points even beyond 1000, but you earn points at a slower rate.
 
@@ -477,3 +477,33 @@ Max Level increased 4 -> 40, Minimum Level 5
 Spartan Shields only. Blocking damage stores 50% of the blocked damage in the shield, which makes your next shield bash deal that much more damage.
 
 This is capped at 2 max stored damage per level. Increasing the level to 40 allows the player to store up to 80 damage which can deal a sizeable dent to even the strongest of champions.
+
+
+### Frenzied
+
+Max Level 3
+
+Chestplate enchantment. When your health is at or below 50% you will gain +40% Attack Speed per level. This works well with the etherium armor set which set bonus also activates at or under 50% health.
+
+The Berserker enchantment when you xp level is 200 or greater causes your health to never go above 50% keeping these bonuses always active.
+
+
+### Fire Trail
+
+Max Level increased 3 -> 25, Minimum Level 3
+
+Leggings enchantment. When you dodge using the "Dodge" keybind, you will deal fire damage equal to the enchantment level to hostile mobs around a 2-block radius to you. This damage is not considered player damage and thus does not aggravate mobs like endermen.
+
+Like Health Synergy the high max level of this enchantment is great for empowering the end leggings armor bonus.
+
+
+### Beast Burst
+
+Max Level 3
+
+Chestplate enchantment. Drinking any healing potion (Level I or II) causes a damaging area of effect around each of your summoned pets that deals 32 damage per level, only affecting hostile mobs.
+
+At max level this can deal an incredible 96 damage at the cost of the setup required and your summons actually surviving long enough to finish drinking a healing potion.
+
+Summoned Pets Include: Wolf summoned by Tasty Bone, Llama summoned by Wonderful Wheat, Bee summoned by Busy Bee, Beehive, or the Buzzy Nest, Soul Wizard summoned by Soul Lantern (artifact).
+
