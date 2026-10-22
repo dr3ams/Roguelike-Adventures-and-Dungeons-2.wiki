@@ -264,7 +264,7 @@ Q: How do I levelup karma?
 
 A: The primary way is by defeating Bosses and breaking spawners. You can also get some by slaying mobs either of light or darkness.
 
-Mobs of light include killing villager guards, pixies, the goblin trader and crafting straw effigies.
+Mobs of light include killing villager guards, pixies, and the goblin trader.
 
 Some mobs of darkness include dread mobs, dragons, the wither, illagers, and bandits from atum, and the shade from greek fantasy to name a few.
 
