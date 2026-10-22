@@ -150,7 +150,6 @@ Chickens can be sheared to obtain feathers without killing them
 - The Magic Damage Multiplier attribute does not affect damage dealt by ars nouveau spells as ars actually deals its own type of damage.
 What it does affect is any item that lets the player deal magic damage for example:
 Splash Potions of harming (and healing vs undead)
-Soulfire Wand
 Scepter of Twilight
 Scepter of Life Draining
 Ice Crystal
@@ -225,7 +224,7 @@ If you attack without a standard critical hit your damage will be completely res
 
 While Inactive: Combo Star will be paused and will not increase or get reset. You will not have the critical damage boost/penalty but you will keep the charge speed and attack speed bonuses.
 
-(rad2 1.18+) Combo Star scales 4x faster than usual.
+Combo Star scales 4x faster than usual.
 
 
 ### Endest Reap: 
@@ -277,7 +276,7 @@ It may be useful to turn on subtitles to get a better indicator of the sound and
 
 The range has been increased to help compete with and act as an early game version of ars nouveau's scrying ability.
 
-(Rad2 1.18+) Max Level increased 4 -> 5
+Max Level increased 4 -> 5
 
 
 ### Treasurer's Eyes:
@@ -327,23 +326,16 @@ Not to be confused with the mod of similar name, this enchantment lets you deal 
 
 
 ### Ameliorated Bane of Arthropods
-Deals 3 more damage to arthropods per level, and applies 2 seconds of slowness, +0.75 seconds for each level.
+Compatible with vanilla sharpness, +4 damage to arthropods per level, and applies 2 seconds of slowness, +0.75 seconds for each level.
 
 Ameliorated Bane of Arthropods also adds a second 20% chance to get monster coins from any tier 2+ champions. This is in addition to the regular monster coin drop, so there is a chance you can get 2 monster coins (or 4 in expert/master mode)
 
+Max Level increased 5 -> 8
 
-## Upcoming Rad2 1.18
 
 ### Ameliorated Smite:
 
-Compatible with vanilla sharpness, 3 damage to undead per level
-
-
-### Ameliorated Bane of Arthropods:
-
-Max Level increased 5 -> 8
-
-Compatible with vanilla sharpness, Increased damage to arthropods per level 3 -> 4
+Compatible with vanilla sharpness, +3 damage to undead per level
 
 
 ### Fury:
@@ -370,6 +362,7 @@ Durability loss is 25% less harsh.
 Max Level decreased 3 -> 1
 
 Due to a bug with unique enchantments unbreaking actually got worse at higher levels. However it is still stronger than unbreaking in vanilla, especially on armor.
+
 
 ### Smite:
 
@@ -407,7 +400,7 @@ Throwable weapons lack as many damage enchantments as other weapons, so the leve
 
 ### Backstabbing
 
-Max Level increased 3 -> 8
+Max Level increased 3 -> 20, Minimum Level 3
 
 As a knife-only enchantment this one was quite lacking. This enchantment lets a knife deal more damage when attacking from the "back" (dependent on enemy head rotation). Increasing the level allows it to compete better with the spartan weaponry daggers which also got an increase to backstab damage.
 
@@ -459,15 +452,6 @@ The high levels of this enchantment can be useful with the end leggings which gi
 Max Level increased 3 -> 5
 
 Gives you an extra jump with each level. Stacks with Cloud in a Bottle curio, which will activate first, and the Featherite Armor set bonus.
-
-
-## Upcoming Rad2 1.18
-
-### Backstabbing
-
-Max Level increased 8 -> 20
-
-A further damage increase to even better compete with the spartan weaponry daggers, as well as the improved naga fang dagger which now has 10x backstab damage.
 
 
 ### Payback
