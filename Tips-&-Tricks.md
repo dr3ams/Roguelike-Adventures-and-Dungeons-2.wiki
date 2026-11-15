@@ -206,7 +206,7 @@ Most Dungeons Gear Artifacts that deal damage
 * +Change the open titles menu keybind to be able to see your titles. These can be earned by progressing through the game, defeating tough mobs or accomplishing certain feats. The Titles quest chapter shows most of the titles you can earn.* 
 
 
-## Complex Unique Enchantments for simpler minds, and any notable changes to it in rad2
+## New and Rebalanced Enchantments
 
 This primarily explains any changes for the rad2 versions of these enchantments, for the original unique enchantments wiki see https://github.com/TinyModularThings/UniqueEnchantments/wiki
 
@@ -491,3 +491,181 @@ At max level this can deal an incredible 96 damage at the cost of the setup requ
 
 Summoned Pets Include: Wolf summoned by Tasty Bone, Llama summoned by Wonderful Wheat, Bee summoned by Busy Bee, Beehive, or the Buzzy Nest, Soul Wizard summoned by Soul Lantern (artifact).
 
+## Rad Enchants
+
+### Life Leech
+
+Max Level 3
+
+Sword enchantment. Heals the player for 1% of the damage dealt per level.
+
+Incompatible with Leeching.
+
+
+### Magical Blade
+
+Max Level 3
+
+Sword Enchantment. Converts 10% of the damage dealt per level to Magic Damage, which bypasses armor but deals less damage to witches.
+
+Incompatible with Void Bane.
+
+
+### Dual Edge
+
+Max Level 1
+
+Sword Enchantment. Defeating a mob increases the weapon's damage by 1% but you also take 1% more damage. This stacks up to +100% dealt, +100% taken.
+Despite max level being 1, this can be apex enchanted to increase the max level further. Each extra level increases the damage dealt/taken limit by another 100%.
+
+Incompatible with vanilla Sharpness, Smite, Bane of Arthropods
+
+
+### Barbs
+
+Max Level 5
+
+Fishing Rod Enchantment. Every second your fishing rod is hooked onto an enemy deal 2 magic damage per level per second.
+
+
+### Void Bane
+
+Max Level 5
+
+Sword Enchantment.
+
+When you attack 15% of damage per level is converted to void damage.
+However each attack you will lose 10% health per level and your weapon will lose 10% durability per level.
+
+Incompatible with Magical Blade.
+
+
+### Safeguard
+
+Max Level 3
+
+Armor Enchantment.
+
+Gains Safeguard charges that recharge over time (around 1 minute per charge, with randomness), up to the max level (this can be seen as purple text in the item tooltip)
+Each charge will completely block a single instance of damage.
+
+Incompatible with Protection, Fire Protection, Blast Protection, Projectile Protection.
+
+
+### Night Mask
+
+Max Level 2
+
+Helmet Enchantment.
+
+When you sleep you restore 50% health per level.
+
+
+### Gluttony
+
+Max Level 4
+
+Helmet Enchantment.
+
+You will eat food faster but food gives less saturation.
+
+
+### Backstab
+
+Max Level 5
+
+Sword Enchantment.
+
+You deal 25% more damage per level from behind (15 degree angle from back of enemy's head, +5 degree per level)
+
+
+### Sheathed
+
+Max Level 1
+
+Sword Enchantment.
+
+Taking damage from a mob attack switches to the sword.
+
+
+### Breaching
+
+Max Level 3
+
+Sword Enchantment.
+
+25% chance per level to disable a shield.
+
+
+### Mobile
+
+Max Level 2
+
+Bow & Shield Enchantment.
+
+Increases movement speed by +0.2 while blocking or charging the bow. Only works in mainhand.
+
+
+### Impenetrable
+
+Max Level 1
+
+Shield Enchantment.
+
+Shield cannot be breached by an axe, but can still be breached by a Breaching III+ sword.
+
+
+### Recoil
+
+Max Level 2
+
+Shield Enchantment.
+
+15% Chance per level to knock back attackers.
+
+
+### Auto Block
+
+Max Level 2
+
+Shield Enchantment.
+
+Works similar to Safeguard but for the shield.
+
+
+### Evasive Fire
+
+Max Level 3
+
+Bow Enchantment.
+
+After shooting an arrow, if not sneaiking you will be launched backward from the nearest enemy.
+
+
+### Focus Fire
+
+Max Level 3
+
+Bow Enchantment.
+
+Deal 25% more arrow damage per level if there are no enemies within 3 blocks (+1 per level) Nearby.
+
+
+### Ruthless
+
+Max Level 3
+
+Sword Enchantment.
+
+Deal up to 25% more damage per level the lower the enemy's health percentage is.
+
+Incompatible with Committed.
+
+
+### One Man Army
+
+Max Level 3
+
+Sword Enchantment.
+
+Increase damage by 12.5% for each enemy within 10 (+3 per level) blocks of you, up to a maximum of +50% per level.
