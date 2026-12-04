@@ -40,9 +40,11 @@ Progressive difficulty and scaling mobs with different attributes forces you to 
 
 ... **But the main concept and focus is exploration. This was not designed as kitchen-sink modpack.**
 
-# Differences from first RAD modpack
+# Differences from other RAD modpacks
 
-First difference is Minecraft version. **RAD 2 was built on Minecraft 1.16.5** while RAD 1 is on Minecraft 1.12.2
+First difference is Minecraft version. **RAD 2 was built on Minecraft 1.16.5** while RAD 1 is on Minecraft 1.12.2 and RAD 3 is on Minecraft 1.20.1
+
+RAD 2 requires **less grinding** to complete all the non-optional quests.
 
 While there are also a lot [more varied and new features](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Other-New-features), much more [new items](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-items), couple [new mechanics](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-mechanics) and a few [new dimensions alongside with revamped old dimensions](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/New-Dimensions) the main difference that many of players are noticing just from the beginning is [player progression](https://github.com/dr3ams/Roguelike-Adventures-and-Dungeons-2/wiki/Player-Progression(PMMO)).
 
