@@ -316,7 +316,7 @@ A: Pmmo considers any projectile to be Magic or Archery even if it came from a m
 
 **9.**
 
-Q: Why does my weapon sometimes say I don't meet the requirements even thought I have the correct combat/archery requirements?
+Q: Why does my weapon sometimes say I don't meet the requirements even though I have the correct combat/archery requirements?
 
 A: This sometimes happens when you deal damage considered by pmmo to be magic while holding a melee weapon, for example from thorns damage. It does fix itself once your magic stat is high enough.
 
